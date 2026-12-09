@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T12:53:36+00:00",
+  "generatedAt": "2026-12-09T16:36:27+00:00",
   "geometryContract": {
     "width": 1920,
     "height": 1080,
@@ -291,6 +291,399 @@
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
       "notes": "Deterministic frame-driven SVG shared-horizon river reflection anchored to 47%/14% parabola."
+    },
+    {
+      "shotId": "S02",
+      "title": "鉴江清晨河岸（Batch-01 景观摄影）",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/S02.jpg",
+      "normalizedPath": null,
+      "sourceHash": "1947afd2dbc16c966e01c12bac0e035739053afebbf840d6bb38b46ee43fdd1e",
+      "actualFormat": "JPEG",
+      "width": 2720,
+      "height": 1530,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "shots_registered/S02.jpg",
+        "w": 2716,
+        "h": 1526,
+        "apex": [
+          1329.42,
+          802.06
+        ],
+        "scale": 1.13237,
+        "apexX": 960.0,
+        "ink": "dark",
+        "sourceHash": "1947afd2dbc16c966e01c12bac0e035739053afebbf840d6bb38b46ee43fdd1e"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Nano Banana 3 0-credit still; natural convex riverbank + distant hills; cultural reference verification pending."
+    },
+    {
+      "shotId": "S03",
+      "title": "石龙山林海晨雾（Batch-01 景观摄影）",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/S03.jpg",
+      "normalizedPath": null,
+      "sourceHash": "e1f609cd3e091f9fe342f2415c43d1eec3bcffe96cc31b844014365fd3386097",
+      "actualFormat": "JPEG",
+      "width": 2720,
+      "height": 1530,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "shots_registered/S03.jpg",
+        "w": 2716,
+        "h": 1526,
+        "apex": [
+          1338.59,
+          658.43
+        ],
+        "scale": 0.90696,
+        "apexX": 960.0,
+        "ink": "dark",
+        "sourceHash": "e1f609cd3e091f9fe342f2415c43d1eec3bcffe96cc31b844014365fd3386097"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Nano Banana 3 0-credit still; SHA-256 bound edgeSamples forested ridge; on-site Shilongshan photo comparison pending."
+    },
+    {
+      "shotId": "S09",
+      "title": "鉴江罗江两江交汇（Batch-01 空间景观）",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/S09.jpg",
+      "normalizedPath": null,
+      "sourceHash": "e7e865d112274c581b800eefaaa9b425c45f6b229d64c7ed4b3556f6f3090bcf",
+      "actualFormat": "JPEG",
+      "width": 2720,
+      "height": 1530,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "shots_registered/S09.jpg",
+        "w": 2716,
+        "h": 1526,
+        "apex": [
+          1479.05,
+          849.02
+        ],
+        "scale": 0.98383,
+        "apexX": 960.0,
+        "ink": "dark",
+        "sourceHash": "e7e865d112274c581b800eefaaa9b425c45f6b229d64c7ed4b3556f6f3090bcf"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Nano Banana 3 0-credit still; Lab auto-PASS promenade balustrade arc; geographic aerial map comparison pending."
+    },
+    {
+      "shotId": "S18",
+      "title": "化州学宫状元桥与大成殿（Batch-01 古建空间）",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/S18.jpg",
+      "normalizedPath": null,
+      "sourceHash": "d53af062aa580a5c8ab2772b8a8cc9925139b131236c979eb0197ad05c4c15d2",
+      "actualFormat": "JPEG",
+      "width": 2720,
+      "height": 1530,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "shots_registered/S18.jpg",
+        "w": 2716,
+        "h": 1526,
+        "apex": [
+          1360.0,
+          752.1
+        ],
+        "scale": 0.92836,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "d53af062aa580a5c8ab2772b8a8cc9925139b131236c979eb0197ad05c4c15d2"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Nano Banana 3 v2; convex Zhuangyuan Bridge crest + uncropped Dacheng Hall roof; on-site temple photo comparison pending."
+    },
+    {
+      "shotId": "S21",
+      "title": "合江传统龙舟（Batch-01 人文民俗）",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/S21.jpg",
+      "normalizedPath": null,
+      "sourceHash": "0d922be63fc0661de3be173aacc9678f20b41fe00e569566e046c87b13df5fcc",
+      "actualFormat": "JPEG",
+      "width": 2720,
+      "height": 1530,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "shots_registered/S21.jpg",
+        "w": 2716,
+        "h": 1526,
+        "apex": [
+          1346.72,
+          830.97
+        ],
+        "scale": 0.942,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "0d922be63fc0661de3be173aacc9678f20b41fe00e569566e046c87b13df5fcc"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Nano Banana 3 0-credit still; convex viewing terrace + dragon boat teams; Hejiang field photo comparison pending."
+    },
+    {
+      "shotId": "S34",
+      "title": "化州两江蓝调夜景（Batch-01 城市夜色）",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/S34.jpg",
+      "normalizedPath": null,
+      "sourceHash": "da993375f13b2cd2a375b5dd9f65753ca33db9c361246b65713f759bdb48e9b2",
+      "actualFormat": "JPEG",
+      "width": 2720,
+      "height": 1530,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "shots_registered/S34.jpg",
+        "w": 2716,
+        "h": 1526,
+        "apex": [
+          1360.0,
+          842.72
+        ],
+        "scale": 0.85029,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "da993375f13b2cd2a375b5dd9f65753ca33db9c361246b65713f759bdb48e9b2"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Nano Banana 3 v3; broad gentle convex riverfront balustrade + county-scale illuminated bridge; on-site reference comparison pending."
+    },
+    {
+      "shotId": "P01_V2_ENV",
+      "title": "化橘红果园景深精修版",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/P01_v2_env.jpg",
+      "normalizedPath": null,
+      "sourceHash": "93f957c7e4788d744b6fa889d026de52628593696f5276c03929cf5f107729e4",
+      "actualFormat": "JPEG",
+      "width": 2720,
+      "height": 1530,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "shots_registered/P01_v2_env.jpg",
+        "w": 2716,
+        "h": 1526,
+        "apex": [
+          1330.19,
+          709.96
+        ],
+        "scale": 0.73253,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "93f957c7e4788d744b6fa889d026de52628593696f5276c03929cf5f107729e4"
+      },
+      "culturalStatus": "PASS",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Preserves P01 Huajuhong fruits/basket arc (MAE=0.95px) with sunlit Lingnan orchard bokeh background; P01.png original untouched."
+    },
+    {
+      "shotId": "P02_V2_ENV",
+      "title": "化州拖罗饼手工坊景深精修版",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/P02_v2_env.jpg",
+      "normalizedPath": null,
+      "sourceHash": "dd491f178a3924feb9b406da19c81bb7bdf4d134af078972ae230b10cee8df73",
+      "actualFormat": "JPEG",
+      "width": 2720,
+      "height": 1530,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "shots_registered/P02_v2_env.jpg",
+        "w": 2716,
+        "h": 1526,
+        "apex": [
+          1351.75,
+          690.34
+        ],
+        "scale": 0.74632,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "dd491f178a3924feb9b406da19c81bb7bdf4d134af078972ae230b10cee8df73"
+      },
+      "culturalStatus": "PASS",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Preserves P02 coconut-shred cross-section & crust arc (MAE=0.71px) with warm Lingnan pastry workshop bokeh background; P02.png original untouched."
+    },
+    {
+      "shotId": "P07_V2_ENV",
+      "title": "化州年例乡村庭院夜宴精修版",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/P07_v2_env.jpg",
+      "normalizedPath": null,
+      "sourceHash": "a6af6a98ca8384579bb1d6166b5c8685fbff722e69469fe7a912913ad0101228",
+      "actualFormat": "JPEG",
+      "width": 2720,
+      "height": 1530,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "shots_registered/P07_v2_env.jpg",
+        "w": 2716,
+        "h": 1526,
+        "apex": [
+          1356.67,
+          716.16
+        ],
+        "scale": 0.72553,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "a6af6a98ca8384579bb1d6166b5c8685fbff722e69469fe7a912913ad0101228"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Preserves P07 red table, dishes & single lower-center '王老古' carton cleanly below arc (MAE=0.96px) with western Guangdong courtyard lanterns; commercial compliance pending before public release."
+    },
+    {
+      "shotId": "S02_MOTION",
+      "title": "鉴江水流动态（Veo 3.1 Lite 30fps MCI）",
+      "mediaType": "video",
+      "sourcePath": "film/public/videos_derived/S02_motion_30fps_mci.mp4",
+      "normalizedPath": null,
+      "sourceHash": "a03b7ca314138f0b030e81760c766008ae910409d1e273bb5000d4fb24e81a15",
+      "actualFormat": "H264/MP4_30FPS_MCI",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "durationSec": 7.8667,
+      "totalFrames": 236,
+      "validFrameRange": [
+        0,
+        30
+      ],
+      "registration": {
+        "src": "videos_derived/S02_motion_30fps_mci.mp4",
+        "w": 1280,
+        "h": 720,
+        "apex": [
+          640.0,
+          338.4
+        ],
+        "scale": 1.5,
+        "apexX": 960.0,
+        "ink": "dark",
+        "sourceHash": "a03b7ca314138f0b030e81760c766008ae910409d1e273bb5000d4fb24e81a15"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Veo 3.1 Lite 10cr; qualified [0,30) @30fps (Lab MAE=8.41->9.81px <=10px, natural water flow, zero warping). rawSha256=c8f419cdc517"
+    },
+    {
+      "shotId": "S09_MOTION",
+      "title": "两江交汇航流动态（Veo 3.1 Lite 30fps MCI）",
+      "mediaType": "video",
+      "sourcePath": "film/public/videos_derived/S09_motion_30fps_mci.mp4",
+      "normalizedPath": null,
+      "sourceHash": "382319ae924d959c92b922486af93acc31f22e293a0b974d5bd33b303da4ed58",
+      "actualFormat": "H264/MP4_30FPS_MCI",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "durationSec": 7.866,
+      "totalFrames": 236,
+      "validFrameRange": [
+        0,
+        30
+      ],
+      "registration": {
+        "src": "videos_derived/S09_motion_30fps_mci.mp4",
+        "w": 1280,
+        "h": 720,
+        "apex": [
+          640.0,
+          338.4
+        ],
+        "scale": 1.5,
+        "apexX": 960.0,
+        "ink": "dark",
+        "sourceHash": "382319ae924d959c92b922486af93acc31f22e293a0b974d5bd33b303da4ed58"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Veo 3.1 Lite 10cr; qualified [0,30) @30fps subtle ambient barge & river flow; balustrade locked cleanly. rawSha256=ba255a28f567"
+    },
+    {
+      "shotId": "S21_MOTION",
+      "title": "合江龙舟竞渡动态（Veo 3.1 Lite 30fps MCI）",
+      "mediaType": "video",
+      "sourcePath": "film/public/videos_derived/S21_motion_30fps_mci.mp4",
+      "normalizedPath": null,
+      "sourceHash": "2f55820858af294afb10a21dd4703435f471ab0eec85a079b5ef5332c00c9a00",
+      "actualFormat": "H264/MP4_30FPS_MCI",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "durationSec": 7.8667,
+      "totalFrames": 236,
+      "validFrameRange": [
+        0,
+        30
+      ],
+      "registration": {
+        "src": "videos_derived/S21_motion_30fps_mci.mp4",
+        "w": 1280,
+        "h": 720,
+        "apex": [
+          640.0,
+          338.4
+        ],
+        "scale": 1.5,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "2f55820858af294afb10a21dd4703435f471ab0eec85a079b5ef5332c00c9a00"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Veo 3.1 Lite 10cr; qualified [0,30) @30fps (Lab mean MAE=8.39px across clip; synchronized paddles & water spray, terrace rock steady). rawSha256=8edf9b387b85"
     }
   ]
 }

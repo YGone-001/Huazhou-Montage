@@ -5,7 +5,7 @@ import {Limb} from './Limb';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
-export const EndCard: React.FC<{frame: number}> = ({frame}) => {
+export const EndCard: React.FC<{frame: number; hideText?: boolean}> = ({frame, hideText = false}) => {
   useFontReady();
   const {beats: [tagline, lockup], tilt, limbApexStart, limbApexEnd} = timeline.end;
   const returnToDawn = interpolate(frame, [tilt.from, tilt.to], [0, 1], {
@@ -22,7 +22,7 @@ export const EndCard: React.FC<{frame: number}> = ({frame}) => {
   return (
     <>
       <Limb apexY={limbY} dawn={0.76 + 0.24 * returnToDawn} />
-      {opacity > 0 && (
+      {!hideText && opacity > 0 && (
         <div
           lang="zh-CN"
           style={{

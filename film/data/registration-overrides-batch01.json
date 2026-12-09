@@ -1,0 +1,70 @@
+{
+  "_sources": {
+    "S02": "film/public/shots_raw/S02.jpg",
+    "S03": "film/public/shots_raw/S03.jpg",
+    "S09": "film/public/shots_raw/S09.jpg",
+    "S18": "film/public/shots_raw/S18.jpg",
+    "S21": "film/public/shots_raw/S21.jpg",
+    "S34": "film/public/shots_raw/S34.jpg"
+  },
+  "S03": {
+    "expectedSha256": "e1f609cd3e091f9fe342f2415c43d1eec3bcffe96cc31b844014365fd3386097",
+    "reason": "Lab auto-detected target arc cleanly (MAE=0.00px), flagged low confidence solely from serrated canopy rmsPx=13.08; SHA-256 manual edgeSamples confirm exact foreground forested ridge crest.",
+    "edgeSamples": [
+      [272, 826],
+      [544, 757],
+      [816, 701],
+      [1088, 661],
+      [1360, 655],
+      [1632, 673],
+      [1904, 711],
+      [2176, 765],
+      [2448, 838]
+    ]
+  },
+  "S18": {
+    "expectedSha256": "d53af062aa580a5c8ab2772b8a8cc9925139b131236c979eb0197ad05c4c15d2",
+    "reason": "Complex architectural scene: Lab locked onto background terrace balustrade; SHA-256 manual edgeSamples anchor the foreground convex Zhuangyuan Bridge top stone parapet.",
+    "edgeSamples": [
+      [272, 926],
+      [544, 864],
+      [816, 800],
+      [1088, 760],
+      [1360, 745],
+      [1632, 760],
+      [1904, 800],
+      [2176, 864],
+      [2448, 926]
+    ]
+  },
+  "S21": {
+    "expectedSha256": "0d922be63fc0661de3be173aacc9678f20b41fe00e569566e046c87b13df5fcc",
+    "reason": "Spectators standing along the center balustrade break pure automated edge energy (rmsPx=16.69); SHA-256 manual edgeSamples anchor the convex stone balustrade top rail.",
+    "edgeSamples": [
+      [272, 1002],
+      [544, 941],
+      [816, 880],
+      [1088, 838],
+      [1360, 823],
+      [1632, 838],
+      [1904, 884],
+      [2176, 946],
+      [2448, 1013]
+    ]
+  },
+  "S34": {
+    "expectedSha256": "da993375f13b2cd2a375b5dd9f65753ca33db9c361246b65713f759bdb48e9b2",
+    "reason": "Blue-hour riverfront night scene: distant riverfront embankment and bridge lights create competing edges; SHA-256 manual edgeSamples anchor the convex stone promenade balustrade crest.",
+    "edgeSamples": [
+      [272, 976],
+      [544, 922],
+      [816, 878],
+      [1088, 850],
+      [1360, 840],
+      [1632, 850],
+      [1904, 878],
+      [2176, 922],
+      [2448, 976]
+    ]
+  }
+}

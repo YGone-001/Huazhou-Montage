@@ -1,7 +1,7 @@
 {
   "film": "化州 · 一城万象",
   "englishTitle": "HUAZHOU — A WORLD WITHIN",
-  "status": "formal_storyboard_v1",
+  "status": "formal_storyboard_v2_visual_rebaseline",
   "totalFilmShots": 36,
   "montageSlots": 34,
   "aspect": "16:9",
@@ -12,7 +12,7 @@
     "procedural": 6,
     "sequence": 2
   },
-  "template": "Create one original cinematic 16:9 landscape still image. Medium: {medium}. {subject} Composition: the visible upper boundary of the physical subject or constructed artwork itself forms one single, continuous, smooth, shallow convex arc from the left edge to the right edge. Its apex is centered at x=50%, y=47% from the top, with a symmetric fall to y=61% at both edges. Use the attached gray arc guide for geometry only. Above the edge: {sky}, entirely empty negative space, with no objects, markings, or secondary silhouette. Below the edge: fill all the way to the left, right, and bottom edges with the subject and its rich, believable material texture. Lighting: {light}. {finish} Exclude text, letters, signage, watermarks, logos, guide lines, grids, frames, black bars and borders. No collage, full floating disk, arbitrary circular crop, artificial semicircular mask, or vignette that substitutes for the physical edge.",
+  "template": "Create one original cinematic 16:9 image. Medium: {medium}. {subject} Shared-horizon composition: let the natural physical upper boundary of the foreground subject, terrain, architectural element, or vessel form one continuous, gentle convex horizon anchor spanning left to right, with its apex aligned near x=50%, y=47% from the top and falling gently toward y=61% at both sides (use attached arc-guide.png strictly for horizon placement only — do not draw guide lines and do not treat it as an opaque mask or solid-color cutout). Above the main horizon anchor: {sky}, preserving authentic spatial depth, natural sky, distant landscape, or real environmental context with natural atmospheric breathing room for titles. Below the anchor: rich, tactile foreground detail extending naturally to the lower and lateral edges without artificial distortion. Lighting: {light}. {finish} Preserve authentic Huazhou geography, Lingnan architectural proportions, and real material textures. Exclude watermarks, frames, black bars, and illegible AI text.",
   "defaults": {},
   "shots": [
     {
@@ -37,7 +37,12 @@
       "subject": "An abstract pre-dawn planetary horizon glowing softly above a dark ochre earth surface.",
       "medium": "Deterministic Remotion SVG procedural limb",
       "light": "subtle warm dawn band tightly hugging the 47%/14% arc",
-      "finish": "Keep frame 0 completely clean without any text or logo."
+      "finish": "Keep frame 0 completely clean without any text or logo.",
+      "compositionCategory": "E_ARTISTIC",
+      "backgroundType": "程序化黎明与夜空渐变",
+      "spatialScale": "宇宙/高空尺度",
+      "motionDesign": "程序化微光呼吸",
+      "visualComplexity": "极简"
     },
     {
       "id": "S02",
@@ -49,19 +54,24 @@
       "title": "鉴江 · 碧波东来",
       "catalogRef": "Geo",
       "mediaType": "video",
-      "assetId": null,
-      "assetStatus": "PENDING_INPUT",
+      "assetId": "S02_MOTION",
+      "assetStatus": "PENDING_VERIFICATION",
       "productionTool": "ChatGPT Image + Nano Banana + Google Flow",
       "batch": "Batch-01",
-      "sky": "quiet open river water, river teal (#62969A)",
+      "sky": "calm Jianjiang river surface receding toward distant misty Lingnan hills and soft morning clouds (#6E9CA2)",
       "skyHex": "#62969A",
       "subjectHex": "#2F5841",
-      "ink": "light",
-      "arcCarrier": "鉴江实景凸形内岸林木堤岸线",
-      "subject": "An oblique aerial view of a verified convex vegetated inner bend of the Jianjiang River in Huazhou, calm river water above and lush riverbank below.",
+      "ink": "dark",
+      "arcCarrier": "鉴江前景实景凸形林木堤岸线（上方保留开阔水面、远山晨雾与天空纵深）",
+      "subject": "An oblique aerial view of a verified convex vegetated inner bend of the Jianjiang River in Huazhou, with distant misty riverside hills and soft morning sky naturally visible above the water horizon.",
       "medium": "Real-reference oblique aerial photograph animated with gentle water ripple",
       "light": "soft early-morning daylight with restrained ripples on the river surface",
-      "finish": "Match a real Huazhou Jianjiang reach; keep the bank geometry natural and animate only subtle water surface drift."
+      "finish": "Keep natural photographic depth of field and calm atmospheric sky above the curve for clean title readability.",
+      "compositionCategory": "A_LANDSCAPE",
+      "backgroundType": "鉴江上游远山晨雾与真实河面",
+      "spatialScale": "航拍江河广域",
+      "motionDesign": "Flow 江面微风涟漪下游流动",
+      "visualComplexity": "高"
     },
     {
       "id": "S03",
@@ -73,19 +83,24 @@
       "title": "石龙山 · 苍翠山脊",
       "catalogRef": "#29 石龙山森林公园",
       "mediaType": "still",
-      "assetId": null,
-      "assetStatus": "PENDING_INPUT",
+      "assetId": "S03",
+      "assetStatus": "PENDING_VERIFICATION",
       "productionTool": "ChatGPT Image + Nano Banana",
       "batch": "Batch-01",
-      "sky": "still misty blue-gray morning sky (#9EB7C2)",
+      "sky": "layered misty Lingnan foothills and pale morning sky with soft drifting clouds (#9EB7C2)",
       "skyHex": "#9EB7C2",
       "subjectHex": "#2C4B38",
       "ink": "dark",
-      "arcCarrier": "石龙山连绵圆缓林冠山脊线",
-      "subject": "A long-lens view of a continuous rounded forested ridge in Shilongshan Forest Park, Huazhou, layered subtropical greens receding gently beneath morning mist.",
+      "arcCarrier": "石龙山前景连续林冠山脊线（上方展现远山层叠与晨雾天空）",
+      "subject": "A long-lens landscape view of Shilongshan Forest Park in Huazhou, where a foreground wooded ridge forms the shared convex horizon while misty distant Guangdong hills and soft morning sky breathe naturally above.",
       "medium": "Long-lens landscape photograph",
       "light": "humid dawn side light with gentle aerial haze",
-      "finish": "Preserve authentic low-rolling Guangdong forested hills; no karst spires or alpine peaks."
+      "finish": "Preserve authentic low-rolling western Guangdong topography; no karst spires or alpine cliffs.",
+      "compositionCategory": "A_LANDSCAPE",
+      "backgroundType": "石龙山薄雾层林与粤西晨空",
+      "spatialScale": "远距长焦山脊",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "高"
     },
     {
       "id": "S04",
@@ -97,10 +112,10 @@
       "title": "化橘红 · 鲜果初见",
       "catalogRef": "#1 化橘红",
       "mediaType": "still",
-      "assetId": "P01",
+      "assetId": "P01_V2_ENV",
       "assetStatus": "PASS",
       "productionTool": "Existing Verified Asset (P01)",
-      "sky": "flat deep ink green (#112E29)",
+      "sky": "softly blurred Huajuhong pomelo orchard foliage bathed in warm morning bokeh (#1B3B2E)",
       "skyHex": "#112E29",
       "subjectHex": "#6F883B",
       "ink": "light",
@@ -108,7 +123,12 @@
       "subject": "Fresh downy green Huajuhong pomelo fruits arranged in a woven bamboo basket whose far rim defines the shared arc.",
       "medium": "Studio macro photograph (verified P01)",
       "light": "soft directional light highlighting fine pale rind fuzz",
-      "finish": "Reuse verified P01.png without regeneration."
+      "finish": "Keep existing P01 fruits & bamboo basket intact while optionally refining background into softly bokeh-blurred Huajuhong orchard environment.",
+      "compositionCategory": "B_CONTEXTUAL_PHOTO",
+      "backgroundType": "浅景深岭南化橘红种植园晨光散景",
+      "spatialScale": "近景果篮微距",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "中"
     },
     {
       "id": "S05",
@@ -131,7 +151,12 @@
       "subject": "A gently rounded tropical orchard and botanical hillside in Huazhou with dense low-canopy rows and red-soil paths below.",
       "medium": "Environmental landscape photograph",
       "light": "clear mid-morning daylight across layered tropical foliage",
-      "finish": "Keep individual tree crowns merged into a calm hillside contour; avoid tall isolated palms protruding into sky."
+      "finish": "Keep individual tree crowns merged into a calm hillside contour; avoid tall isolated palms protruding into sky.",
+      "compositionCategory": "A_LANDSCAPE",
+      "backgroundType": "热带农园远丘与晴朗晨天",
+      "spatialScale": "丘陵环境摄影",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "中高"
     },
     {
       "id": "S06",
@@ -154,7 +179,12 @@
       "subject": "A tranquil reach of the Luo River in Huazhou bordered by a gentle convex grassy embankment, with slow-moving river reflections below.",
       "medium": "Documentary riverside photograph with subtle water-flow motion",
       "light": "soft diffused morning light over quiet Lingnan river water",
-      "finish": "Keep camera locked; allow only natural water surface drift."
+      "finish": "Keep camera locked; allow only natural water surface drift.",
+      "compositionCategory": "A_LANDSCAPE",
+      "backgroundType": "罗江清晨薄雾村树与水面远岸",
+      "spatialScale": "近岸斜俯视",
+      "motionDesign": "Flow 缓流倒影微动",
+      "visualComplexity": "高"
     },
     {
       "id": "S07",
@@ -177,7 +207,12 @@
       "subject": "Traditional sun-cured dried Huajuhong juvenile fruits and pressed seven-lobed peels resting in a broad shallow bamboo drying tray.",
       "medium": "Archival craft studio photograph",
       "light": "warm grazing sidelight revealing brown velvety hairs and dry folds",
-      "finish": "Require authentic Huajuhong specimen reference; no generic orange peel or medicine bottle labels."
+      "finish": "Require authentic Huajuhong specimen reference; no generic orange peel or medicine bottle labels.",
+      "compositionCategory": "B_CONTEXTUAL_PHOTO",
+      "backgroundType": "传统竹棚晒场与暖阳木架柔焦背景",
+      "spatialScale": "微距棚拍/晒场",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "中"
     },
     {
       "id": "S08",
@@ -200,7 +235,12 @@
       "subject": "A real convex green rural hillside and paddy embankment in Huazhou's Longwan ecological countryside, lush rice shoots and red earth below.",
       "medium": "Rectilinear countryside photograph",
       "light": "warm late-morning daylight with soft ground shadow",
-      "finish": "Maintain natural Lingnan rural scale; do not exaggerate into steep mountain terraces."
+      "finish": "Maintain natural Lingnan rural scale; do not exaggerate into steep mountain terraces.",
+      "compositionCategory": "A_LANDSCAPE",
+      "backgroundType": "龙湾乡野远村薄云与开阔水田",
+      "spatialScale": "田园环境平视",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "中高"
     },
     {
       "id": "S09",
@@ -212,19 +252,24 @@
       "title": "两江交汇 · 水城相拥",
       "catalogRef": "Geo",
       "mediaType": "video",
-      "assetId": null,
-      "assetStatus": "PENDING_INPUT",
+      "assetId": "S09_MOTION",
+      "assetStatus": "PENDING_VERIFICATION",
       "productionTool": "ChatGPT Image + Nano Banana + Google Flow",
       "batch": "Batch-01",
-      "sky": "quiet pale blue-green open water (#7EA9AC)",
+      "sky": "authentic low-rise Huazhou riverside town skyline, green embankments and warm afternoon clouds above the converging rivers (#7EA9AC)",
       "skyHex": "#7EA9AC",
       "subjectHex": "#3A5451",
-      "ink": "light",
-      "arcCarrier": "鉴江与罗江交汇处凸形亲水护岸弧线",
-      "subject": "A reference-accurate high-oblique view of the confluence of the Luo River and Jianjiang River in Huazhou across a gently curving landscaped riverbank.",
+      "ink": "dark",
+      "arcCarrier": "鉴江与罗江交汇前景弧形护岸线（上方展示真实双江交汇水系与化州城区天际线）",
+      "subject": "A high-oblique aerial documentary view of the Luo River and Jianjiang River confluence in Huazhou, anchored along a curving foreground river embankment with the real two-river junction, distant bank and modest town skyline naturally visible above.",
       "medium": "High-oblique aerial photograph with subtle dual-current shimmer",
       "light": "soft afternoon daylight showing subtle color contrast between the two rivers",
-      "finish": "Verify actual confluence geometry in Huazhou; keep far shore out of upper sky space and no fictional third river."
+      "finish": "Verify actual confluence geometry in Huazhou; keep far shore out of upper sky space and no fictional third river.",
+      "compositionCategory": "A_LANDSCAPE",
+      "backgroundType": "化州城区滨江天际线与两江交汇水面",
+      "spatialScale": "高空斜俯视",
+      "motionDesign": "Flow 双江缓流交融",
+      "visualComplexity": "高"
     },
     {
       "id": "S10",
@@ -236,10 +281,10 @@
       "title": "拖罗饼 · 椰丝酥香",
       "catalogRef": "#2 化州拖罗饼",
       "mediaType": "still",
-      "assetId": "P02",
+      "assetId": "P02_V2_ENV",
       "assetStatus": "PASS",
       "productionTool": "Existing Verified Asset (P02)",
-      "sky": "matte warm deep crimson-ochre (#5C1F1A)",
+      "sky": "warm softly out-of-focus traditional Lingnan pastry workshop interior with warm sunlight (#5C1F1A)",
       "skyHex": "#5C1F1A",
       "subjectHex": "#C88A40",
       "ink": "light",
@@ -247,7 +292,12 @@
       "subject": "Freshly baked golden Huazhou Tuoluo pastry cut open to reveal shredded coconut and sesame filling beneath its intact curved crust.",
       "medium": "Close food photograph (verified P02)",
       "light": "warm oblique studio light",
-      "finish": "Reuse verified P02.png without regeneration."
+      "finish": "Keep P02 pastry crust & coconut-sesame cut intact; contextual background refinement tested via Nano Banana.",
+      "compositionCategory": "B_CONTEXTUAL_PHOTO",
+      "backgroundType": "暖光传统手工糕饼工坊木架柔焦环境",
+      "spatialScale": "近景剖面静物",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "中"
     },
     {
       "id": "S11",
@@ -270,7 +320,12 @@
       "subject": "Authentic steamed layered white rice cake (Bojichui) resting inside a shallow woven bamboo tray, cleanly scored into diamond squares with light sesame and soy oil glaze.",
       "medium": "Close documentary food photograph",
       "light": "soft window daylight showing moist rice layers and woven bamboo texture",
-      "finish": "Keep shallow bamboo tray rim as the single convex arc; no deep dim-sum steamer."
+      "finish": "Keep shallow bamboo tray rim as the single convex arc; no deep dim-sum steamer.",
+      "compositionCategory": "B_CONTEXTUAL_PHOTO",
+      "backgroundType": "晨光岭南老街市井早餐木桌浅景深",
+      "spatialScale": "桌面斜俯拍",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "中"
     },
     {
       "id": "S12",
@@ -293,7 +348,12 @@
       "subject": "Simmering Huazhou clear beef offal broth with honeycomb tripe, tendon, white radish, metal scissors and bamboo skewers inside a steel pot.",
       "medium": "Verified Google Flow Veo 3.1 Lite video (P03_motion.mp4)",
       "light": "warm studio softbox with gentle broth reflections",
-      "finish": "Reuse verified P03_motion.mp4 (recommend 30fps MCI derived slice [6, 24))."
+      "finish": "Reuse verified P03_motion.mp4 (recommend 30fps MCI derived slice [6, 24)).",
+      "compositionCategory": "B_CONTEXTUAL_PHOTO",
+      "backgroundType": "夜摊热灶氛围暗调环境（保留 P03_MOTION）",
+      "spatialScale": "近景汤锅固定机位",
+      "motionDesign": "Flow 清汤微沸对流(30fps MCI)",
+      "visualComplexity": "中"
     },
     {
       "id": "S13",
@@ -316,7 +376,12 @@
       "subject": "Handcrafted dark-green mugwort rice dumplings (Tian'aihe) nestled on a banana-leaf-lined stoneware plate, soft glutinous sheen and peanut-sesame texture.",
       "medium": "Close craft food photograph",
       "light": "soft side light highlighting handmade leaf folds and dark green dough",
-      "finish": "Ensure authentic dark olive-green cudweed/mugwort hue; not bright neon matcha."
+      "finish": "Ensure authentic dark olive-green cudweed/mugwort hue; not bright neon matcha.",
+      "compositionCategory": "B_CONTEXTUAL_PHOTO",
+      "backgroundType": "农家木案板与暖窗光柔焦环境",
+      "spatialScale": "近景手作食品",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "中"
     },
     {
       "id": "S14",
@@ -339,7 +404,12 @@
       "subject": "A wide ceramic teacup of warm amber Huajuhong tea infusion with a genuine dried Huajuhong slice submerged below the surface, gentle amber liquid ripples.",
       "medium": "Studio beverage macro animated with gentle tea swirl",
       "light": "warm transmitted side light through clear amber tea",
-      "finish": "Locked camera; only subtle liquid shimmer inside the cup; no lemon slice or steam cloud crossing the rim."
+      "finish": "Locked camera; only subtle liquid shimmer inside the cup; no lemon slice or steam cloud crossing the rim.",
+      "compositionCategory": "B_CONTEXTUAL_PHOTO",
+      "backgroundType": "静谧中式茶室木格窗柔光虚化",
+      "spatialScale": "微距茶盏机位",
+      "motionDesign": "Flow 茶汤琥珀涟漪微漾",
+      "visualComplexity": "中"
     },
     {
       "id": "S15",
@@ -362,7 +432,12 @@
       "subject": "Huazhou aromatic-oil poached chicken neatly chopped on a plain white ceramic round plate with fragrant sand-ginger oil sheen.",
       "medium": "Close food photograph (verified P04)",
       "light": "warm diffuse studio light",
-      "finish": "Reuse verified P04.png without regeneration."
+      "finish": "Reuse verified P04.png without regeneration.",
+      "compositionCategory": "B_CONTEXTUAL_PHOTO",
+      "backgroundType": "岭南厨房或暖调老街大排档虚化环境",
+      "spatialScale": "近景摆盘静物",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "中"
     },
     {
       "id": "S16",
@@ -385,7 +460,12 @@
       "subject": "Daqiao double-boiled steamed chicken paired with sun-dried shredded Daqiao cucumber slices in a simple ceramic dish.",
       "medium": "Documentary regional food photograph",
       "light": "warm natural kitchen side light",
-      "finish": "Show unmistakable golden-brown dried cucumber curls alongside tender steamed chicken."
+      "finish": "Show unmistakable golden-brown dried cucumber curls alongside tender steamed chicken.",
+      "compositionCategory": "B_CONTEXTUAL_PHOTO",
+      "backgroundType": "乡土木质灶台与陶瓮暖光虚化",
+      "spatialScale": "近景地方菜品",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "中"
     },
     {
       "id": "S17",
@@ -408,7 +488,12 @@
       "subject": "Traditional Huazhou sweet soup with red dates, lotus seeds, and lily bulbs served in a white ceramic bowl.",
       "medium": "Close food photograph (verified P05)",
       "light": "soft cool-neutral top light",
-      "finish": "Reuse verified P05.png without regeneration."
+      "finish": "Reuse verified P05.png without regeneration.",
+      "compositionCategory": "B_CONTEXTUAL_PHOTO",
+      "backgroundType": "暖灯老街糖水铺木柜柔焦背景",
+      "spatialScale": "近景碗面静物",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "中"
     },
     {
       "id": "S18",
@@ -420,19 +505,24 @@
       "title": "化州学宫 · 泮池石栏",
       "catalogRef": "#9 化州学宫",
       "mediaType": "still",
-      "assetId": null,
-      "assetStatus": "PENDING_INPUT",
+      "assetId": "S18",
+      "assetStatus": "PENDING_VERIFICATION",
       "productionTool": "ChatGPT Image + Nano Banana (Ref-Locked)",
       "batch": "Batch-01",
-      "sky": "quiet deep blue-gray sky (#34474C)",
+      "sky": "authentic red perimeter walls, double-eave glazed-tile Dacheng Hall roof and Baoshan greenery rising naturally into calm afternoon sky (#34474C)",
       "skyHex": "#34474C",
       "subjectHex": "#8A847A",
       "ink": "light",
-      "arcCarrier": "化州学宫实景大成门台阶/泮池弧形石构护栏或月台边缘",
-      "subject": "A reference-verified architectural view of Huazhou Confucian Temple (Huazhou Xuegong), featuring its authentic curved Lingnan stone balustrade or terrace edge and weathered red-brick courtyard behind.",
+      "arcCarrier": "化州学宫泮池弧形石栏/石桥或月台护缘（大成殿重檐红墙建筑本体自然挺立于圆弧上方）",
+      "subject": "An architectural documentary photograph of Huazhou Confucian Temple (Huazhou Xuegong) at the southern foot of Baoshan, where the curved granite balustrade of the Panchi pond or stone terrace forms the shared horizon anchor while the historic red walls and grand double-eave glazed-tile Dacheng Hall stand proudly above in authentic Lingnan proportion.",
       "medium": "Architectural documentary photograph",
       "light": "soft afternoon side light emphasizing weathered granite and Lingnan brick",
-      "finish": "MUST lock to real Huazhou Xuegong photos; never bend roofs artificially or substitute northern palace temples."
+      "finish": "Never distort or bend Dacheng Hall roof ridges; keep natural architectural proportion and peaceful sky breathing room above the eaves.",
+      "compositionCategory": "C_ARCHITECTURE",
+      "backgroundType": "化州学宫大成殿重檐琉璃瓦、红墙与宝山绿树",
+      "spatialScale": "建筑空间中近景",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "高"
     },
     {
       "id": "S19",
@@ -445,18 +535,23 @@
       "catalogRef": "#14 化州鼓楼",
       "mediaType": "still",
       "assetId": null,
-      "assetStatus": "PENDING_INPUT",
+      "assetStatus": "PARTIAL",
       "productionTool": "ChatGPT Image + Nano Banana (Ref-Locked)",
       "batch": "Batch-01",
-      "sky": "clear warm twilight pale blue (#A5BAC6)",
+      "sky": "historic two-story six-bay Song-style brick-and-timber Huazhou Drum Tower rising into warm late-afternoon sky (#A5BAC6)",
       "skyHex": "#A5BAC6",
       "subjectHex": "#6B4539",
       "ink": "dark",
-      "arcCarrier": "化州鼓楼实景拱券台基或前庭弧形石坡/广场护缘",
-      "subject": "A reference-verified view of Huazhou Drum Tower (Gulou), framed low across its curved stone masonry arch plinth or foreground curved stone terrace with authentic Lingnan timber upper pavilion.",
+      "arcCarrier": "化州鼓楼弧形石砌前庭台阶/台基边缘（两层六开间砖木楼阁完整立于弧上）",
+      "subject": "An architectural documentary view of Huazhou Drum Tower (Qiaolou), where the gently curved stone forecourt and granite arch plinth anchor the shared horizon while the authentic two-story, six-bay brick-and-timber pavilion with stone lions and veranda rises naturally above.",
       "medium": "Architectural documentary photograph",
       "light": "warm late-afternoon light on aged brick and granite masonry",
-      "finish": "MUST match real Huazhou Gulou proportions and ridge details; do not fabricate northern city gate towers."
+      "finish": "Preserve authentic Song-style Lingnan brick-timber structure and '鼓楼' stone lintel context; never substitute northern mega-gate towers.",
+      "compositionCategory": "C_ARCHITECTURE",
+      "backgroundType": "化州鼓楼两层六开间砖木楼阁与老城天色",
+      "spatialScale": "古城仰平视",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "高"
     },
     {
       "id": "S20",
@@ -469,18 +564,23 @@
       "catalogRef": "#15 文光塔 / #31 宝山公园及宝山塔",
       "mediaType": "still",
       "assetId": null,
-      "assetStatus": "PENDING_INPUT",
+      "assetStatus": "PARTIAL",
       "productionTool": "ChatGPT Image + Nano Banana (Ref-Locked)",
       "batch": "Batch-01",
-      "sky": "clean mist-warm morning sky (#D9D2C4)",
+      "sky": "authentic nine-story octagonal light-gray granite Huazhou Wenguang Pagoda standing tall against soft morning clouds (#D9D2C4)",
       "skyHex": "#D9D2C4",
       "subjectHex": "#526348",
       "ink": "dark",
-      "arcCarrier": "宝山绿丘弧形坡顶（塔身自坡前下沉取景不刺破上方安全区）或塔基弧形石台",
-      "subject": "An authentic view of Huazhou Wenguang Pagoda on Baoshan hill, composed so the lush convex hilltop arc spans the horizon cleanly while the lower octagonal brick pagoda tiers and carved stone base anchor the lower frame.",
+      "arcCarrier": "公园绿丘弧形前景草坡或石栏（九层八面纯花岗岩文光塔作为中远景主体矗立于弧上）",
+      "subject": "An architectural-landscape photograph of the rebuilt nine-story octagonal granite Wenguang Pagoda in Huazhou, framed across a lush rounded foreground parkland crest along the shared horizon while the pale gray-white stone pagoda tiers rise gracefully above into calm misty morning sky.",
       "medium": "Telephoto architectural-landscape photograph",
       "light": "soft morning side light on weathered brick tiers and hillside greenery",
-      "finish": "MUST preserve real Wenguang Pagoda silhouette; do not let spire pierce headline safe zone."
+      "finish": "Preserve 9-story octagonal light-gray granite structure (2020 Wenguang Pagoda); do not confuse with brick pink Baoguang Pagoda in Gaozhou and leave clean sky clearance for titles.",
+      "compositionCategory": "C_ARCHITECTURE",
+      "backgroundType": "化州九层八面花岗岩文光塔与晨雾天空",
+      "spatialScale": "公园建筑远中景",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "高"
     },
     {
       "id": "S21",
@@ -492,19 +592,24 @@
       "title": "合江龙舟 · 破浪竞渡",
       "catalogRef": "#24 合江龙舟",
       "mediaType": "video",
-      "assetId": null,
-      "assetStatus": "PENDING_INPUT",
+      "assetId": "S21_MOTION",
+      "assetStatus": "PENDING_VERIFICATION",
       "productionTool": "ChatGPT Image + Nano Banana + Google Flow",
       "batch": "Batch-01",
-      "sky": "calm muted river water (#4A7478)",
+      "sky": "cheering riverside bank, verdant trees and wide overcast river sky above the racing dragon boats (#4A7478)",
       "skyHex": "#4A7478",
       "subjectHex": "#7A3422",
       "ink": "light",
-      "arcCarrier": "高俯角拍摄合江弧形河堤/赛段水岸线，龙舟团队于下方江面破浪划桨",
-      "subject": "A high-angle documentary shot of traditional Hejiang dragon boat racing in Huazhou, paddlers driving painted wooden dragon boats across dark-teal river water below a curved near embankment.",
+      "arcCarrier": "合江前景弧形河堤/水波弧线（上方展现传统龙舟竞渡、对岸乡树与江天纵深）",
+      "subject": "A documentary high-angle view of traditional Hejiang dragon boat racing in Huazhou, where the curving foreground embankment/wake forms the shared horizon anchor while painted wooden dragon boats, synchronized paddlers, river ripples, and cheering riverside trees unfold above.",
       "medium": "High-angle documentary video clip (Flow)",
       "light": "overcast natural daylight with crisp paddle spray",
-      "finish": "Keep near curved embankment locked on the 47%/14% arc; dynamic paddle strokes and spray unfold cleanly below."
+      "finish": "Keep near curved embankment locked on the 47%/14% arc; dynamic paddle strokes and spray unfold cleanly below.",
+      "compositionCategory": "D_HUMAN_NARRATIVE",
+      "backgroundType": "合江沿岸观赛乡邻、绿岸远树与开阔江天",
+      "spatialScale": "高角度纪实机位",
+      "motionDesign": "Flow 龙舟前行与同步划桨水花",
+      "visualComplexity": "极高"
     },
     {
       "id": "S22",
@@ -527,7 +632,12 @@
       "subject": "Four painted wooden folk masks resting below the curved rim of a dark wooden circular display table.",
       "medium": "Studio still-life photograph (P06 — pending ICH mask verification)",
       "light": "soft warm museum key light",
-      "finish": "Candidate slot retained for animatic; MUST complete 化州市文化馆 archival mask check or replace before release."
+      "finish": "Candidate slot retained for animatic; MUST complete 化州市文化馆 archival mask check or replace before release.",
+      "compositionCategory": "D_HUMAN_NARRATIVE",
+      "backgroundType": "民俗文化展演木构棚架暗调柔焦",
+      "spatialScale": "正平视民俗静物",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "中高"
     },
     {
       "id": "S23",
@@ -550,7 +660,12 @@
       "subject": "Traditional Huazhou rod puppets in embroidered Cantonese-opera costumes framed just beneath a curved wooden puppet stage rail.",
       "medium": "Documentary stage still-life photograph",
       "light": "warm theater spotlight from side-front",
-      "finish": "Verify real Huazhou rod-puppet craft proportions and costume colors from local ICH references."
+      "finish": "Verify real Huazhou rod-puppet craft proportions and costume colors from local ICH references.",
+      "compositionCategory": "D_HUMAN_NARRATIVE",
+      "backgroundType": "粤西传统木偶戏台帷幔与暖舞台灯深景",
+      "spatialScale": "舞台前沿平视",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "中高"
     },
     {
       "id": "S24",
@@ -573,7 +688,12 @@
       "subject": "A serene architectural study of Baimei Academy's weathered brick courtyard and curved stone threshold in Huazhou, evoking quiet scholarly and revolutionary heritage.",
       "medium": "Architectural detail photograph",
       "light": "gentle diffused morning light on aged grey-red brick",
-      "finish": "Ground strictly in verified Huazhou Baimei Academy / Gancun site photographs."
+      "finish": "Ground strictly in verified Huazhou Baimei Academy / Gancun site photographs.",
+      "compositionCategory": "C_ARCHITECTURE",
+      "backgroundType": "白梅书院青砖古树院落与晨曦天空",
+      "spatialScale": "院落建筑细部",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "中高"
     },
     {
       "id": "S25",
@@ -585,10 +705,10 @@
       "title": "化州年例 · 满桌欢宴",
       "catalogRef": "#7 化州年例",
       "mediaType": "still",
-      "assetId": "P07",
+      "assetId": "P07_V2_ENV",
       "assetStatus": "PENDING_VERIFICATION",
       "productionTool": "Existing Asset (P07 — Updated Creative Rule, Compliance Pending)",
-      "sky": "flat deep maroon (#30090B)",
+      "sky": "warm softly blurred Western Guangdong village Nianli festive courtyard with subtle red lanterns at dusk (#30090B)",
       "skyHex": "#30090B",
       "subjectHex": "#9F171E",
       "ink": "light",
@@ -596,7 +716,12 @@
       "subject": "Festive Huazhou Nianli banquet spread on a red-cloth round table with poached chicken, braised pork belly, boiled shrimp, steamed fish and a single red carton in the lower foreground.",
       "medium": "Studio banquet photograph (updated P07)",
       "light": "warm festive top-front illumination",
-      "finish": "Updated creative rule passes geometry & visual composition; pre-release trademark/compliance check required before public distribution."
+      "finish": "Preserve the clean red-cloth round table arc, all core dishes, AND the single red '王老古' carton in the lower-center foreground; enrich backdrop with warm bokeh Nianli courtyard lanterns.",
+      "compositionCategory": "D_HUMAN_NARRATIVE",
+      "backgroundType": "粤西乡村年例灯笼庭院暖夜浅景深（保留王老古纸箱）",
+      "spatialScale": "高斜俯视宴席",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "高"
     },
     {
       "id": "S26",
@@ -619,7 +744,12 @@
       "subject": "Macro close-up of rolled Huazhou Zhuchanglu rice-noodle rolls sprinkled with toasted sesame and chives on a curved ceramic plate edge.",
       "medium": "Macro texture food photograph",
       "light": "crisp side light revealing translucent rice sheet texture",
-      "finish": "Keep instantly readable in 8 frames (0.267s) via high-contrast sesame & green chive specks."
+      "finish": "Keep instantly readable in 8 frames (0.267s) via high-contrast sesame & green chive specks.",
+      "compositionCategory": "B_CONTEXTUAL_PHOTO",
+      "backgroundType": "简洁浅米石器与街边晨雾极简虚化",
+      "spatialScale": "极端微距快切",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "低中"
     },
     {
       "id": "S27",
@@ -643,7 +773,12 @@
       "subject": "Deterministic twilight ink-wash water surface with golden horizon shimmer anchored directly to the 47%/14% parabola.",
       "medium": "Deterministic Remotion SVG procedural scene (verified PROC_JIANJIANG)",
       "light": "warm amber horizon reflection",
-      "finish": "Reuse verified PROC_JIANJIANG."
+      "finish": "Reuse verified PROC_JIANJIANG.",
+      "compositionCategory": "E_ARTISTIC",
+      "backgroundType": "程序化暮色鉴江渐变水墨空间",
+      "spatialScale": "程序化正面",
+      "motionDesign": "确定性 SVG 水波相位",
+      "visualComplexity": "极简"
     },
     {
       "id": "S28",
@@ -666,7 +801,12 @@
       "subject": "High-contrast tactile close-up of crisp guava/mango slices dusted with aromatic sand-ginger chili salt resting below a dark ceramic arc.",
       "medium": "Tactile macro still life",
       "light": "crisp raking light showing spice granules and crisp fruit gloss",
-      "finish": "Strong color contrast against S27 twilight blue for rapid 8-frame punch."
+      "finish": "Strong color contrast against S27 twilight blue for rapid 8-frame punch.",
+      "compositionCategory": "B_CONTEXTUAL_PHOTO",
+      "backgroundType": "深暗木案果摊暖影简洁衬底",
+      "spatialScale": "高反差微距",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "低中"
     },
     {
       "id": "S29",
@@ -689,7 +829,12 @@
       "subject": "An 8-frame raking-light sequence sweeping softly across weathered Lingnan gray ceramic roof-tile relief and carved wood texture.",
       "medium": "Deterministic 8-frame PNG sequence (3D/raking-light photo fallback)",
       "light": "slowly sweeping raking directional light",
-      "finish": "No deformed landmarks; focus purely on authentic tactile tile/wood craft geometry."
+      "finish": "No deformed landmarks; focus purely on authentic tactile tile/wood craft geometry.",
+      "compositionCategory": "C_ARCHITECTURE",
+      "backgroundType": "素净古纸米白与浅雕梁架景深",
+      "spatialScale": "构件微距序列",
+      "motionDesign": "8 帧确定性掠射光扫掠",
+      "visualComplexity": "中"
     },
     {
       "id": "S30",
@@ -712,7 +857,12 @@
       "subject": "Warm torch-lit golden rice sheaves woven across a convex harvest basket rim, evoking the ancient autumn rhythm of Helou folk dance.",
       "medium": "Atmospheric macro photograph",
       "light": "warm firelight glow from below against deep night background",
-      "finish": "Keep glowing rice-ear arc crisp and cleanly below the 47%/14% curve."
+      "finish": "Keep glowing rice-ear arc crisp and cleanly below the 47%/14% curve.",
+      "compositionCategory": "D_HUMAN_NARRATIVE",
+      "backgroundType": "秋夜村场微弱火把余烬暖光虚化",
+      "spatialScale": "暗调近景快切",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "低中"
     },
     {
       "id": "S31",
@@ -736,7 +886,12 @@
       "subject": "Original deterministic botanical line-art horizon inspired by Huajuhong citrus veins and leaf ribs, pulsing gently across 8 frames.",
       "medium": "Deterministic Remotion SVG procedural study (DRAFT)",
       "light": "clean graphic contrast",
-      "finish": "Original geometric art; NOT a repetitive macro photo of sliced pomelo."
+      "finish": "Original geometric art; NOT a repetitive macro photo of sliced pomelo.",
+      "compositionCategory": "E_ARTISTIC",
+      "backgroundType": "宣纸米白几何留白与果叶脉络",
+      "spatialScale": "程序化正面",
+      "motionDesign": "确定性 SVG 叶脉脉动",
+      "visualComplexity": "极简"
     },
     {
       "id": "S32",
@@ -760,7 +915,12 @@
       "subject": "Deterministic layered cut-paper and ink silhouette horizon evoking the meeting of Jianjiang and Luo Rivers.",
       "medium": "Deterministic Remotion SVG procedural study (DRAFT)",
       "light": "layered rim glow",
-      "finish": "6-frame fast-cut graphic anchor; crisp contrast against S31 light parchment."
+      "finish": "6-frame fast-cut graphic anchor; crisp contrast against S31 light parchment.",
+      "compositionCategory": "E_ARTISTIC",
+      "backgroundType": "深青夜水与剪纸层叠山影",
+      "spatialScale": "程序化正面",
+      "motionDesign": "确定性 SVG 双江剪纸波动",
+      "visualComplexity": "低中"
     },
     {
       "id": "S33",
@@ -783,7 +943,12 @@
       "subject": "A 6-frame deterministic light-sweep sequence over the curved shoulder of an understated Lingnan stoneware vessel.",
       "medium": "Deterministic 6-frame PNG sequence",
       "light": "warm museum rim sweep",
-      "finish": "Bright warm background alternating with S32 dark ink and S34 night blue."
+      "finish": "Bright warm background alternating with S32 dark ink and S34 night blue.",
+      "compositionCategory": "E_ARTISTIC",
+      "backgroundType": "素雅博物馆暖光壁面留白",
+      "spatialScale": "器物肩部序列",
+      "motionDesign": "6 帧确定性光线扫掠",
+      "visualComplexity": "低中"
     },
     {
       "id": "S34",
@@ -795,19 +960,24 @@
       "title": "化州夜色 · 两江灯火",
       "catalogRef": "Geo",
       "mediaType": "still",
-      "assetId": null,
-      "assetStatus": "PENDING_INPUT",
+      "assetId": "S34",
+      "assetStatus": "PENDING_VERIFICATION",
       "productionTool": "ChatGPT Image + Nano Banana (Ref-Locked)",
       "batch": "Batch-01",
-      "sky": "clean deep dusk-night sky (#121E2D)",
+      "sky": "authentic blue-hour Huazhou riverside skyline, illuminated bridges and deep twilight sky (#121E2D)",
       "skyHex": "#121E2D",
       "subjectHex": "#C88D48",
       "ink": "light",
-      "arcCarrier": "高俯角两江城区弧形堤岸夜景与水中暖色灯影",
-      "subject": "A reference-verified twilight-night high-oblique view of Huazhou's riverside promenade arc illuminated by warm bridge and street reflections across dark river water.",
+      "arcCarrier": "一江两岸滨江栈道弧形栏缘（上方呈现真实化州夜色楼群灯火与深蓝天际）",
+      "subject": "A twilight-night photograph of the Jianjiang and Luojiang riverfront in Huazhou, where a foreground curved riverside promenade parapet defines the shared horizon while authentic low-to-mid-rise riverside lights, bridges and warm water reflections glow beneath a deep blue-hour sky.",
       "medium": "Twilight urban riverside photograph",
       "light": "blue-hour ambient sky and warm golden riverside streetlamps",
-      "finish": "Ground in real Huazhou Jianjiang/Luojiang riverside promenade; keep all buildings strictly below the curved embankment/skyline envelope so upper sky stays clean."
+      "finish": "Ground in real Huazhou Jianjiang/Luojiang riverside promenade; keep all buildings strictly below the curved embankment/skyline envelope so upper sky stays clean.",
+      "compositionCategory": "A_LANDSCAPE",
+      "backgroundType": "化州一江两岸真实暮蓝夜空与滨江低层灯火",
+      "spatialScale": "高俯角城市夜景",
+      "motionDesign": "全局连续微推",
+      "visualComplexity": "中高"
     },
     {
       "id": "S35",
@@ -831,7 +1001,12 @@
       "subject": "An original dark-indigo and warm-terracotta procedural horizon blending abstract river ribbons into a calm glowing dawn arc, bridging directly into the EndCard.",
       "medium": "Deterministic Remotion SVG procedural finale bridge (DRAFT)",
       "light": "restrained warm amber dawn rim matching S36 EndCard",
-      "finish": "Explicitly replaces rejected golden citrus-planet concept; matches S36 frame 600 palette & 47%/14% arc seamlessly."
+      "finish": "Explicitly replaces rejected golden citrus-planet concept; matches S36 frame 600 palette & 47%/14% arc seamlessly.",
+      "compositionCategory": "E_ARTISTIC",
+      "backgroundType": "两江微光城市天际线与破晓晨弧",
+      "spatialScale": "程序化正面桥接",
+      "motionDesign": "确定性灯火呼吸与晨晖过渡",
+      "visualComplexity": "低中"
     },
     {
       "id": "S36",
@@ -855,7 +1030,13 @@
       "subject": "Hard cut into silence and dawn horizon, revealing the Chinese title hierarchy (广东 · 化州 / 化州 · 一城万象 / HUAZHOU — A WORLD WITHIN / 一城万象，一味乡愁) before fading back to the bare opening horizon.",
       "medium": "Deterministic Remotion EndCard + Limb",
       "light": "warm dawn glow returning to frame 0 state",
-      "finish": "Draft typography hierarchy subject to final brand copy review; frame 719 loops seamlessly into frame 0."
+      "finish": "Draft typography hierarchy subject to final brand copy review; frame 719 loops seamlessly into frame 0.",
+      "compositionCategory": "E_ARTISTIC",
+      "backgroundType": "无字破晓晨弧闭环与中文片尾层级",
+      "spatialScale": "程序化正面书挡",
+      "motionDesign": "片尾排版淡入淡出归零闭环",
+      "visualComplexity": "极简"
     }
-  ]
+  ],
+  "visualDirectionVersion": "2.0"
 }

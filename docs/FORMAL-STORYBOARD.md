@@ -1,8 +1,8 @@
 # 《化州 · 一城万象》正式 36 镜头导演分镜总表
 
-**版本**：Formal Storyboard v1.0（2026-12-09）  
+**版本**：Formal Storyboard v2.0（Visual Direction Rebaseline & Batch-01 Qualify，2026-12-10）  
 **规格锁定**：`1920×1080`（16:9）· `30 FPS` · 精确 **`720 帧` / `24.000 秒`** · 精确 **`36 镜`** · Shared Horizon `y(x) = 507.6 + 151.2 × ((x - 960)/960)²`  
-**数据源真值**：[film.config.json](../film/data/film.config.json) · [shotlist.json](../film/data/shotlist.json) · [timeline.json](../film/data/timeline.json)
+**数据源真值**：[film.config.json](../film/data/film.config.json) · [shotlist.json](../film/data/shotlist.json) · [timeline.json](../film/data/timeline.json) · [VISUAL-DIRECTION.md](VISUAL-DIRECTION.md)
 
 ---
 
@@ -37,15 +37,15 @@
 | 镜号 | 段落 | 区间 `[from,to)` | 帧 | 文化主题 | 选题库编号 | 媒介 | 资产映射 / 批次 | 物理圆弧载体 | 视觉/文化门禁状态 |
 |---|---|---|---:|---|---|---|---|---|---|
 | `S01` | OPEN | `[0,48)` | 48 | 序章·橘州晨弧 | Brand | `procedural` | `PROC_OPEN_LIMB` | 程序化星球晨弧 | `PASS`（代码可渲染） |
-| `S02` | A | `[48,78)` | 30 | 鉴江·碧波东来 | Geo | `video` | **Batch-01** | 鉴江实景凸形内岸林木堤岸线 | `PENDING_INPUT`（待实拍参考+生成） |
-| `S03` | A | `[78,108)` | 30 | 石龙山·苍翠山脊 | #29 | `still` | **Batch-01** | 石龙山连续圆缓林冠山脊线 | `PENDING_INPUT`（待实景参考+生成） |
-| `S04` | A | `[108,138)` | 30 | 化橘红·鲜果初见 | #1 | `still` | **`P01`** | 竹篮后沿（带绒鲜化橘红） | `PASS`（已验收复用） |
+| `S02` | A | `[48,78)` | 30 | 鉴江·碧波东来 | Geo | `video` | **`S02_MOTION` (Batch-01)** | 鉴江实景凸形内岸林木堤岸线 | 几何/动态 `PASS`（`[0,30)` MCI 30fps，Flow `Veo 3.1 Lite` 10点）；文化实景核对 **`PENDING_VERIFICATION`** |
+| `S03` | A | `[78,108)` | 30 | 石龙山·苍翠山脊 | #29 | `still` | **`S03` (Batch-01)** | 石龙山连续圆缓林冠山脊线 | 几何/视觉 `PASS`（`MAE=0.00px`）；实拍参考对比 **`PENDING_VERIFICATION`** |
+| `S04` | A | `[108,138)` | 30 | 化橘红·鲜果初见 | #1 | `still` | **`P01_V2_ENV`** | 竹篮后沿（带绒鲜化橘红+果园景深） | **`PASS`**（`MAE=0.95px`，保留原图 `P01.png`） |
 | `S05` | A | `[138,168)` | 30 | 广垦·热带农园坡 | #10 | `still` | Batch-02 | 热带农园丘陵果林冠层弧坡 | `PENDING_INPUT` |
 | `S06` | A | `[168,198)` | 30 | 罗江·烟水轻舟 | Geo | `video` | Batch-02 | 罗江弧形近岸绿堤与水面交界 | `PENDING_INPUT` |
 | `S07` | A | `[198,228)` | 30 | 橘红·古法炮制 | #12/#13 | `still` | Batch-02 | 晒制七爪与胎果竹匾后沿 | `PENDING_INPUT` |
 | `S08` | A | `[228,258)` | 30 | 龙湾·绿野田垄 | #34 | `still` | Batch-02 | 乡野生态缓坡绿丘与田埂 | `PENDING_INPUT` |
-| `S09` | A | `[258,288)` | 30 | 两江交汇·水城相拥 | Geo | `video` | **Batch-01** | 鉴江罗江交汇处凸形亲水护岸 | `PENDING_INPUT`（待实景参考+生成） |
-| `S10` | B | `[288,306)` | 18 | 拖罗饼·椰丝酥香 | #2 | `still` | **`P02`** | 拖罗饼烤制酥皮远侧圆弧 | `PASS`（已验收复用） |
+| `S09` | A | `[258,288)` | 30 | 两江交汇·水城相拥 | Geo | `video` | **`S09_MOTION` (Batch-01)** | 鉴江罗江交汇处凸形亲水护岸 | 几何/栏杆 `PASS`（微幅环境航流 30fps MCI，Flow 10点）；实景地图对比 **`PENDING_VERIFICATION`** |
+| `S10` | B | `[288,306)` | 18 | 拖罗饼·椰丝酥香 | #2 | `still` | **`P02_V2_ENV`** | 拖罗饼烤制酥皮远侧圆弧+传统工坊 | **`PASS`**（`MAE=0.71px`，保留原图 `P02.png`） |
 | `S11` | B | `[306,324)` | 18 | 簸箕炊·竹篾米香 | #11 | `still` | Batch-02 | 浅编织竹簸箕远侧圆沿 | `PENDING_INPUT` |
 | `S12` | B | `[324,342)` | 18 | 清汤牛杂·微沸鲜香 | #3 | `video` | **`P03_MOTION`** | 不锈钢汤锅远侧金属沿口 | `PASS`（建议采用 30fps MCI 派生切片 `[6,24)`） |
 | `S13` | B | `[342,360)` | 18 | 田艾籺·青艾手作 | #19 | `still` | Batch-02 | 垫芭蕉叶粗陶圆盘远沿 | `PENDING_INPUT` |
@@ -53,14 +53,14 @@
 | `S15` | B | `[378,396)` | 18 | 香油鸡·金皮温润 | #4/#16 | `still` | **`P04`** | 白瓷圆盘后沿 | `PASS`（已验收复用） |
 | `S16` | B | `[396,414)` | 18 | 笪桥风味·蒸鸡瓜干 | #8/#25 | `still` | Batch-02 | 厚边土陶圆盘远沿 | `PENDING_INPUT` |
 | `S17` | B | `[414,432)` | 18 | 化州糖水·清润甘甜 | #5 | `still` | **`P05`** | 白瓷大碗后沿 | `PASS`（已验收复用） |
-| `S18` | C | `[432,444)` | 12 | 化州学宫·泮池石栏 | #9 | `still` | **Batch-01** | 化州学宫实景弧形石构护栏/月台边 | `PENDING_INPUT`（强参考锁形制） |
-| `S19` | C | `[444,456)` | 12 | 化州鼓楼·州城记忆 | #14 | `still` | **Batch-01** | 化州鼓楼拱券基座/前庭石台弧缘 | `PENDING_INPUT`（强参考锁形制） |
-| `S20` | C | `[456,468)` | 12 | 文光塔·宝山古韵 | #15/#31 | `still` | **Batch-01** | 宝山绿丘弧形坡顶（塔身居中下沉） | `PENDING_INPUT`（强参考锁形制） |
-| `S21` | C | `[468,480)` | 12 | 合江龙舟·破浪竞渡 | #24 | `video` | **Batch-01** | 高俯角合江弧形河堤水岸线 | `PENDING_INPUT`（待实景参考+生成） |
+| `S18` | C | `[432,444)` | 12 | 化州学宫·泮池石栏 | #9 | `still` | **`S18` (Batch-01 `v2`)** | 状元桥凸弧石栏+完整大成殿 | 几何/视觉 `PASS`（`MAE=0.00px`，零裁顶）；实地建筑照片比对 **`PENDING_VERIFICATION`** |
+| `S19` | C | `[444,456)` | 12 | 化州鼓楼·州城记忆 | #14 | `still` | Batch-01 (`S19_v3` 候选) | 化州鼓楼弧形前庭石台（高留白） | **`PARTIAL` / 暂缓**（`S19_v3` 弧顶偏低致仿真裁顶 `-107.6 px`，留存 `shots_candidates` 待宽幅重构与实拍核对） |
+| `S20` | C | `[456,468)` | 12 | 文光塔·宝山古韵 | #15/#31 | `still` | Batch-01 (`S20_v3` 候选) | 宝山绿丘弧形坡顶（高留白） | **`PARTIAL` / 暂缓**（`S20_v3` 弧顶偏低致塔尖裁切 `-310.2 px`，留存 `shots_candidates` 待宽幅重构与实拍核对） |
+| `S21` | C | `[468,480)` | 12 | 合江龙舟·破浪竞渡 | #24 | `video` | **`S21_MOTION` (Batch-01)** | 凸弧石砌观赛平台栏杆 | 几何/动态 `PASS`（同步划桨，`[0,30)` MCI 30fps，Lab `8.39px`，Flow 10点）；实地民俗核对 **`PENDING_VERIFICATION`** |
 | `S22` | C | `[480,492)` | 12 | 跳花棚·古傩面具 | #6 | `still` | **`P06`（候选）** | 圆形深木展台后沿（原创布景） | **`PENDING_VERIFICATION`（`CULTURAL_AUTHENTICITY_PENDING`）** |
 | `S23` | C | `[492,504)` | 12 | 木偶戏·指尖春秋 | #21 | `still` | Batch-02 | 传统木偶戏弧形木质戏台前沿 | `PENDING_INPUT` |
 | `S24` | C | `[504,516)` | 12 | 白梅文脉·柑村红色 | #35/#30 | `still` | Batch-02 | 白梅书院弧形青砖门槛/院门边 | `PENDING_INPUT` |
-| `S25` | C | `[516,528)` | 12 | 化州年例·满桌欢宴 | #7 | `still` | **`P07`（新版）** | 红布圆桌洁净后沿 | 几何/视觉 `PASS`；**合规 `PENDING_VERIFICATION`** |
+| `S25` | C | `[516,528)` | 12 | 化州年例·满桌欢宴 | #7 | `still` | **`P07_V2_ENV`** | 红布圆桌后沿+保留“王老古”+庭院灯笼 | 几何/视觉 `PASS`（`MAE=0.96px`，保留原图 `P07.png`）；**合规 `PENDING_VERIFICATION`** |
 | `S26` | D | `[528,536)` | 8 | 猪肠碌水籺·米香肌理 | #17/#18 | `still` | Batch-03 | 粗瓷浅圆盘远侧边缘 | `PENDING_INPUT` |
 | `S27` | D | `[536,544)` | 8 | 鉴江墨韵·水波程序化 | Geo | `procedural` | **`PROC_JIANJIANG`** | 程序化 SVG 鉴江暮色水面共享圆弧 | `PASS`（已验收复用） |
 | `S28` | D | `[544,552)` | 8 | 沙姜果韵·饼模肌理 | #26/#20 | `still` | Batch-03 | 粗陶果盘弧形外缘 | `PENDING_INPUT` |
@@ -69,7 +69,7 @@
 | `S31` | D | `[568,576)` | 8 | 橘香金脉·植物程序纹 | #13 | `procedural` | `PROC_CITRUS_VEINS` | 程序化果叶金脉共享圆弧 | `DRAFT` |
 | `S32` | E | `[576,582)` | 6 | 两江画卷·剪纸水墨 | Geo/#22 | `procedural` | `PROC_CONFLUENCE_INK` | 程序化剪纸山峦与两江银波 | `DRAFT` |
 | `S33` | E | `[582,588)` | 6 | 橘州器物·礼敬光影 | #13/#22 | `sequence` | Batch-03 | 温润陶/铜器肩部弧线光扫 | `PENDING_INPUT` |
-| `S34` | E | `[588,594)` | 6 | 化州夜色·两江灯火 | Geo | `still` | **Batch-01** | 高俯角两江城区弧形夜堤岸线 | `PENDING_INPUT`（待实拍夜景参考） |
+| `S34` | E | `[588,594)` | 6 | 化州夜色·两江灯火 | Geo | `still` | **`S34` (Batch-01 `v3`)** | 高俯角两江城区宽平石栏夜景 | 几何/视觉 `PASS`（`MAE=7.77px`）；实地夜景对比 **`PENDING_VERIFICATION`** |
 | `S35` | E | `[594,600)` | 6 | 归于一城·两江晨晖 | Brand | `procedural` | `PROC_CITY_DAWN` | 程序化两江微光城市地平线（非橘红星球） | `DRAFT` |
 | `S36` | END | `[600,720)` | 120 | 片尾·广东 · 化州 | Brand | `procedural` | `PROC_END_CARD` | 程序化星球晨弧闭环（与 `S01` 帧 0 一致） | `DRAFT`（排版待终审） |
 
@@ -79,7 +79,7 @@
 
 - **方案 A（当前基线，已渲染进导演预演 `DRAFT`）**：B 组 `一方水土`（80 px）→ C 组 `万般烟火`（96 px）→ D/E 组 `皆是化州`（118 px）；片尾：`广东 · 化州`（112 px 主标题）→ `化州 · 一城万象`（46 px 副标题）→ `HUAZHOU — A WORLD WITHIN`（28 px 英文辅助）→ `一城万象，一味乡愁`（40 px 品牌标语）。
 - **方案 B（备选人文诗意版，`DRAFT`）**：B 组 `山海所钟` → C 组 `人间有味` → D/E 组 `此心化州`；片尾同层级结构保持中文主权与留白。
-- **排版检查结果**：思源宋体 `NotoSerifSC.ttf` 搭配 `letterSpacing: '0.12em'` 在 1080p 弧顶上方 `32 px` 处呼吸自然，四周安全区留白充裕，无与共享圆弧或画面主体的碰触冲突。
+- **排版检查结果**：思源宋体 `NotoSerifSC.ttf` 搭配 `letterSpacing: '0.12em'` 与 [Headline.tsx](../film/src/Headline.tsx) `max(gapAboveApex, 0.058) × H`（约 `62.6 px`），经 `TypographySafetyQA` 对 B/C/D/E 组与片尾（`f296–f645`）1080p 真实像素对照检验，`pixelsBelowArc = 0`，含柔影最下缘距共享圆弧安全间距实测 **`39.36 px – 78.64 px`**（全部 `≥ 32 px`），绝不侵入弧下主体区。
 
 ---
 

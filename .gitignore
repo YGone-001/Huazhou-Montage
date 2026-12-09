@@ -39,6 +39,8 @@ temp/
 /film/out/
 /film/public/shots/
 /film/public/pilot_shots/
+/film/public/shots_candidates/
+/film/public/shots_registered/
 /film/public/audio/
 /film/public/videos_raw/
 /film/public/videos_derived/
@@ -54,6 +56,15 @@ temp/
 !/film/reference/arc-guide-annotated.png
 !/film/reference/SHOT-REFERENCES.md
 
-# Publish the seven source PNGs authorized for this production baseline.
+# Publish only qualified original baseline and Batch-01/v2 stills.
 /film/public/shots_raw/*
 !/film/public/shots_raw/P0[1-7].png
+!/film/public/shots_raw/P01_v2_env.jpg
+!/film/public/shots_raw/P02_v2_env.jpg
+!/film/public/shots_raw/P07_v2_env.jpg
+!/film/public/shots_raw/S02.jpg
+!/film/public/shots_raw/S03.jpg
+!/film/public/shots_raw/S09.jpg
+!/film/public/shots_raw/S18.jpg
+!/film/public/shots_raw/S21.jpg
+!/film/public/shots_raw/S34.jpg

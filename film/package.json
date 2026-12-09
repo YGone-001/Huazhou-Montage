@@ -11,7 +11,11 @@
     "pilot:render": "remotion render src/pilot.tsx SevenIconsPilot out/HUAZHOU-SEVEN-ICONS-PILOT.mp4 --codec=h264 --crf=16 --muted --timeout=90000",
     "pilot:qa": "python scripts/check_pilot.py",
     "hybrid:render": "remotion render src/hybrid-pilot.tsx HybridMediaPilot out/HUAZHOU-HYBRID-MEDIA-PILOT.mp4 --props=out/hybrid-pilot-spec.json --codec=h264 --crf=16 --muted --timeout=90000",
+    "visual-pilot:render": "remotion render src/visual-direction-pilot.tsx VisualDirectionPilotReview out/HUAZHOU-VISUAL-DIRECTION-PILOT.mp4 --codec=h264 --crf=16 --muted --concurrency=2 --timeout=180000",
+    "visual-pilot:rhythm": "remotion render src/visual-direction-pilot.tsx VisualDirectionPilotRhythm out/HUAZHOU-VISUAL-DIRECTION-PILOT-RHYTHM.mp4 --codec=h264 --crf=16 --muted --concurrency=2 --timeout=180000",
     "animatic:render": "remotion render src/director-animatic.tsx DirectorAnimatic out/HUAZHOU-DIRECTOR-ANIMATIC.mp4 --codec=h264 --crf=18 --muted --concurrency=2 --timeout=180000",
+    "animatic:v2": "remotion render src/director-animatic.tsx DirectorAnimaticV2 out/HUAZHOU-DIRECTOR-ANIMATIC-V2.mp4 --codec=h264 --crf=17 --muted --concurrency=2 --timeout=180000",
+    "animatic:v2:diag": "remotion render src/director-animatic.tsx DirectorAnimaticV2Diagnostic out/HUAZHOU-DIRECTOR-ANIMATIC-V2-DIAGNOSTIC.mp4 --codec=h264 --crf=18 --muted --concurrency=2 --timeout=180000",
     "test:mixed-media": "python scripts/test_mixed_media.py",
     "still": "remotion still src/index.ts HorizonFilm"
   },

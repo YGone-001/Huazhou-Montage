@@ -20,13 +20,18 @@
    "catalogRef": "Geo",
    "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
-   "ink": "light",
+   "assetId": "S02_MOTION",
+   "assetStatus": "PENDING_VERIFICATION",
+   "ink": "dark",
    "skyHex": "#62969A",
    "subjectHex": "#2F5841",
-   "arcCarrier": "鉴江实景凸形内岸林木堤岸线",
-   "batch": "Batch-01"
+   "arcCarrier": "鉴江前景实景凸形林木堤岸线（上方保留开阔水面、远山晨雾与天空纵深）",
+   "batch": "Batch-01",
+   "compositionCategory": "A_LANDSCAPE",
+   "backgroundType": "鉴江上游远山晨雾与真实河面",
+   "spatialScale": "航拍江河广域",
+   "motionDesign": "Flow 江面微风涟漪下游流动",
+   "visualComplexity": "高"
   },
   {
    "id": "S03",
@@ -39,13 +44,18 @@
    "catalogRef": "#29 石龙山森林公园",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "S03",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#9EB7C2",
    "subjectHex": "#2C4B38",
-   "arcCarrier": "石龙山连绵圆缓林冠山脊线",
-   "batch": "Batch-01"
+   "arcCarrier": "石龙山前景连续林冠山脊线（上方展现远山层叠与晨雾天空）",
+   "batch": "Batch-01",
+   "compositionCategory": "A_LANDSCAPE",
+   "backgroundType": "石龙山薄雾层林与粤西晨空",
+   "spatialScale": "远距长焦山脊",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "高"
   },
   {
    "id": "S04",
@@ -58,13 +68,18 @@
    "catalogRef": "#1 化橘红",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": "P01",
+   "assetId": "P01_V2_ENV",
    "assetStatus": "PASS",
    "ink": "light",
    "skyHex": "#112E29",
    "subjectHex": "#6F883B",
    "arcCarrier": "盛满带绒鲜化橘红果的竹篮后沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "浅景深岭南化橘红种植园晨光散景",
+   "spatialScale": "近景果篮微距",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S05",
@@ -83,7 +98,12 @@
    "skyHex": "#B6CCC2",
    "subjectHex": "#456B3D",
    "arcCarrier": "热带农园丘陵果林连续冠层弧坡",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "A_LANDSCAPE",
+   "backgroundType": "热带农园远丘与晴朗晨天",
+   "spatialScale": "丘陵环境摄影",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中高"
   },
   {
    "id": "S06",
@@ -102,7 +122,12 @@
    "skyHex": "#8CA5B0",
    "subjectHex": "#2D4249",
    "arcCarrier": "罗江弧形近岸绿堤与水面交界",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "A_LANDSCAPE",
+   "backgroundType": "罗江清晨薄雾村树与水面远岸",
+   "spatialScale": "近岸斜俯视",
+   "motionDesign": "Flow 缓流倒影微动",
+   "visualComplexity": "高"
   },
   {
    "id": "S07",
@@ -121,7 +146,12 @@
    "skyHex": "#E9DECB",
    "subjectHex": "#7A5434",
    "arcCarrier": "晒制七爪化橘红与干燥胎果的浅竹匾后沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "传统竹棚晒场与暖阳木架柔焦背景",
+   "spatialScale": "微距棚拍/晒场",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S08",
@@ -140,7 +170,12 @@
    "skyHex": "#B3C9AE",
    "subjectHex": "#4D6F3A",
    "arcCarrier": "乡野生态缓坡绿丘与田埂弧线",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "A_LANDSCAPE",
+   "backgroundType": "龙湾乡野远村薄云与开阔水田",
+   "spatialScale": "田园环境平视",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中高"
   },
   {
    "id": "S09",
@@ -153,13 +188,18 @@
    "catalogRef": "Geo",
    "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
-   "ink": "light",
+   "assetId": "S09_MOTION",
+   "assetStatus": "PENDING_VERIFICATION",
+   "ink": "dark",
    "skyHex": "#7EA9AC",
    "subjectHex": "#3A5451",
-   "arcCarrier": "鉴江与罗江交汇处凸形亲水护岸弧线",
-   "batch": "Batch-01"
+   "arcCarrier": "鉴江与罗江交汇前景弧形护岸线（上方展示真实双江交汇水系与化州城区天际线）",
+   "batch": "Batch-01",
+   "compositionCategory": "A_LANDSCAPE",
+   "backgroundType": "化州城区滨江天际线与两江交汇水面",
+   "spatialScale": "高空斜俯视",
+   "motionDesign": "Flow 双江缓流交融",
+   "visualComplexity": "高"
   },
   {
    "id": "S10",
@@ -172,13 +212,18 @@
    "catalogRef": "#2 化州拖罗饼",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": "P02",
+   "assetId": "P02_V2_ENV",
    "assetStatus": "PASS",
    "ink": "light",
    "skyHex": "#5C1F1A",
    "subjectHex": "#C88A40",
    "arcCarrier": "金黄烤制拖罗饼远侧圆弧外缘",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "暖光传统手工糕饼工坊木架柔焦环境",
+   "spatialScale": "近景剖面静物",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S11",
@@ -197,7 +242,12 @@
    "skyHex": "#E6D0A2",
    "subjectHex": "#DFD9CB",
    "arcCarrier": "浅编织竹簸箕远侧圆沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "晨光岭南老街市井早餐木桌浅景深",
+   "spatialScale": "桌面斜俯拍",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S12",
@@ -216,7 +266,12 @@
    "skyHex": "#192B35",
    "subjectHex": "#98754D",
    "arcCarrier": "不锈钢汤锅远侧金属沿口",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "夜摊热灶氛围暗调环境（保留 P03_MOTION）",
+   "spatialScale": "近景汤锅固定机位",
+   "motionDesign": "Flow 清汤微沸对流(30fps MCI)",
+   "visualComplexity": "中"
   },
   {
    "id": "S13",
@@ -235,7 +290,12 @@
    "skyHex": "#414B47",
    "subjectHex": "#5D704F",
    "arcCarrier": "垫着芭蕉叶的粗陶圆盘远沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "农家木案板与暖窗光柔焦环境",
+   "spatialScale": "近景手作食品",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S14",
@@ -254,7 +314,12 @@
    "skyHex": "#E5C5A3",
    "subjectHex": "#A66324",
    "arcCarrier": "素面青白瓷茶盏远侧口沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "静谧中式茶室木格窗柔光虚化",
+   "spatialScale": "微距茶盏机位",
+   "motionDesign": "Flow 茶汤琥珀涟漪微漾",
+   "visualComplexity": "中"
   },
   {
    "id": "S15",
@@ -273,7 +338,12 @@
    "skyHex": "#183A2C",
    "subjectHex": "#D7A84E",
    "arcCarrier": "白瓷圆盘后沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "岭南厨房或暖调老街大排档虚化环境",
+   "spatialScale": "近景摆盘静物",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S16",
@@ -292,7 +362,12 @@
    "skyHex": "#583629",
    "subjectHex": "#C79B5B",
    "arcCarrier": "厚边土陶炖盅或大圆盘远沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "乡土木质灶台与陶瓮暖光虚化",
+   "spatialScale": "近景地方菜品",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S17",
@@ -311,7 +386,12 @@
    "skyHex": "#4C6881",
    "subjectHex": "#C89E71",
    "arcCarrier": "白瓷大碗后沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "暖灯老街糖水铺木柜柔焦背景",
+   "spatialScale": "近景碗面静物",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S18",
@@ -324,13 +404,18 @@
    "catalogRef": "#9 化州学宫",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "S18",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#34474C",
    "subjectHex": "#8A847A",
-   "arcCarrier": "化州学宫实景大成门台阶/泮池弧形石构护栏或月台边缘",
-   "batch": "Batch-01"
+   "arcCarrier": "化州学宫泮池弧形石栏/石桥或月台护缘（大成殿重檐红墙建筑本体自然挺立于圆弧上方）",
+   "batch": "Batch-01",
+   "compositionCategory": "C_ARCHITECTURE",
+   "backgroundType": "化州学宫大成殿重檐琉璃瓦、红墙与宝山绿树",
+   "spatialScale": "建筑空间中近景",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "高"
   },
   {
    "id": "S19",
@@ -344,12 +429,17 @@
    "mediaType": "still",
    "proceduralVariant": null,
    "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetStatus": "PARTIAL",
    "ink": "dark",
    "skyHex": "#A5BAC6",
    "subjectHex": "#6B4539",
-   "arcCarrier": "化州鼓楼实景拱券台基或前庭弧形石坡/广场护缘",
-   "batch": "Batch-01"
+   "arcCarrier": "化州鼓楼弧形石砌前庭台阶/台基边缘（两层六开间砖木楼阁完整立于弧上）",
+   "batch": "Batch-01",
+   "compositionCategory": "C_ARCHITECTURE",
+   "backgroundType": "化州鼓楼两层六开间砖木楼阁与老城天色",
+   "spatialScale": "古城仰平视",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "高"
   },
   {
    "id": "S20",
@@ -363,12 +453,17 @@
    "mediaType": "still",
    "proceduralVariant": null,
    "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetStatus": "PARTIAL",
    "ink": "dark",
    "skyHex": "#D9D2C4",
    "subjectHex": "#526348",
-   "arcCarrier": "宝山绿丘弧形坡顶（塔身自坡前下沉取景不刺破上方安全区）或塔基弧形石台",
-   "batch": "Batch-01"
+   "arcCarrier": "公园绿丘弧形前景草坡或石栏（九层八面纯花岗岩文光塔作为中远景主体矗立于弧上）",
+   "batch": "Batch-01",
+   "compositionCategory": "C_ARCHITECTURE",
+   "backgroundType": "化州九层八面花岗岩文光塔与晨雾天空",
+   "spatialScale": "公园建筑远中景",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "高"
   },
   {
    "id": "S21",
@@ -381,13 +476,18 @@
    "catalogRef": "#24 合江龙舟",
    "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "S21_MOTION",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#4A7478",
    "subjectHex": "#7A3422",
-   "arcCarrier": "高俯角拍摄合江弧形河堤/赛段水岸线，龙舟团队于下方江面破浪划桨",
-   "batch": "Batch-01"
+   "arcCarrier": "合江前景弧形河堤/水波弧线（上方展现传统龙舟竞渡、对岸乡树与江天纵深）",
+   "batch": "Batch-01",
+   "compositionCategory": "D_HUMAN_NARRATIVE",
+   "backgroundType": "合江沿岸观赛乡邻、绿岸远树与开阔江天",
+   "spatialScale": "高角度纪实机位",
+   "motionDesign": "Flow 龙舟前行与同步划桨水花",
+   "visualComplexity": "极高"
   },
   {
    "id": "S22",
@@ -406,7 +506,12 @@
    "skyHex": "#18252E",
    "subjectHex": "#5D422B",
    "arcCarrier": "深色木质圆形展台后沿（原创布景）",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "D_HUMAN_NARRATIVE",
+   "backgroundType": "民俗文化展演木构棚架暗调柔焦",
+   "spatialScale": "正平视民俗静物",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中高"
   },
   {
    "id": "S23",
@@ -425,7 +530,12 @@
    "skyHex": "#1F2739",
    "subjectHex": "#9A4A33",
    "arcCarrier": "传统木偶戏弧形木质戏台前沿/帷幔弧边",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "D_HUMAN_NARRATIVE",
+   "backgroundType": "粤西传统木偶戏台帷幔与暖舞台灯深景",
+   "spatialScale": "舞台前沿平视",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中高"
   },
   {
    "id": "S24",
@@ -444,7 +554,12 @@
    "skyHex": "#D8D0C0",
    "subjectHex": "#5E4F45",
    "arcCarrier": "白梅书院院落月门或青砖弧形门槛近景",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "C_ARCHITECTURE",
+   "backgroundType": "白梅书院青砖古树院落与晨曦天空",
+   "spatialScale": "院落建筑细部",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中高"
   },
   {
    "id": "S25",
@@ -457,13 +572,18 @@
    "catalogRef": "#7 化州年例",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": "P07",
+   "assetId": "P07_V2_ENV",
    "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#30090B",
    "subjectHex": "#9F171E",
    "arcCarrier": "红布圆桌洁净后沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "D_HUMAN_NARRATIVE",
+   "backgroundType": "粤西乡村年例灯笼庭院暖夜浅景深（保留王老古纸箱）",
+   "spatialScale": "高斜俯视宴席",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "高"
   },
   {
    "id": "S26",
@@ -482,7 +602,12 @@
    "skyHex": "#E3DAC8",
    "subjectHex": "#C9B99B",
    "arcCarrier": "粗瓷浅圆盘远侧边缘",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "简洁浅米石器与街边晨雾极简虚化",
+   "spatialScale": "极端微距快切",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "低中"
   },
   {
    "id": "S27",
@@ -501,7 +626,12 @@
    "skyHex": "#172334",
    "subjectHex": "#1B2630",
    "arcCarrier": "程序化 SVG 鉴江暮色水面共享圆弧",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "E_ARTISTIC",
+   "backgroundType": "程序化暮色鉴江渐变水墨空间",
+   "spatialScale": "程序化正面",
+   "motionDesign": "确定性 SVG 水波相位",
+   "visualComplexity": "极简"
   },
   {
    "id": "S28",
@@ -520,7 +650,12 @@
    "skyHex": "#2D1E26",
    "subjectHex": "#B66F45",
    "arcCarrier": "老木月饼模或粗陶果盘弧形外缘",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "深暗木案果摊暖影简洁衬底",
+   "spatialScale": "高反差微距",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "低中"
   },
   {
    "id": "S29",
@@ -539,7 +674,12 @@
    "skyHex": "#DFD3BD",
    "subjectHex": "#52585E",
    "arcCarrier": "Lingnan 灰瓦或木雕拱构件弧形外缘",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "C_ARCHITECTURE",
+   "backgroundType": "素净古纸米白与浅雕梁架景深",
+   "spatialScale": "构件微距序列",
+   "motionDesign": "8 帧确定性掠射光扫掠",
+   "visualComplexity": "中"
   },
   {
    "id": "S30",
@@ -558,7 +698,12 @@
    "skyHex": "#14181F",
    "subjectHex": "#C88E3C",
    "arcCarrier": "编织稻草箩筐或火把光照下的金黄稻穗弧丘",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "D_HUMAN_NARRATIVE",
+   "backgroundType": "秋夜村场微弱火把余烬暖光虚化",
+   "spatialScale": "暗调近景快切",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "低中"
   },
   {
    "id": "S31",
@@ -577,7 +722,12 @@
    "skyHex": "#E8DEC8",
    "subjectHex": "#264336",
    "arcCarrier": "程序化深绿果皮与金色叶脉共享圆弧",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "E_ARTISTIC",
+   "backgroundType": "宣纸米白几何留白与果叶脉络",
+   "spatialScale": "程序化正面",
+   "motionDesign": "确定性 SVG 叶脉脉动",
+   "visualComplexity": "极简"
   },
   {
    "id": "S32",
@@ -596,7 +746,12 @@
    "skyHex": "#1C2E3A",
    "subjectHex": "#C9B38C",
    "arcCarrier": "程序化多层剪纸山峦与两江汇流银波",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "E_ARTISTIC",
+   "backgroundType": "深青夜水与剪纸层叠山影",
+   "spatialScale": "程序化正面",
+   "motionDesign": "确定性 SVG 双江剪纸波动",
+   "visualComplexity": "低中"
   },
   {
    "id": "S33",
@@ -615,7 +770,12 @@
    "skyHex": "#EAE1CE",
    "subjectHex": "#7D4829",
    "arcCarrier": "温润陶罐/铜器肩部弧线随光影旋转",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "E_ARTISTIC",
+   "backgroundType": "素雅博物馆暖光壁面留白",
+   "spatialScale": "器物肩部序列",
+   "motionDesign": "6 帧确定性光线扫掠",
+   "visualComplexity": "低中"
   },
   {
    "id": "S34",
@@ -628,13 +788,18 @@
    "catalogRef": "Geo",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "S34",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#121E2D",
    "subjectHex": "#C88D48",
-   "arcCarrier": "高俯角两江城区弧形堤岸夜景与水中暖色灯影",
-   "batch": "Batch-01"
+   "arcCarrier": "一江两岸滨江栈道弧形栏缘（上方呈现真实化州夜色楼群灯火与深蓝天际）",
+   "batch": "Batch-01",
+   "compositionCategory": "A_LANDSCAPE",
+   "backgroundType": "化州一江两岸真实暮蓝夜空与滨江低层灯火",
+   "spatialScale": "高俯角城市夜景",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中高"
   },
   {
    "id": "S35",
@@ -653,7 +818,12 @@
    "skyHex": "#111B24",
    "subjectHex": "#42211D",
    "arcCarrier": "程序化化州城市地平线与两江微光收束弧（取代已否决的金色橘红星球）",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "E_ARTISTIC",
+   "backgroundType": "两江微光城市天际线与破晓晨弧",
+   "spatialScale": "程序化正面桥接",
+   "motionDesign": "确定性灯火呼吸与晨晖过渡",
+   "visualComplexity": "低中"
   }
  ],
  "allShots": [
@@ -685,13 +855,18 @@
    "catalogRef": "Geo",
    "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
-   "ink": "light",
+   "assetId": "S02_MOTION",
+   "assetStatus": "PENDING_VERIFICATION",
+   "ink": "dark",
    "skyHex": "#62969A",
    "subjectHex": "#2F5841",
-   "arcCarrier": "鉴江实景凸形内岸林木堤岸线",
-   "batch": "Batch-01"
+   "arcCarrier": "鉴江前景实景凸形林木堤岸线（上方保留开阔水面、远山晨雾与天空纵深）",
+   "batch": "Batch-01",
+   "compositionCategory": "A_LANDSCAPE",
+   "backgroundType": "鉴江上游远山晨雾与真实河面",
+   "spatialScale": "航拍江河广域",
+   "motionDesign": "Flow 江面微风涟漪下游流动",
+   "visualComplexity": "高"
   },
   {
    "id": "S03",
@@ -704,13 +879,18 @@
    "catalogRef": "#29 石龙山森林公园",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "S03",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#9EB7C2",
    "subjectHex": "#2C4B38",
-   "arcCarrier": "石龙山连绵圆缓林冠山脊线",
-   "batch": "Batch-01"
+   "arcCarrier": "石龙山前景连续林冠山脊线（上方展现远山层叠与晨雾天空）",
+   "batch": "Batch-01",
+   "compositionCategory": "A_LANDSCAPE",
+   "backgroundType": "石龙山薄雾层林与粤西晨空",
+   "spatialScale": "远距长焦山脊",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "高"
   },
   {
    "id": "S04",
@@ -723,13 +903,18 @@
    "catalogRef": "#1 化橘红",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": "P01",
+   "assetId": "P01_V2_ENV",
    "assetStatus": "PASS",
    "ink": "light",
    "skyHex": "#112E29",
    "subjectHex": "#6F883B",
    "arcCarrier": "盛满带绒鲜化橘红果的竹篮后沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "浅景深岭南化橘红种植园晨光散景",
+   "spatialScale": "近景果篮微距",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S05",
@@ -748,7 +933,12 @@
    "skyHex": "#B6CCC2",
    "subjectHex": "#456B3D",
    "arcCarrier": "热带农园丘陵果林连续冠层弧坡",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "A_LANDSCAPE",
+   "backgroundType": "热带农园远丘与晴朗晨天",
+   "spatialScale": "丘陵环境摄影",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中高"
   },
   {
    "id": "S06",
@@ -767,7 +957,12 @@
    "skyHex": "#8CA5B0",
    "subjectHex": "#2D4249",
    "arcCarrier": "罗江弧形近岸绿堤与水面交界",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "A_LANDSCAPE",
+   "backgroundType": "罗江清晨薄雾村树与水面远岸",
+   "spatialScale": "近岸斜俯视",
+   "motionDesign": "Flow 缓流倒影微动",
+   "visualComplexity": "高"
   },
   {
    "id": "S07",
@@ -786,7 +981,12 @@
    "skyHex": "#E9DECB",
    "subjectHex": "#7A5434",
    "arcCarrier": "晒制七爪化橘红与干燥胎果的浅竹匾后沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "传统竹棚晒场与暖阳木架柔焦背景",
+   "spatialScale": "微距棚拍/晒场",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S08",
@@ -805,7 +1005,12 @@
    "skyHex": "#B3C9AE",
    "subjectHex": "#4D6F3A",
    "arcCarrier": "乡野生态缓坡绿丘与田埂弧线",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "A_LANDSCAPE",
+   "backgroundType": "龙湾乡野远村薄云与开阔水田",
+   "spatialScale": "田园环境平视",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中高"
   },
   {
    "id": "S09",
@@ -818,13 +1023,18 @@
    "catalogRef": "Geo",
    "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
-   "ink": "light",
+   "assetId": "S09_MOTION",
+   "assetStatus": "PENDING_VERIFICATION",
+   "ink": "dark",
    "skyHex": "#7EA9AC",
    "subjectHex": "#3A5451",
-   "arcCarrier": "鉴江与罗江交汇处凸形亲水护岸弧线",
-   "batch": "Batch-01"
+   "arcCarrier": "鉴江与罗江交汇前景弧形护岸线（上方展示真实双江交汇水系与化州城区天际线）",
+   "batch": "Batch-01",
+   "compositionCategory": "A_LANDSCAPE",
+   "backgroundType": "化州城区滨江天际线与两江交汇水面",
+   "spatialScale": "高空斜俯视",
+   "motionDesign": "Flow 双江缓流交融",
+   "visualComplexity": "高"
   },
   {
    "id": "S10",
@@ -837,13 +1047,18 @@
    "catalogRef": "#2 化州拖罗饼",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": "P02",
+   "assetId": "P02_V2_ENV",
    "assetStatus": "PASS",
    "ink": "light",
    "skyHex": "#5C1F1A",
    "subjectHex": "#C88A40",
    "arcCarrier": "金黄烤制拖罗饼远侧圆弧外缘",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "暖光传统手工糕饼工坊木架柔焦环境",
+   "spatialScale": "近景剖面静物",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S11",
@@ -862,7 +1077,12 @@
    "skyHex": "#E6D0A2",
    "subjectHex": "#DFD9CB",
    "arcCarrier": "浅编织竹簸箕远侧圆沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "晨光岭南老街市井早餐木桌浅景深",
+   "spatialScale": "桌面斜俯拍",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S12",
@@ -881,7 +1101,12 @@
    "skyHex": "#192B35",
    "subjectHex": "#98754D",
    "arcCarrier": "不锈钢汤锅远侧金属沿口",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "夜摊热灶氛围暗调环境（保留 P03_MOTION）",
+   "spatialScale": "近景汤锅固定机位",
+   "motionDesign": "Flow 清汤微沸对流(30fps MCI)",
+   "visualComplexity": "中"
   },
   {
    "id": "S13",
@@ -900,7 +1125,12 @@
    "skyHex": "#414B47",
    "subjectHex": "#5D704F",
    "arcCarrier": "垫着芭蕉叶的粗陶圆盘远沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "农家木案板与暖窗光柔焦环境",
+   "spatialScale": "近景手作食品",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S14",
@@ -919,7 +1149,12 @@
    "skyHex": "#E5C5A3",
    "subjectHex": "#A66324",
    "arcCarrier": "素面青白瓷茶盏远侧口沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "静谧中式茶室木格窗柔光虚化",
+   "spatialScale": "微距茶盏机位",
+   "motionDesign": "Flow 茶汤琥珀涟漪微漾",
+   "visualComplexity": "中"
   },
   {
    "id": "S15",
@@ -938,7 +1173,12 @@
    "skyHex": "#183A2C",
    "subjectHex": "#D7A84E",
    "arcCarrier": "白瓷圆盘后沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "岭南厨房或暖调老街大排档虚化环境",
+   "spatialScale": "近景摆盘静物",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S16",
@@ -957,7 +1197,12 @@
    "skyHex": "#583629",
    "subjectHex": "#C79B5B",
    "arcCarrier": "厚边土陶炖盅或大圆盘远沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "乡土木质灶台与陶瓮暖光虚化",
+   "spatialScale": "近景地方菜品",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S17",
@@ -976,7 +1221,12 @@
    "skyHex": "#4C6881",
    "subjectHex": "#C89E71",
    "arcCarrier": "白瓷大碗后沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "暖灯老街糖水铺木柜柔焦背景",
+   "spatialScale": "近景碗面静物",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中"
   },
   {
    "id": "S18",
@@ -989,13 +1239,18 @@
    "catalogRef": "#9 化州学宫",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "S18",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#34474C",
    "subjectHex": "#8A847A",
-   "arcCarrier": "化州学宫实景大成门台阶/泮池弧形石构护栏或月台边缘",
-   "batch": "Batch-01"
+   "arcCarrier": "化州学宫泮池弧形石栏/石桥或月台护缘（大成殿重檐红墙建筑本体自然挺立于圆弧上方）",
+   "batch": "Batch-01",
+   "compositionCategory": "C_ARCHITECTURE",
+   "backgroundType": "化州学宫大成殿重檐琉璃瓦、红墙与宝山绿树",
+   "spatialScale": "建筑空间中近景",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "高"
   },
   {
    "id": "S19",
@@ -1009,12 +1264,17 @@
    "mediaType": "still",
    "proceduralVariant": null,
    "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetStatus": "PARTIAL",
    "ink": "dark",
    "skyHex": "#A5BAC6",
    "subjectHex": "#6B4539",
-   "arcCarrier": "化州鼓楼实景拱券台基或前庭弧形石坡/广场护缘",
-   "batch": "Batch-01"
+   "arcCarrier": "化州鼓楼弧形石砌前庭台阶/台基边缘（两层六开间砖木楼阁完整立于弧上）",
+   "batch": "Batch-01",
+   "compositionCategory": "C_ARCHITECTURE",
+   "backgroundType": "化州鼓楼两层六开间砖木楼阁与老城天色",
+   "spatialScale": "古城仰平视",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "高"
   },
   {
    "id": "S20",
@@ -1028,12 +1288,17 @@
    "mediaType": "still",
    "proceduralVariant": null,
    "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetStatus": "PARTIAL",
    "ink": "dark",
    "skyHex": "#D9D2C4",
    "subjectHex": "#526348",
-   "arcCarrier": "宝山绿丘弧形坡顶（塔身自坡前下沉取景不刺破上方安全区）或塔基弧形石台",
-   "batch": "Batch-01"
+   "arcCarrier": "公园绿丘弧形前景草坡或石栏（九层八面纯花岗岩文光塔作为中远景主体矗立于弧上）",
+   "batch": "Batch-01",
+   "compositionCategory": "C_ARCHITECTURE",
+   "backgroundType": "化州九层八面花岗岩文光塔与晨雾天空",
+   "spatialScale": "公园建筑远中景",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "高"
   },
   {
    "id": "S21",
@@ -1046,13 +1311,18 @@
    "catalogRef": "#24 合江龙舟",
    "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "S21_MOTION",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#4A7478",
    "subjectHex": "#7A3422",
-   "arcCarrier": "高俯角拍摄合江弧形河堤/赛段水岸线，龙舟团队于下方江面破浪划桨",
-   "batch": "Batch-01"
+   "arcCarrier": "合江前景弧形河堤/水波弧线（上方展现传统龙舟竞渡、对岸乡树与江天纵深）",
+   "batch": "Batch-01",
+   "compositionCategory": "D_HUMAN_NARRATIVE",
+   "backgroundType": "合江沿岸观赛乡邻、绿岸远树与开阔江天",
+   "spatialScale": "高角度纪实机位",
+   "motionDesign": "Flow 龙舟前行与同步划桨水花",
+   "visualComplexity": "极高"
   },
   {
    "id": "S22",
@@ -1071,7 +1341,12 @@
    "skyHex": "#18252E",
    "subjectHex": "#5D422B",
    "arcCarrier": "深色木质圆形展台后沿（原创布景）",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "D_HUMAN_NARRATIVE",
+   "backgroundType": "民俗文化展演木构棚架暗调柔焦",
+   "spatialScale": "正平视民俗静物",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中高"
   },
   {
    "id": "S23",
@@ -1090,7 +1365,12 @@
    "skyHex": "#1F2739",
    "subjectHex": "#9A4A33",
    "arcCarrier": "传统木偶戏弧形木质戏台前沿/帷幔弧边",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "D_HUMAN_NARRATIVE",
+   "backgroundType": "粤西传统木偶戏台帷幔与暖舞台灯深景",
+   "spatialScale": "舞台前沿平视",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中高"
   },
   {
    "id": "S24",
@@ -1109,7 +1389,12 @@
    "skyHex": "#D8D0C0",
    "subjectHex": "#5E4F45",
    "arcCarrier": "白梅书院院落月门或青砖弧形门槛近景",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "C_ARCHITECTURE",
+   "backgroundType": "白梅书院青砖古树院落与晨曦天空",
+   "spatialScale": "院落建筑细部",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中高"
   },
   {
    "id": "S25",
@@ -1122,13 +1407,18 @@
    "catalogRef": "#7 化州年例",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": "P07",
+   "assetId": "P07_V2_ENV",
    "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#30090B",
    "subjectHex": "#9F171E",
    "arcCarrier": "红布圆桌洁净后沿",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "D_HUMAN_NARRATIVE",
+   "backgroundType": "粤西乡村年例灯笼庭院暖夜浅景深（保留王老古纸箱）",
+   "spatialScale": "高斜俯视宴席",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "高"
   },
   {
    "id": "S26",
@@ -1147,7 +1437,12 @@
    "skyHex": "#E3DAC8",
    "subjectHex": "#C9B99B",
    "arcCarrier": "粗瓷浅圆盘远侧边缘",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "简洁浅米石器与街边晨雾极简虚化",
+   "spatialScale": "极端微距快切",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "低中"
   },
   {
    "id": "S27",
@@ -1166,7 +1461,12 @@
    "skyHex": "#172334",
    "subjectHex": "#1B2630",
    "arcCarrier": "程序化 SVG 鉴江暮色水面共享圆弧",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "E_ARTISTIC",
+   "backgroundType": "程序化暮色鉴江渐变水墨空间",
+   "spatialScale": "程序化正面",
+   "motionDesign": "确定性 SVG 水波相位",
+   "visualComplexity": "极简"
   },
   {
    "id": "S28",
@@ -1185,7 +1485,12 @@
    "skyHex": "#2D1E26",
    "subjectHex": "#B66F45",
    "arcCarrier": "老木月饼模或粗陶果盘弧形外缘",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "B_CONTEXTUAL_PHOTO",
+   "backgroundType": "深暗木案果摊暖影简洁衬底",
+   "spatialScale": "高反差微距",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "低中"
   },
   {
    "id": "S29",
@@ -1204,7 +1509,12 @@
    "skyHex": "#DFD3BD",
    "subjectHex": "#52585E",
    "arcCarrier": "Lingnan 灰瓦或木雕拱构件弧形外缘",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "C_ARCHITECTURE",
+   "backgroundType": "素净古纸米白与浅雕梁架景深",
+   "spatialScale": "构件微距序列",
+   "motionDesign": "8 帧确定性掠射光扫掠",
+   "visualComplexity": "中"
   },
   {
    "id": "S30",
@@ -1223,7 +1533,12 @@
    "skyHex": "#14181F",
    "subjectHex": "#C88E3C",
    "arcCarrier": "编织稻草箩筐或火把光照下的金黄稻穗弧丘",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "D_HUMAN_NARRATIVE",
+   "backgroundType": "秋夜村场微弱火把余烬暖光虚化",
+   "spatialScale": "暗调近景快切",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "低中"
   },
   {
    "id": "S31",
@@ -1242,7 +1557,12 @@
    "skyHex": "#E8DEC8",
    "subjectHex": "#264336",
    "arcCarrier": "程序化深绿果皮与金色叶脉共享圆弧",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "E_ARTISTIC",
+   "backgroundType": "宣纸米白几何留白与果叶脉络",
+   "spatialScale": "程序化正面",
+   "motionDesign": "确定性 SVG 叶脉脉动",
+   "visualComplexity": "极简"
   },
   {
    "id": "S32",
@@ -1261,7 +1581,12 @@
    "skyHex": "#1C2E3A",
    "subjectHex": "#C9B38C",
    "arcCarrier": "程序化多层剪纸山峦与两江汇流银波",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "E_ARTISTIC",
+   "backgroundType": "深青夜水与剪纸层叠山影",
+   "spatialScale": "程序化正面",
+   "motionDesign": "确定性 SVG 双江剪纸波动",
+   "visualComplexity": "低中"
   },
   {
    "id": "S33",
@@ -1280,7 +1605,12 @@
    "skyHex": "#EAE1CE",
    "subjectHex": "#7D4829",
    "arcCarrier": "温润陶罐/铜器肩部弧线随光影旋转",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "E_ARTISTIC",
+   "backgroundType": "素雅博物馆暖光壁面留白",
+   "spatialScale": "器物肩部序列",
+   "motionDesign": "6 帧确定性光线扫掠",
+   "visualComplexity": "低中"
   },
   {
    "id": "S34",
@@ -1293,13 +1623,18 @@
    "catalogRef": "Geo",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "S34",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#121E2D",
    "subjectHex": "#C88D48",
-   "arcCarrier": "高俯角两江城区弧形堤岸夜景与水中暖色灯影",
-   "batch": "Batch-01"
+   "arcCarrier": "一江两岸滨江栈道弧形栏缘（上方呈现真实化州夜色楼群灯火与深蓝天际）",
+   "batch": "Batch-01",
+   "compositionCategory": "A_LANDSCAPE",
+   "backgroundType": "化州一江两岸真实暮蓝夜空与滨江低层灯火",
+   "spatialScale": "高俯角城市夜景",
+   "motionDesign": "全局连续微推",
+   "visualComplexity": "中高"
   },
   {
    "id": "S35",
@@ -1318,7 +1653,12 @@
    "skyHex": "#111B24",
    "subjectHex": "#42211D",
    "arcCarrier": "程序化化州城市地平线与两江微光收束弧（取代已否决的金色橘红星球）",
-   "batch": null
+   "batch": null,
+   "compositionCategory": "E_ARTISTIC",
+   "backgroundType": "两江微光城市天际线与破晓晨弧",
+   "spatialScale": "程序化正面桥接",
+   "motionDesign": "确定性灯火呼吸与晨晖过渡",
+   "visualComplexity": "低中"
   },
   {
    "id": "S36",

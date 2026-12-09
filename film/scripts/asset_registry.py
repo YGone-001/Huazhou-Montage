@@ -285,6 +285,120 @@ def build_registry(normalize_derived: bool = True) -> dict[str, Any]:
         }
     )
 
+    # Qualified Batch-01 stills and P01/P02/P07 environment refinements
+    batch01_reg_path = ROOT / "reports" / "visual-direction" / "batch01_registration.json"
+    refine_reg_path = ROOT / "reports" / "visual-direction" / "refinement_P01_P02_P07.json"
+    reg_lookup: dict[str, dict[str, Any]] = {}
+    for p in (batch01_reg_path, refine_reg_path):
+        if p.is_file():
+            for row in json.loads(p.read_text(encoding="utf-8")):
+                reg_lookup[row["shotId"]] = row
+
+    extra_stills = [
+        ("S02", "S02", "鉴江清晨河岸（Batch-01 景观摄影）", "film/public/shots_raw/S02.jpg", "PENDING_VERIFICATION", "Nano Banana 3 0-credit still; natural convex riverbank + distant hills; cultural reference verification pending."),
+        ("S03", "S03", "石龙山林海晨雾（Batch-01 景观摄影）", "film/public/shots_raw/S03.jpg", "PENDING_VERIFICATION", "Nano Banana 3 0-credit still; SHA-256 bound edgeSamples forested ridge; on-site Shilongshan photo comparison pending."),
+        ("S09", "S09", "鉴江罗江两江交汇（Batch-01 空间景观）", "film/public/shots_raw/S09.jpg", "PENDING_VERIFICATION", "Nano Banana 3 0-credit still; Lab auto-PASS promenade balustrade arc; geographic aerial map comparison pending."),
+        ("S18", "S18", "化州学宫状元桥与大成殿（Batch-01 古建空间）", "film/public/shots_raw/S18.jpg", "PENDING_VERIFICATION", "Nano Banana 3 v2; convex Zhuangyuan Bridge crest + uncropped Dacheng Hall roof; on-site temple photo comparison pending."),
+        ("S21", "S21", "合江传统龙舟（Batch-01 人文民俗）", "film/public/shots_raw/S21.jpg", "PENDING_VERIFICATION", "Nano Banana 3 0-credit still; convex viewing terrace + dragon boat teams; Hejiang field photo comparison pending."),
+        ("S34", "S34", "化州两江蓝调夜景（Batch-01 城市夜色）", "film/public/shots_raw/S34.jpg", "PENDING_VERIFICATION", "Nano Banana 3 v3; broad gentle convex riverfront balustrade + county-scale illuminated bridge; on-site reference comparison pending."),
+        ("P01_V2_ENV", "P01_v2_env", "化橘红果园景深精修版", "film/public/shots_raw/P01_v2_env.jpg", "PASS", "Preserves P01 Huajuhong fruits/basket arc (MAE=0.95px) with sunlit Lingnan orchard bokeh background; P01.png original untouched."),
+        ("P02_V2_ENV", "P02_v2_env", "化州拖罗饼手工坊景深精修版", "film/public/shots_raw/P02_v2_env.jpg", "PASS", "Preserves P02 coconut-shred cross-section & crust arc (MAE=0.71px) with warm Lingnan pastry workshop bokeh background; P02.png original untouched."),
+        ("P07_V2_ENV", "P07_v2_env", "化州年例乡村庭院夜宴精修版", "film/public/shots_raw/P07_v2_env.jpg", "PENDING_VERIFICATION", "Preserves P07 red table, dishes & single lower-center '王老古' carton cleanly below arc (MAE=0.96px) with western Guangdong courtyard lanterns; commercial compliance pending before public release."),
+    ]
+    for asset_id, reg_key, title, rel_src, c_stat, note in extra_stills:
+        src_p = ROOT / rel_src
+        if not src_p.is_file():
+            continue
+        rbytes = src_p.read_bytes()
+        sha = hashlib.sha256(rbytes).hexdigest()
+        fmt = detect_actual_format(src_p)
+        with Image.open(src_p) as im:
+            iw, ih = im.size
+        reg_row = reg_lookup.get(reg_key)
+        reg_obj = None
+        if reg_row and reg_row.get("sourceHash") == sha:
+            reg_obj = {
+                "src": reg_row["src"],
+                "w": reg_row["w"],
+                "h": reg_row["h"],
+                "apex": reg_row["apex"],
+                "scale": reg_row["scale"],
+                "apexX": reg_row["apexX"],
+                "ink": reg_row["ink"],
+                "sourceHash": sha,
+            }
+        assets.append(
+            {
+                "shotId": asset_id,
+                "title": title,
+                "mediaType": "still",
+                "sourcePath": rel_src,
+                "normalizedPath": None,
+                "sourceHash": sha,
+                "actualFormat": fmt,
+                "width": iw,
+                "height": ih,
+                "fps": None,
+                "durationSec": None,
+                "totalFrames": None,
+                "validFrameRange": None,
+                "registration": reg_obj,
+                "culturalStatus": c_stat,
+                "geometryStatus": reg_row["geometryStatus"] if reg_row else "PENDING_VERIFICATION",
+                "visualStatus": "PASS" if reg_obj else "PENDING_VERIFICATION",
+                "notes": note,
+            }
+        )
+
+    # Batch-01 Google Flow qualified video assets (30fps MCI derived from Veo 3.1 Lite 720p@24fps)
+    flow_qual_path = ROOT / "reports" / "visual-direction" / "flow" / "batch01_flow_qualification.json"
+    flow_qual = json.loads(flow_qual_path.read_text(encoding="utf-8")) if flow_qual_path.is_file() else {}
+    flow_videos = [
+        ("S02_MOTION", "S02", "鉴江水流动态（Veo 3.1 Lite 30fps MCI）", [0, 30], "Veo 3.1 Lite 10cr; qualified [0,30) @30fps (Lab MAE=8.41->9.81px <=10px, natural water flow, zero warping)."),
+        ("S09_MOTION", "S09", "两江交汇航流动态（Veo 3.1 Lite 30fps MCI）", [0, 30], "Veo 3.1 Lite 10cr; qualified [0,30) @30fps subtle ambient barge & river flow; balustrade locked cleanly."),
+        ("S21_MOTION", "S21", "合江龙舟竞渡动态（Veo 3.1 Lite 30fps MCI）", [0, 30], "Veo 3.1 Lite 10cr; qualified [0,30) @30fps (Lab mean MAE=8.39px across clip; synchronized paddles & water spray, terrace rock steady)."),
+    ]
+    for vid_id, base_id, title, vrange, note in flow_videos:
+        mci_rel = f"film/public/videos_derived/{base_id}_motion_30fps_mci.mp4"
+        mci_p = ROOT / mci_rel
+        if not mci_p.is_file():
+            continue
+        vsha = hashlib.sha256(mci_p.read_bytes()).hexdigest()
+        vmeta = probe_video(mci_p)
+        fq = flow_qual.get(base_id, {})
+        raw_sha_note = fq.get("rawSha256", "")[:12]
+        assets.append(
+            {
+                "shotId": vid_id,
+                "title": title,
+                "mediaType": "video",
+                "sourcePath": mci_rel,
+                "normalizedPath": None,
+                "sourceHash": vsha,
+                "actualFormat": f"{vmeta['codec'].upper()}/MP4_30FPS_MCI",
+                "width": vmeta["width"],
+                "height": vmeta["height"],
+                "fps": vmeta["fps"],
+                "durationSec": vmeta["durationSec"],
+                "totalFrames": vmeta["totalFrames"],
+                "validFrameRange": vrange,
+                "registration": {
+                    "src": f"videos_derived/{base_id}_motion_30fps_mci.mp4",
+                    "w": vmeta["width"],
+                    "h": vmeta["height"],
+                    "apex": [round(vmeta["width"] * cfg["apex"]["x"], 2), round(vmeta["height"] * cfg["apex"]["yStart"], 2)],
+                    "scale": round(cfg["width"] / max(vmeta["width"], 1), 5),
+                    "apexX": cfg["width"] * cfg["apex"]["x"],
+                    "ink": reg_lookup.get(base_id, {}).get("ink", "dark"),
+                    "sourceHash": vsha,
+                },
+                "culturalStatus": "PENDING_VERIFICATION",
+                "geometryStatus": "PASS",
+                "visualStatus": "PASS",
+                "notes": f"{note} rawSha256={raw_sha_note}",
+            }
+        )
+
     doc = {
         "schemaVersion": 1,
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),

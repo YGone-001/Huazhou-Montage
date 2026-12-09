@@ -273,6 +273,122 @@ const AnimaticStage: React.FC = () => {
   );
 };
 
+const CleanPendingHorizonCard: React.FC<{
+  slot: ShotSlot;
+  apexY: number;
+  zoom: number;
+}> = ({slot, apexY, zoom}) => {
+  const apexX = W * config.apex.x;
+  const sagittaPx = config.apex.sagitta * H;
+  const coeff = sagittaPx / (W / 2) ** 2 / Math.max(zoom, 0.5);
+  const yAt = (x: number) => apexY + coeff * (x - apexX) ** 2;
+  const yL = yAt(0);
+  const yR = yAt(W);
+  const yc = 2 * apexY - 0.5 * (yL + yR);
+  const horizonPath = `M 0 ${yL.toFixed(2)} Q ${apexX.toFixed(2)} ${yc.toFixed(2)} ${W} ${yR.toFixed(2)}`;
+  const groundPath = `${horizonPath} L ${W} ${H} L 0 ${H} Z`;
+  const skyHex = slot.skyHex ?? '#1d2b36';
+  const subjectHex = slot.subjectHex ?? '#3b4a3e';
+
+  return (
+    <AbsoluteFill style={{background: `linear-gradient(180deg, ${skyHex} 0%, ${skyHex}dd 55%, ${subjectHex}55 100%)`}}>
+      <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>
+        <path d={groundPath} fill={subjectHex} />
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
+const AnimaticV2Core: React.FC<{showTitles: boolean}> = ({showTitles}) => {
+  useFontReady();
+  const frame = useCurrentFrame();
+  const allShots = timeline.allShots ?? [];
+  const activeSlot =
+    allShots.find((s) => frame >= s.from && frame < s.to) ??
+    allShots[allShots.length - 1];
+  const {open, texts, end} = timeline;
+
+  let scene: React.ReactNode = null;
+  let headline: React.ReactNode = null;
+
+  if (frame < open.to) {
+    scene = <Limb apexY={timeline.camera.openLimbApex * H} dawn={1} />;
+  } else if (frame < end.from) {
+    const zoom = globalZoomAt(frame);
+    const apexY = apexYAt(frame);
+    const asset = activeSlot.assetId ? assetsById[activeSlot.assetId] : undefined;
+
+    if (activeSlot.mediaType === 'procedural') {
+      const variant = (activeSlot.proceduralVariant as ProceduralVariant | undefined) ?? 'jianjiang';
+      scene = (
+        <ProceduralHorizon
+          frame={frame - activeSlot.from}
+          apexY={apexY}
+          zoom={zoom}
+          variant={variant}
+        />
+      );
+    } else if (asset && asset.registration) {
+      const slicedAsset =
+        asset.mediaType === 'video' && asset.validFrameRange
+          ? {
+              ...asset,
+              validFrameRange: [
+                asset.validFrameRange[0],
+                Math.min(
+                  asset.validFrameRange[1],
+                  asset.validFrameRange[0] + (activeSlot.frames ?? activeSlot.to - activeSlot.from),
+                ),
+              ] as [number, number],
+            }
+          : asset;
+      scene = (
+        <Sequence from={activeSlot.from} durationInFrames={activeSlot.to - activeSlot.from}>
+          <MixedMediaShot
+            asset={slicedAsset}
+            frame={frame}
+            localFrame={frame - activeSlot.from}
+            apexY={apexY}
+            zoom={zoom}
+          />
+        </Sequence>
+      );
+    } else {
+      scene = <CleanPendingHorizonCard slot={activeSlot} apexY={apexY} zoom={zoom} />;
+    }
+
+    if (showTitles) {
+      const beatIndex = texts.findIndex((t) => frame >= t.from && frame < t.to);
+      const beat = texts[beatIndex];
+      if (beat) {
+        const first = texts[0];
+        const size = [config.text.sizeStart, 96, config.text.sizeEnd][beatIndex];
+        const intro = interpolate(frame, [first.from, first.from + 7], [0, 1], clamp);
+        const ink = asset?.registration?.ink ?? activeSlot.ink ?? 'light';
+        headline = (
+          <Headline
+            beat={beat}
+            frame={frame}
+            apexY={apexY}
+            size={size}
+            ink={ink}
+            intro={intro}
+          />
+        );
+      }
+    }
+  } else {
+    scene = <EndCard frame={frame} hideText={!showTitles} />;
+  }
+
+  return (
+    <AbsoluteFill style={{backgroundColor: '#0e1116', overflow: 'hidden'}}>
+      {scene}
+      {headline}
+    </AbsoluteFill>
+  );
+};
+
 const DirectorAnimatic720: React.FC = () => {
   const scale = 1280 / W;
   return (
@@ -294,7 +410,141 @@ const DirectorAnimatic720: React.FC = () => {
   );
 };
 
+const DirectorAnimaticV2Clean720: React.FC = () => {
+  const scale = 1280 / W;
+  return (
+    <AbsoluteFill style={{backgroundColor: '#000', overflow: 'hidden'}}>
+      <div
+        style={{
+          position: 'absolute',
+          left: 0,
+          top: 0,
+          width: W,
+          height: H,
+          transformOrigin: '0 0',
+          transform: `scale(${scale})`,
+        }}
+      >
+        <AnimaticV2Core showTitles />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const DirectorAnimaticV2Diag720: React.FC = () => {
+  const frame = useCurrentFrame();
+  const allShots = timeline.allShots ?? [];
+  const activeSlot =
+    allShots.find((s) => frame >= s.from && frame < s.to) ??
+    allShots[allShots.length - 1];
+  const shotIndex = Math.max(0, allShots.findIndex((s) => s.id === activeSlot.id));
+  const asset = activeSlot.assetId ? assetsById[activeSlot.assetId] : undefined;
+
+  let statusLabel = activeSlot.assetStatus ?? 'PENDING_INPUT';
+  let badgeBg = '#b46e1c';
+  if (activeSlot.assetId === 'P06') {
+    statusLabel = 'P06 · CULTURAL_AUTHENTICITY_PENDING';
+    badgeBg = '#ba7214';
+  } else if (activeSlot.assetId === 'P07' || activeSlot.assetId === 'P07_V2_ENV') {
+    statusLabel = `${activeSlot.assetId} · COMPLIANCE_PENDING`;
+    badgeBg = '#9c5a18';
+  } else if (activeSlot.role === 'open' || activeSlot.role === 'end') {
+    statusLabel = activeSlot.role === 'open' ? 'REAL PROCEDURAL OPEN' : 'PROCEDURAL ENDCARD';
+    badgeBg = '#246848';
+  } else if (activeSlot.mediaType === 'procedural') {
+    statusLabel = `PROCEDURAL · ${activeSlot.assetStatus ?? 'DRAFT'}`;
+    badgeBg = '#366098';
+  } else if (asset && asset.registration) {
+    statusLabel = `REAL ${activeSlot.mediaType?.toUpperCase()} (${activeSlot.assetId}) · ${activeSlot.assetStatus ?? 'QUALIFIED'}`;
+    badgeBg = activeSlot.assetStatus === 'PASS' ? '#1b764b' : '#2f6f8f';
+  } else if (statusLabel === 'PARTIAL') {
+    statusLabel = 'PARTIAL · GEOMETRY_DEFERRED';
+    badgeBg = '#8f4a28';
+  }
+
+  const barH = 44;
+  const viewH = 720 - barH;
+  const viewW = Math.round((viewH * 16) / 9);
+  const scale = viewW / W;
+  const offsetX = Math.round((1280 - viewW) / 2);
+
+  const apexX = W * config.apex.x;
+  const apexY = config.apex.yStart * H;
+  const coeff = (config.apex.sagitta * H) / (W / 2) ** 2;
+  const yL = apexY + coeff * (0 - apexX) ** 2;
+  const yR = apexY + coeff * (W - apexX) ** 2;
+  const yc = 2 * apexY - 0.5 * (yL + yR);
+  const arcPath = `M 0 ${yL.toFixed(1)} Q ${apexX.toFixed(1)} ${yc.toFixed(1)} ${W} ${yR.toFixed(1)}`;
+
+  return (
+    <AbsoluteFill style={{backgroundColor: '#0c0f14', overflow: 'hidden'}}>
+      {/* External top diagnostic strip completely outside the 16:9 image viewport */}
+      <div
+        style={{
+          position: 'absolute',
+          left: 0,
+          right: 0,
+          top: 0,
+          height: barH,
+          backgroundColor: '#161b24',
+          borderBottom: '1px solid #2b3444',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          padding: '0 18px',
+          color: '#eef2f6',
+          fontFamily: 'system-ui, sans-serif',
+          fontSize: 15,
+        }}
+      >
+        <div style={{display: 'flex', gap: 12, alignItems: 'center'}}>
+          <strong style={{color: '#82d8ff'}}>{activeSlot.id}</strong>
+          <span>#{shotIndex + 1}/36</span>
+          <span>ACT {activeSlot.act}</span>
+          <span>
+            f{String(frame).padStart(3, '0')}/720 ({(frame / timeline.fps).toFixed(2)}s)
+          </span>
+          <span>[{activeSlot.from},{activeSlot.to})</span>
+          <span style={{color: '#cbd5e1'}}>{activeSlot.title}</span>
+        </div>
+        <div
+          style={{
+            padding: '4px 10px',
+            borderRadius: 4,
+            backgroundColor: badgeBg,
+            color: '#fff',
+            fontSize: 13,
+            fontWeight: 700,
+          }}
+        >
+          {statusLabel}
+        </div>
+      </div>
+
+      <div
+        style={{
+          position: 'absolute',
+          left: offsetX,
+          top: barH,
+          width: W,
+          height: H,
+          transformOrigin: '0 0',
+          transform: `scale(${scale})`,
+          overflow: 'hidden',
+        }}
+      >
+        <AnimaticV2Core showTitles />
+        <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0, pointerEvents: 'none'}}>
+          <path d={arcPath} fill="none" stroke="rgba(120, 240, 150, 0.75)" strokeWidth={2.5} strokeDasharray="10 8" />
+        </svg>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 const TypographyPreview1080: React.FC = () => <AnimaticStage />;
+const CleanFilmPreview1080: React.FC = () => <AnimaticV2Core showTitles={false} />;
+const TitledFilmPreview1080: React.FC = () => <AnimaticV2Core showTitles />;
 
 const Root: React.FC = () => (
   <>
@@ -305,6 +555,38 @@ const Root: React.FC = () => (
       fps={timeline.fps}
       width={1280}
       height={720}
+    />
+    <Composition
+      id="DirectorAnimaticV2"
+      component={DirectorAnimaticV2Clean720}
+      durationInFrames={timeline.durationInFrames}
+      fps={timeline.fps}
+      width={1280}
+      height={720}
+    />
+    <Composition
+      id="DirectorAnimaticV2Diagnostic"
+      component={DirectorAnimaticV2Diag720}
+      durationInFrames={timeline.durationInFrames}
+      fps={timeline.fps}
+      width={1280}
+      height={720}
+    />
+    <Composition
+      id="CleanFilmPreview1080"
+      component={CleanFilmPreview1080}
+      durationInFrames={timeline.durationInFrames}
+      fps={timeline.fps}
+      width={W}
+      height={H}
+    />
+    <Composition
+      id="TitledFilmPreview1080"
+      component={TitledFilmPreview1080}
+      durationInFrames={timeline.durationInFrames}
+      fps={timeline.fps}
+      width={W}
+      height={H}
     />
     <Composition
       id="TypographyPreview1080"

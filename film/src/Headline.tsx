@@ -25,8 +25,10 @@ export const Headline: React.FC<{
 }> = ({beat, frame, apexY, size, ink, intro}) => {
   useFontReady();
   const color = ink === 'dark' ? config.text.darkInk : config.text.lightInk;
-  const halo = ink === 'dark' ? 'rgba(255,255,255,0.22)' : 'rgba(0,0,0,0.38)';
-  const r = ARC_RADIUS + config.text.gapAboveApex * H;
+  const halo = ink === 'dark' ? 'rgba(255,255,255,0.52)' : 'rgba(6,10,16,0.72)';
+  const tightHalo = ink === 'dark' ? 'rgba(255,255,255,0.34)' : 'rgba(0,0,0,0.58)';
+  // Clearance (0.058*H = 62.64px) ensures glyphs + descenders + soft drop-shadow remain >= 32px above the arc at 1080p.
+  const r = ARC_RADIUS + Math.max(config.text.gapAboveApex, 0.058) * H;
   const cx = W / 2;
   const cy = apexY + ARC_RADIUS; // same centre as the horizon arc
   const t = 0.5;
@@ -60,7 +62,7 @@ export const Headline: React.FC<{
       style={{
         position: 'absolute',
         inset: 0,
-        filter: `blur(${blur}px) drop-shadow(0 0 18px ${halo})`,
+        filter: `blur(${blur}px) drop-shadow(0 1px 4px ${tightHalo}) drop-shadow(0 2px 10px ${halo})`,
       }}
     >
       <defs>

@@ -6,19 +6,23 @@
 
 - **主力开发 Agent**：`Antigravity Neon High`（统筹工程架构、分镜与时间轴锁定、混合媒介渲染管线、视觉/几何/音频客观 QA 及官方文档归档）。
 - **多工具协同生产方式**：
-  - **ChatGPT Image**：生成高质感静态摄影或艺术关键帧（附 `film/reference/arc-guide.png` 与实景参考）。
-  - **Nano Banana**：基于真实参考图进行地标形制保真、局部修正与构图精调。
-  - **Google Flow（Browser-Assisted）**：基于本地导出且完成配准的 `1920×1080` 首帧，制作需要真实运动表现力的动态镜头（`S02`、`S06`、`S09`、`S12/P03`、`S14`、`S21`）。
+  - **ChatGPT Image**：生成高质感静态摄影或艺术关键帧（附 `film/reference/arc-guide.png` 仅用于共享圆弧坐标约束与实景参考）。
+  - **Nano Banana / Google Flow 图片模式（Browser-Assisted，Antigravity 官方浏览器）**：优先在已登录官方浏览器中执行地标生成、局部修图与背景氛围优化，产出原图及可溯源版本（`v2`/`v3`/`v2_env`），不覆盖既有已验收原图。
+  - **Google Flow 视频模式（Browser-Assisted，Antigravity 官方浏览器）**：基于本地导出且完成配准的 `1920×1080` 首帧，制作需要真实运动表现力的动态镜头（`S02`、`S09`、`S12/P03`、`S21` 等），每批消耗积分必须先核实当前页面余额并取得明确授权。
   - **Codex / 专项模块协同**：对独立且具备明确验收接口的大型专项模块（如复杂动态排版、水墨 Shader、多批次调度或专业配乐编排），须先完成能力缺口审计与专项计划，经用户确认后再启动大规模开发。
 
 核心原则：**最终真实渲染画面与实际观看效果，优先于代码规模、技术复杂度和自动化比例。** 编译通过、产出 MP4 或单脚本数值通过仅属于技术检查，不能替代目视审片与地域文化真实性验收。
 
 ## 2. 开发与制作规范
 
-- **开始前核对上下文**：阅读本文件、[README](README.md)、[正式分镜](docs/FORMAL-STORYBOARD.md)、[生产状态](docs/PRODUCTION-STATUS.md)、[素材与授权清单](docs/ASSET-INVENTORY.md) 及本地 `reports/` 中最新报告，确认当前分支、工作树、HEAD 与本轮交付边界。
+- **开始前核对上下文**：阅读本文件、[README](README.md)、[视觉规范](docs/VISUAL-DIRECTION.md)、[正式分镜](docs/FORMAL-STORYBOARD.md)、[生产状态](docs/PRODUCTION-STATUS.md)、[素材与授权清单](docs/ASSET-INVENTORY.md) 及本地 `reports/` 中最新报告，确认当前分支、工作树、HEAD 与本轮交付边界。
 - **新设备可移植运行规范**：代码、配置与脚本中严禁硬编码旧设备绝对路径（如 `F:\AI_Project\...`）；所有运行路径必须基于 `Path(__file__).resolve()` 或仓库相对路径。跨设备迁移后须重建或核对 `node_modules`、Python 依赖（`numpy`、`Pillow`、`opencv-python`、`scipy`、`matplotlib`）与系统工具（Node.js、Python、FFmpeg/FFprobe、Chrome），不得导入旧设备浏览器会话、Cookie 或凭据。
-- **原始素材保护**：`film/public/shots_raw/` 中由用户提供的原始素材按固定镜头 ID 保存，严禁篡改、覆盖、重命名或删除用户源文件；扩展名与字节格式不一致（如 `JPEG-in-.png`）须通过 [asset_registry.py](film/scripts/asset_registry.py) 在 `film/public/assets_normalized/` 无损派生归一化，配准裁剪产物写入 `film/public/pilot_shots/` 或 `film/public/shots/`。
-- **指纹绑定与强制复验**：人工轮廓测点与 `registration_overrides` 必须绑定原始文件 SHA-256。一旦替换或更新任何源图，旧测点与旧验收结论自动作废，必须重新执行配准、渲染与视觉审片。
+- **原始素材保护与可追溯版本管理**：`film/public/shots_raw/` 中既有原图与历史验收证据（`P01.png`–`P07.png`、`P03_motion.mp4`、`HUAZHOU-DIRECTOR-ANIMATIC.mp4`）严禁被覆盖、重命名或删除。新生成与氛围精修候选统一在 `film/public/shots_candidates/` 编号留存（`_v2`、`_v3`、`_v2_env`），经目视与配准验收后再以独立文件纳入 `shots_raw/` 及 `asset-registry.json`；扩展名与字节格式不一致（如 `JPEG-in-.png`）须通过 [asset_registry.py](film/scripts/asset_registry.py) 在 `film/public/assets_normalized/` 无损派生归一化，配准裁剪产物写入 `film/public/shots_registered/`、`pilot_shots/` 或 `shots/`。
+- **指纹绑定与复杂背景强制配准复验**：人工轮廓测点（`edgeSamples`）与 `registration_overrides` 必须绑定原始文件 SHA-256。复杂背景下须采用 Lab 约束搜索与每镜头物理边缘提示 [complex_horizon_detector.py](film/scripts/complex_horizon_detector.py)，输出真实边缘覆盖率与视觉对照接触表，不得只抓最上方强对比边缘，不得靠减少采样点或更改阈值掩盖不合格；一旦替换或更新任何源图，旧测点与旧验收结论自动作废。
+- **映画视觉基线与文字安全边界（[VISUAL-DIRECTION.md](docs/VISUAL-DIRECTION.md)）**：
+  - 共享圆弧（`X=50% W, Y=47% H, Sagitta=14% H`）是贯穿硬切的**视觉锚点，而不是纯色背景分割线**；允许在弧上方呈现真实自然风景、天空云雾、远景景深、传统工坊或历史建筑空间，按镜头题材（`A–E` 五类）选取自然物理载体（河岸、山脊、桥栏、竹篮、饼缘、盘沿等）。
+  - **后期文字只能出现在实际渲染圆弧上方**：所有后期中英文标题与片尾排版及阴影在 1080p 下须满足 `pixelsBelowArc = 0` 且距圆弧保留至少 `32 px` 安全垂直间距（`TypographySafetyQA` 实测校验）；场景内实景物体（如 `P07` 单个“王老古”纸箱、古建原有匾额）不视为后期叠加字幕。
+  - **纯净观看版本禁止调试信息**：所有面向审片与发布的版本（`DirectorAnimaticV2`、`VisualDirectionPilot`、`HorizonFilm`）严禁出现 `PLACEHOLDER`、`PASS`/`FAIL`/`DRAFT`、镜头 ID、文件名、四角状态角标、底部 HUD 或白色虚线圆弧线；诊断信息与配准辅助线仅能出现在独立诊断版或画面外部边距条中。
 - **可复核证据**：所有几何误差、切帧连续性、亮度与音频曲线均须来自真实解码帧与脚本实测输出，严禁伪造测点、调低阈值、用占位预演冒充正式成片或将“渲染成功”等同于“美术/文化验收通过”。
 - **化州地域真实性及既有创意例外规则**：
   - 正式选题以 [HUAZHOU-CULTURAL-CATALOG.md](docs/HUAZHOU-CULTURAL-CATALOG.md) 的 35 项化州文化元素为主库，搭配鉴江、罗江、两江交汇与化州城市夜景。真实地点与非遗项目须以可信实物或实地参考核对，严禁拿外地建筑、外地菜式或臆造地标冒充化州风物。
@@ -36,7 +40,7 @@
 1. **分镜与时间轴锁定**：以 `film/data/film.config.json`、`film/data/shotlist.json`（精确 36 镜：`S01` 序章 48f + A 组 8×30f + B 组 8×18f + C 组 8×12f + D 组 6×8f + E 组 4×6f + `S36` 片尾 120f = 720f / 24.000s @ 30 FPS）和 `film/scripts/build_timeline.py` 为唯一时间轴真值。
 2. **分批参考与生产任务单**：每批先落实真实参考照片与物理圆弧载体，按工具分发 `ChatGPT Image` / `Nano Banana` / `Google Flow` 任务单。
 3. **动态帧率与时序锁定**：`P03` 等 24 FPS 动态素材须经 `TemporalHorizonLock`、`MotionStabilityAnalyzer` 与 `minterpolate` 30 FPS 对照验证无重影/畸变后再入片。
-4. **预演与正式合成双轨验证**：未齐备全部正式素材前，使用 `director-animatic.tsx` 渲染带清晰 `PLACEHOLDER` 标识的 720p 导演预演核对节奏；仅当全量 36 镜通过几何、视觉、文化与许可四重门禁，方可执行 `HorizonFilm` 1080p 最终渲染与发行质检。
+4. **预演与正式合成双轨验证**：未齐备全部正式素材前，使用 `director-animatic.tsx` 同时提供 **纯净观看版**（`DirectorAnimaticV2`，不含任何调试文字/占位标签）与 **外置顶栏诊断版**（`DirectorAnimaticV2Diagnostic`）核对节奏；仅当全量 36 镜通过几何、视觉、文化、排版安全与许可五重门禁，方可执行 `HorizonFilm` 1080p 最终渲染与发行质检。
 
 ## 4. 本地研究资料
 
@@ -83,7 +87,7 @@
 
 - 正式工作分支为 `main`，使用正常前向提交与推送，严禁 force push（除非用户另有明确书面授权）。
 - 提交标题使用一句清晰的 Conventional Commits（如 `feat: ...`、`fix: ...`、`docs: ...`、`chore: ...`），严禁在提交信息中出现 `phase`、`stage`、`Px`、`T1` 等阶段代号。
-- 严禁执行 `git reset --hard`、`git clean -fd` 等破坏性清理命令；严禁提交密钥、环境变量、代理配置、浏览器会话/Cookie、`/reference/`、`/reference-projects/`、`/reports/`、`/film/out/`、`/film/public/videos_raw/`、`/film/public/videos_derived/`、`/film/public/assets_normalized/` 或渲染产物。
+- 严禁执行 `git reset --hard`、`git clean -fd` 等破坏性清理命令；严禁提交密钥、环境变量、代理配置、浏览器会话/Cookie、`/reference/`、`/reference-projects/`、`/reports/`、`/film/out/`、`/film/public/videos_raw/`、`/film/public/videos_derived/`、`/film/public/assets_normalized/`、`/film/public/shots_candidates/`、`/film/public/shots_registered/` 或渲染产物。
 
 ## 7. 报告与文档规范
 

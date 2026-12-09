@@ -88,6 +88,11 @@ for act in cfg["acts"]:
             "subjectHex": s.get("subjectHex"),
             "arcCarrier": s.get("arcCarrier"),
             "batch": s.get("batch"),
+            "compositionCategory": s.get("compositionCategory"),
+            "backgroundType": s.get("backgroundType"),
+            "spatialScale": s.get("spatialScale"),
+            "motionDesign": s.get("motionDesign"),
+            "visualComplexity": s.get("visualComplexity"),
         }
         timeline["shots"].append(slot)
         timeline["allShots"].append(slot)

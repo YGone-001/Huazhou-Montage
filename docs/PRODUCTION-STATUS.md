@@ -1,6 +1,6 @@
 # 生产状态
 
-**当前状态（2026-12-09 正式分镜与混媒启动）：已完成新设备迁移恢复、新版 `P07.png` 真实复验（`pilot-v4`）、`P06` 跳花棚非遗档案调研、`P03_motion.mp4` 24→30 FPS 对照实验、正式 36 镜头分镜与 720 帧时间轴锁定、`HorizonFilm` 混合媒介最小化接入，以及第一版 36 镜导演预演 `HUAZHOU-DIRECTOR-ANIMATIC.mp4` 与 Batch-01 生产任务单交付。正式 24 秒全片仍待分批素材生产及文化/合规闭环，严禁将预演视为正式成片。**
+**当前状态（2026-12-10 电影级视觉语言定基与 Batch-01 首批生产验收）：已完成新版电影级视觉规范落地（`docs/VISUAL-DIRECTION.md`）、复杂背景圆弧配准（`complex_horizon_detector.py`）、1080p 弧上文字安全校验（`TypographySafetyQA` 6/6 PASS，`pixelsBelowArc = 0` 且净间距 `39.36–78.64 px ≥ 32 px`）、`P01/P02/P07` 背景氛围精修（`0` 积分）、Batch-01 `6/8` 静帧 + `3` 条 Google Flow `Veo 3.1 - Lite` 动态视频（消耗 `30/60` 授权点数，余额 `1,010`）、8 镜全实景新版视觉试片（Review + Rhythm 双版）及纯净/诊断双轨导演预演 V2。正式全片仍待 `S19/S20` 重构、剩余 17 镜生产及文化/商业合规闭环。**
 
 ## 1. 新设备恢复与环境基线
 
@@ -32,15 +32,24 @@
 - **方案 A（`fps=30:round=near`）**：耗时 `0.411 s`，存在 `5` 个准停顿步、`stepMadCv = 0.5322`，`MotionStabilityAnalyzer` 判为 `UNSTABLE_OR_DUPLICATED`（`periodic_duplicate_cadence`, `lag = 5.0`）。
 - **方案 B（FFmpeg `minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=none`）**：耗时 `9.042 s`，消除全部停顿步（`nearHold = 0`、`stepMadCv = 0.1765`），`MotionStabilityAnalyzer` 判为 **`PASS`**，`TemporalHorizonLock` `meanRawMaePx = 2.62 px`、弓高波动 `0.45 px`，3× 局部放大对照确认锅沿、牛肚与剪刀无重影或扭曲。正式成片推荐采用 **方案 B（MCI 30 FPS 派生切片 `[6, 24)`）**。
 
-## 4. 正式 36 镜头分镜与第一版导演预演
+## 4. 正式 36 镜头、Batch-01 生产与新版预演 V2（2026-12-10）
 
-- **时间轴与分镜**：[shotlist.json](../film/data/shotlist.json) 与 [timeline.json](../film/data/timeline.json) 已精确锁定 **36 镜 / 720 帧 / 24.000 秒**（`S01` 48f + A 8×30f + B 8×18f + C 8×12f + D 6×8f + E 4×6f + `S36` 120f），混合媒介配比为 **22 静帧 + 6 动态 + 6 程序化 + 2 序列帧**。
-- **正式合成最小化接入**：[HorizonFilm.tsx](../film/src/HorizonFilm.tsx)、[camera.ts](../film/src/camera.ts)、[Shot.tsx](../film/src/Shot.tsx) 与 [ProceduralHorizon.tsx](../film/src/ProceduralHorizon.tsx) 已支持 `still` / `video` / `procedural` / `sequence` 及连续全局缩放 `1.000× → 1.028×`。
-- **第一版导演预演**：已通过 `director-animatic.tsx` 渲染输出 `film/out/HUAZHOU-DIRECTOR-ANIMATIC.mp4`（`1280×720`、`30 FPS`、精确 `720 帧`、`2,821,278` 字节、SHA-256 `013df2825a6ea3d799154a3d906e34919c3f18238d16d59aa915261e86925e08`），真实嵌入 `P01–P07`、`P03_MOTION`、`PROC_JIANJIANG` 与程序化开/结尾及草稿序列，其余 23 镜清晰标注 `PLACEHOLDER`。
+- **时间轴与资产接入**：[shotlist.json](../film/data/shotlist.json) 与 [timeline.json](../film/data/timeline.json) 精确锁定 **36 镜 / 720 帧 / 24.000 秒**；[asset-registry.json](../film/data/asset-registry.json) 已扩展校验至 **21 条资产**，正式时间轴真实接入 **13 个实拍/AI摄影/Flow视频槽位 + 6 个程序化场景 = 19 镜**。
+- **`P01 / P02 / P07` 背景氛围精修（Flow `Nano Banana 3`，`0` 点数，保留原图 `P01.png`–`P07.png`）**：
+  - `P01_V2_ENV` (`MAE=0.95 px, max=2.70 px`)、 `P02_V2_ENV` (`MAE=0.71 px, max=2.03 px`)、`P07_V2_ENV` (`MAE=0.96 px, max=2.73 px`，严格保留弧下单个“王老古”纸箱及年例菜式) 全部通过几何与目视对比采纳。
+- **Batch-01 官方浏览器生产结果（消耗 Flow 视频积分 `30/60` 授权上限，实测余额 `1,040 -> 1,010`）**：
+  - **静帧合格 6/8（`0` 点数，`complex_horizon_detector.py`）**：`S02` (`MAE=6.14 px`)、`S03` (`MAE=0.00 px`)、`S09` (`MAE=0.00 px`)、`S18_v2` (`MAE=0.00 px`，零裁顶)、`S21` (`MAE=0.00 px`)、`S34_v3` (`MAE=7.77 px`)。
+  - **暂缓 2/8**：`S19_v3`（鼓楼，顶裁 `-107.6 px`，仿真 `MAE=21.74 px`）与 `S20_v3`（文光塔，顶裁 `-310.2 px`，仿真 `MAE=18.29 px`）如实留存候选目录 `shots_candidates/` 标为 `PARTIAL`。
+  - **Flow `Veo 3.1 - Lite` 动态视频（各 `10` 点，720p@24fps -> 30fps MCI）**：`S02_MOTION`（`[0,30)` Lab `MAE 8.41→9.81 px`，自然流水）、`S09_MOTION`（`[0,30)` 栏杆稳固、微幅航流）、`S21_MOTION`（`[0,30)` 同步龙舟划桨与水花，全段均值 `8.39 px`），均未发生重影或畸变。
+- **文字安全区（`TypographySafetyQA`）**：[Headline.tsx](../film/src/Headline.tsx) 间距 `0.058 × H`，经 [verify_typography_1080p.py](../film/scripts/verify_typography_1080p.py) 对 B/C/D/E 组（`f296–f591`）及 `S36` 片尾（`f645`）实测，全部 **6/6 PASS**（`pixelsBelowArc = 0`、含柔影净间距 `39.36–78.64 px ≥ 32 px`）。
+- **本轮渲染交付（保留历史 `HUAZHOU-DIRECTOR-ANIMATIC.mp4` 未改：`2,821,278` B，`013df282...25e08`）**：
+  - `film/out/HUAZHOU-VISUAL-DIRECTION-PILOT.mp4`（Review 版：1920×1080 / 30 FPS / 342f / 11.400s / `21,492,098` B / `a8a9eeb957cc772d598cc2dd371966d72be43dd97bcda0913a8f99555c7a8644`）
+  - `film/out/HUAZHOU-VISUAL-DIRECTION-PILOT-RHYTHM.mp4`（Rhythm 版：1920×1080 / 30 FPS / 140f / 4.667s / `8,787,675` B / `152413c5aa5de969b89b28363f2e5cd96df5abba7c740f70ba15767be748139c`）
+  - `film/out/HUAZHOU-DIRECTOR-ANIMATIC-V2.mp4`（纯净观看版：1280×720 / 30 FPS / 720f / 24.000s / `7,875,202` B / `331f3e27cd527156ff49b8ad12c2d5efbf5541aa1ec8250819dba18be05951b4`）
+  - `film/out/HUAZHOU-DIRECTOR-ANIMATIC-V2-DIAGNOSTIC.mp4`（顶栏诊断版：1280×720 / 30 FPS / 720f / 24.000s / `6,422,082` B / `f4c49d9b00ae34d5a78e5864c9243596265806e37a0531746958517e7eeecfe4`）
 
 ## 5. 下一阶段与未关闭事项
 
-1. **Batch-01 首批 8 镜参考采集与制作**：按 `reports/formal-storyboard/asset-production-batch-01.md` 执行 `S02, S03, S09, S18, S19, S20, S21, S34`（自然两江、历史地标、合江龙舟、城市夜景）。
-2. **P06 跳花棚角色实物核验**（或备选真实民俗现场重构）。
-3. **P07 商业标识发布合规复核**（公开发布前执行）。
-4. **Google Flow 新设备重新登录与积分授权**：上轮记录余额 `1,040` 仅作历史参考，新设备须重新登录后核实实际余额并逐镜授权。
+1. **地标及民俗文化真实性核验**：为 `S02, S03, S09, S18, S19, S20, S21, S34` 及 `P06`（跳花棚）补充实地参考照片逐项比对（当前维持 `PENDING_VERIFICATION`）。
+2. **`P07` 商业标识发布合规复核**：公开发布前针对“王老古”纸箱履行合规审查。
+3. **Batch-02/03 剩余镜头与音频/序列开发**：补齐 `S19/S20` 宽幅重构及剩余 17 镜实拍/程序化/序列帧素材，并完成原创配乐切点同步与终版 1080p 渲染发行质检。
