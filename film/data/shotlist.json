@@ -1,0 +1,320 @@
+{
+  "film": "化州 · 一城万象",
+  "englishTitle": "HUAZHOU — A WORLD WITHIN",
+  "status": "planned",
+  "totalFilmShots": 36,
+  "montageSlots": 34,
+  "note": "Planning placeholder: the previous 34-still-only lineup is retired as a binding production constraint. Final 36-shot assignments (1 opening + 34 cultural montage slots + 1 end card, mixed media allowed) await creative confirmation. Do not treat unconfirmed slots or placeholder files as final assets.",
+  "aspect": "16:9",
+  "size": "1920x1080",
+  "template": "Create one original cinematic 16:9 landscape still image. Medium: {medium}. {subject} Composition: the visible upper boundary of the physical subject or constructed artwork itself forms one single, continuous, smooth, shallow convex arc from the left edge to the right edge. Its apex is centered at x=50%, y=47% from the top, with a symmetric fall to y=61% at both edges. Use the attached gray arc guide for geometry only. Above the edge: {sky}, entirely empty negative space, with no objects, markings, or secondary silhouette. Below the edge: fill all the way to the left, right, and bottom edges with the subject and its rich, believable material texture. Lighting: {light}. {finish} Exclude text, letters, signage, watermarks, logos, guide lines, grids, frames, black bars and borders. No collage, full floating disk, arbitrary circular crop, artificial semicircular mask, or vignette that substitutes for the physical edge.",
+  "defaults": {},
+  "shots": [
+    {
+      "id": "A01_juhong_fresh",
+      "act": "A",
+      "subject": "An extreme close-up of the curved shoulder of an immature Huazhou pomelo, dense fine pale fuzz on green rind.",
+      "sky": "flat ink green (#112E29)",
+      "medium": "Extreme macro photograph of a physical specimen",
+      "light": "soft light from the left, with a fine gold rim on the fuzz",
+      "finish": "Use the supplied verified photo of this Huazhou food or specimen to preserve its real shape, ingredients and colors. Use a stem-free shoulder, with true pores and dense pale fuzz. Verify immature Huazhou pomelo, with no orange, grapefruit or rind substitute."
+    },
+    {
+      "id": "A02_jianjiang",
+      "act": "A",
+      "subject": "A verified bend of the Jianjiang River in Huazhou viewed obliquely from above, with a broad convex wooded inner bank.",
+      "sky": "quiet open river water, river teal (#70A7A7)",
+      "medium": "Rectilinear oblique aerial photograph",
+      "light": "soft overcast daylight, muted water reflections",
+      "finish": "Use the supplied verified local photo to preserve the actual location and its geometry. Use a different verified view of the same subject if needed. Do not reshape, relocate or invent terrain, facades or features. Match the verified Huazhou reach and flow direction of the Jianjiang. Use its actual broad convex wooded inner bank as the edge and keep the near-bank land below it. No invented bend, warped map, fisheye or distant bank in the clear water."
+    },
+    {
+      "id": "A03_juhong_dried",
+      "act": "A",
+      "subject": "A single enlarged dried Huajuhong juvenile pomelo with a brown felt-like rind and subtle natural wrinkles.",
+      "sky": "flat warm paper white (#E9DECB)",
+      "medium": "Specimen macro photograph",
+      "light": "grazing side light, fine brown hairs and dry wrinkles",
+      "finish": "Use the supplied verified photo of this Huazhou food or specimen to preserve its real shape, ingredients and colors. Preserve the reference's intact dried juvenile pomelo form. Frame one rounded shoulder with shallow natural creases, dry and matte, with no walnut-like ridges."
+    },
+    {
+      "id": "A04_shilongshan",
+      "act": "A",
+      "subject": "A real continuous rounded forested ridge in Shilongshan Forest Park, Huazhou, under a quiet hazy sky.",
+      "sky": "still misty blue-gray sky (#A9C0C9)",
+      "medium": "Long-lens landscape photograph",
+      "light": "humid early-morning side light with soft distant contrast",
+      "finish": "Use the supplied verified local photo to preserve the actual location and its geometry. Use a different verified view of the same subject if needed. Do not reshape, relocate or invent terrain, facades or features. Keep the verified Shilongshan Forest Park ridge in Huazhou, with a naturally rounded continuous canopy. Tiny treetops are surface detail. Use no invented karst spires, Huangshan peaks or altered ridgeline."
+    },
+    {
+      "id": "A05_xuegong_tile",
+      "act": "A",
+      "subject": "An enlarged curved end of an actual roof tile from Huazhou Confucian Temple, its weathered ceramic surface.",
+      "sky": "muted dark brick red (#6D302B)",
+      "medium": "Macro photograph of a verified architectural detail",
+      "light": "raking light over weathered gray ceramic",
+      "finish": "Use the supplied verified local photo to preserve the actual location and its geometry. Use a different verified view of the same subject if needed. Do not reshape, relocate or invent terrain, facades or features. Feature the actual convex outside edge of a roof-tile end documented at Huazhou Confucian Temple. Keep only its broad edge and ceramic face in frame, preserving the reference's weathering and relief. Do not invent a dragon motif or show a complete circular tile."
+    },
+    {
+      "id": "A06_orchard",
+      "act": "A",
+      "subject": "A gently rounded Huazhou pomelo orchard hillside with low dense rows of trees, seen from a distant hillside.",
+      "sky": "quiet pale celadon-gray sky (#B6CCC2)",
+      "medium": "Environmental orchard photograph from a distant slope",
+      "light": "natural morning light with layered leaf greens and restrained red soil",
+      "finish": "Use the supplied verified local photo to preserve the actual location and its geometry. Use a different verified view of the same subject if needed. Do not reshape, relocate or invent terrain, facades or features. Preserve a verified Huazhou pomelo orchard, such as an actual site in Pingding, and its crop and terrain. Select a rounded hillside with a continuous canopy rather than merging separate tree crowns."
+    },
+    {
+      "id": "A07_juhong_peel",
+      "act": "A",
+      "subject": "A macro of the broad rounded lobe of a traditional pressed seven-lobed dried Huajuhong peel, showing adjacent folds in the lower frame.",
+      "sky": "matte indigo blue (#233448)",
+      "medium": "Archival macro photograph of a dried peel specimen",
+      "light": "warm sidelight on dry golden-brown fibers",
+      "finish": "Use the supplied verified photo of this Huazhou food or specimen to preserve its real shape, ingredients and colors. Use a verified seven-lobed pressed Huajuhong peel. Enlarge one broad natural lobe edge and keep the adjacent fold structure below it. Keep tips, tears and serrations outside the upper boundary."
+    },
+    {
+      "id": "A08_confluence",
+      "act": "A",
+      "subject": "A reference-accurate oblique view of the confluence of Luo River and Jianjiang in Huazhou, seen across a curved near riverbank.",
+      "sky": "quiet pale blue-green river water (#86B7B4)",
+      "medium": "Rectilinear high-oblique aerial photograph",
+      "light": "soft daylight with natural differences in water and shoreline tones",
+      "finish": "Use the supplied verified local photo to preserve the actual location and its geometry. Use a different verified view of the same subject if needed. Do not reshape, relocate or invent terrain, facades or features. Use the verified mouth of the Luo River at the Jianjiang in Huazhou. Let a real curved inner bank or embankment define the edge, with recognizable confluence detail below it where the view permits. Do not move the far shore or add the Lingjiang as a third downtown branch."
+    },
+    {
+      "id": "B01_tongshui",
+      "act": "B",
+      "subject": "A close view of a white ceramic bowl containing mung beans and translucent kelp in sweet soup.",
+      "sky": "flat ink blue (#233A48)",
+      "medium": "Close food photograph",
+      "light": "soft light over warm white ceramic and translucent sweet broth",
+      "finish": "Use the supplied verified photo of this Huazhou food or specimen to preserve its real shape, ingredients and colors. Match a verified Huazhou mung bean and translucent kelp tangshui. Use the far curved rim as the edge. Keep the near rim out of frame and the actual ingredients low below the far rim."
+    },
+    {
+      "id": "B02_tuoluobing",
+      "act": "B",
+      "subject": "A freshly baked Huazhou Tuoluo pastry, golden crust, sparse sesame and subtle baking cracks.",
+      "sky": "matte warm rice white (#F0E2C7)",
+      "medium": "Close food photograph",
+      "light": "warm oblique light showing true baked crust tones",
+      "finish": "Use the supplied verified photo of this Huazhou food or specimen to preserve its real shape, ingredients and colors. Match the profile and crust of locally documented Huazhou Tuoluo pastry. Use the far baked shoulder of a single round pastry, with sparse sesame and natural baking cracks. Avoid frosted or stamped mooncakes, ornate imprints and laminated pastry."
+    },
+    {
+      "id": "B03_niuza",
+      "act": "B",
+      "subject": "A bowl of Huazhou clear beef offal broth with visible tripe and sliced beef, restrained garnishes.",
+      "sky": "flat deep indigo-teal (#192B35)",
+      "medium": "Documentary-style close food photograph",
+      "light": "warm soft light with clean reflections in clear stock",
+      "finish": "Use the supplied verified photo of this Huazhou food or specimen to preserve its real shape, ingredients and colors. Match local Huazhou clear offal broth, natural tripe texture and cut beef. Favor the far bowl rim; keep garnishes and contents low. Exclude red chili oil, thick gravy and billowing steam."
+    },
+    {
+      "id": "B04_bojichui",
+      "act": "B",
+      "subject": "A freshly steamed round layered rice cake in a shallow woven bamboo tray, white rice layers and lightly cut squares.",
+      "sky": "matte pale bamboo yellow (#E6D0A2)",
+      "medium": "Close documentary food photograph",
+      "light": "diffused window light over moist rice and fine bamboo fibers",
+      "finish": "Use the supplied verified photo of this Huazhou food or specimen to preserve its real shape, ingredients and colors. Match real Huazhou bojichui in a shallow woven bamboo tray, with steamed rice batter layers and square cuts. Make the far bamboo rim the single boundary. Avoid a deep steamer or layered dessert assortment."
+    },
+    {
+      "id": "B05_xiangyouji",
+      "act": "B",
+      "subject": "Huazhou aromatic-oil poached chicken pieces arranged on a plain round plate, pale golden skin with a light fragrant oil sheen.",
+      "sky": "flat deep jujube red (#57302B)",
+      "medium": "Close plated-food photograph",
+      "light": "warm diffuse light with a light sheen on pale golden chicken skin",
+      "finish": "Use the supplied verified photo of this Huazhou food or specimen to preserve its real shape, ingredients and colors. Verify Huazhou aromatic-oil chicken and the actual skin and oil colors. Arrange low-cut pieces below the far rim of a plain round plate. Exclude char siu, salt-baked chicken and Hainan chicken rice styling."
+    },
+    {
+      "id": "B06_sugar_black",
+      "act": "B",
+      "subject": "A dark herbal grass-jelly sweet soup with small naturally cut jelly pieces in a simple light bowl.",
+      "sky": "flat soft gray-celadon (#C1D2CA)",
+      "medium": "Food still-life photograph",
+      "light": "cool diffuse light, with a restrained reflection across the broth",
+      "finish": "Use the supplied verified photo of this Huazhou food or specimen to preserve its real shape, ingredients and colors. Match a documented Huazhou grass-jelly tangshui presentation, with small naturally cut translucent dark pieces below the far rim of a simple light bowl. Avoid cups, straws, milk foam and tapioca pearls."
+    },
+    {
+      "id": "B07_tuoluo_section",
+      "act": "B",
+      "subject": "An enlarged half of a genuine Huazhou Tuoluo pastry with coconut filling, its rounded baked crust rising above the cut interior.",
+      "sky": "flat dark ochre brown (#593B2A)",
+      "medium": "Macro photograph of a pastry cross-section",
+      "light": "side light picking up fresh crust crumbs and coconut strands",
+      "finish": "Use the supplied verified photo of this Huazhou food or specimen to preserve its real shape, ingredients and colors. Use the verified coconut-filled Huazhou Tuoluo pastry variant. Face the cut interior toward the camera and use the original rounded baked crust as the upper edge. Keep filling seated below the arc and layer counts plausible."
+    },
+    {
+      "id": "B08_tea_infusion",
+      "act": "B",
+      "subject": "A plain ceramic bowl of amber Huajuhong infusion with a verified dried peel slice partly submerged.",
+      "sky": "matte pale apricot (#E5C5A3)",
+      "medium": "Beverage macro photograph",
+      "light": "soft transmitted light through a true amber infusion",
+      "finish": "Use the supplied verified photo of this Huazhou food or specimen to preserve its real shape, ingredients and colors. Match a genuine Huajuhong dried peel slice and a verified infusion. Use the far rim of a simple round ceramic bowl. Keep the partly submerged actual dry peel below the edge, with no lemon wheel or health messaging."
+    },
+    {
+      "id": "C01_xuegong_stone",
+      "act": "C",
+      "subject": "A reference-accurate close view of a genuinely curved stone architectural element at Huazhou Confucian Temple, with its carved surface visible.",
+      "sky": "quiet deep blue-gray (#34474C)",
+      "medium": "Close architectural documentary photograph",
+      "light": "side light on actual weathered stone and understated carving",
+      "finish": "Use the supplied verified local photo to preserve the actual location and its geometry. Use a different verified view of the same subject if needed. Do not reshape, relocate or invent terrain, facades or features. Use a separately documented convex stone element from Huazhou Confucian Temple. Retain real carvings, materials and shape. Do not invent an arch bridge, a generic northern temple or any new feature."
+    },
+    {
+      "id": "C02_bamboo",
+      "act": "C",
+      "subject": "A tightly woven shallow bamboo tray seen close to its rounded rim, with interlaced bamboo strips below.",
+      "sky": "flat pale rice-straw yellow (#EBD9A9)",
+      "medium": "Photograph of a handmade household object",
+      "light": "grazing side light with woven shadows and modest wear",
+      "finish": "Keep the material and construction credible for everyday Lingnan life. Use a plausible shallow bamboo winnowing tray from everyday Lingnan life. Its bound far rim forms the edge, with tight interwoven strips below. Keep handles out of frame. Treat the craft as broadly regional."
+    },
+    {
+      "id": "C03_minzhu_road",
+      "act": "C",
+      "subject": "A documentary-inspired detail of a real curved shop canopy on Minzhu Road in Huazhou, with its street-facing surface and local storefront textures.",
+      "sky": "quiet cool blue-gray (#8DA5B2) from a blank wall or clear sky at the actual site",
+      "medium": "Close street-detail photograph",
+      "light": "soft afternoon light on authentic local storefront materials",
+      "finish": "Use the supplied verified local photo to preserve the actual location and its geometry. Use a different verified view of the same subject if needed. Do not reshape, relocate or invent terrain, facades or features. Use only a documented existing curved canopy on Huazhou's Minzhu Road, or another verified round-edged shop detail from the same street if the canopy cannot be sourced. Frame out signage. Do not invent a foreign-style arcade or change real storefronts."
+    },
+    {
+      "id": "C04_market_scale",
+      "act": "C",
+      "subject": "A worn stainless-steel weighing bowl used at a southern Guangdong produce market, its curved rim and a few local fruits below.",
+      "sky": "quiet dark blue (#22334B)",
+      "medium": "Documentary still life",
+      "light": "diffused daylight across fine scratches in worn brushed steel",
+      "finish": "Keep the material and construction credible for everyday Lingnan life. Use the far rim of a plausible produce scale bowl in a southern Guangdong market, with local fruit low below it. Keep reflections soft and free of faces or lettering. Evoke ordinary Lingnan market life without naming a market."
+    },
+    {
+      "id": "C05_rural_terrace",
+      "act": "C",
+      "subject": "A real rounded field embankment in a Huazhou village, with green rice plants and reddish earth.",
+      "sky": "quiet pale mist green (#B3C9AE) from real open water or sky",
+      "medium": "Rectilinear rural environment photograph",
+      "light": "soft daylight revealing rice plants and reddish earth",
+      "finish": "Use the supplied verified local photo to preserve the actual location and its geometry. Use a different verified view of the same subject if needed. Do not reshape, relocate or invent terrain, facades or features. Use a verified Huazhou village field with an actual convex raised field edge. Preserve planting pattern and terrain. Find one naturally rounded embankment, with no fictional sweeping terraces or warped paddy geometry."
+    },
+    {
+      "id": "C06_fan",
+      "act": "C",
+      "subject": "A traditional woven palm-leaf hand fan enlarged so its naturally rounded outer edge dominates the frame.",
+      "sky": "flat deep red ochre (#673A31)",
+      "medium": "Macro photograph of a physical woven palm fan",
+      "light": "warm side light on palm veins and worn fibers",
+      "finish": "Keep the material and construction credible for everyday Lingnan life. Use a naturally rounded palm-leaf fan of a kind found in Lingnan households. Keep its handle and base out of frame. The edge is the true broad fan margin, with no heart-shaped notch or accordion fan tips."
+    },
+    {
+      "id": "C07_riverwalk",
+      "act": "C",
+      "subject": "A verified modern riverside promenade detail in Huazhou, with a curved landscaped parapet or planted edge framing the lower scene.",
+      "sky": "quiet pale blue (#9DBFD0) from an unobstructed background at the location",
+      "medium": "Rectilinear high-angle documentary photograph",
+      "light": "diffused late-afternoon light at an everyday city scale",
+      "finish": "Use the supplied verified local photo to preserve the actual location and its geometry. Use a different verified view of the same subject if needed. Do not reshape, relocate or invent terrain, facades or features. Verify both the Huazhou riverbank and the existing landscape feature. Use a real convex parapet or planted promenade edge. Keep railing, buildings and all fixtures below the boundary and omit invented towers or Ferris wheels."
+    },
+    {
+      "id": "C08_lantern",
+      "act": "C",
+      "subject": "A single rounded frosted glass lamp shade evoking a quiet evening in a Lingnan home.",
+      "sky": "flat deep night blue (#172733)",
+      "medium": "Still-life photograph of a single frosted glass shade",
+      "light": "restrained internal warm glow with fine matte glass texture",
+      "finish": "Keep the material and construction credible for everyday Lingnan life. Use the true rounded shoulder of an ordinary lamp shade evoking evening in a Lingnan home. Leave cord and fittings out of frame, with no flare bleeding above the edge. Avoid invented ceremonial motifs."
+    },
+    {
+      "id": "D01_fuzz_macro",
+      "act": "D",
+      "subject": "A much closer macro view of genuine Huajuhong rind with dense fine hairs along a rounded surface.",
+      "sky": "flat warm gray-white (#DAD6C9)",
+      "medium": "Extreme close macro photograph of a physical peel specimen",
+      "light": "controlled side backlight and enough depth of field for fine hairs and pores",
+      "finish": "Use the supplied verified photo of this Huazhou food or specimen to preserve its real shape, ingredients and colors. Match verified Huajuhong rind and show a substantially closer scale than the green fruit opener. Keep pores and oil glands visible among the fine hairs. The rind surface supplies the broad arc, with no animal-fur effect or fabricated microscopy."
+    },
+    {
+      "id": "D02_glaze",
+      "act": "D",
+      "subject": "An enlarged rounded ceramic vessel shoulder with subtle blue-green glaze crazing and wear.",
+      "sky": "flat ink teal (#1F4244)",
+      "medium": "Ceramic craft macro photograph",
+      "light": "grazing light with restrained glaze reflections",
+      "finish": "Keep the material and construction credible for everyday Lingnan life. Use a plausible household vessel seen in southern Guangdong. Blue-green glaze crazing and subtle wear follow its single natural shoulder. Exclude a second mouth or strong specular line. Treat the vessel as everyday ware."
+    },
+    {
+      "id": "D03_rice_layers",
+      "act": "D",
+      "subject": "A close cross-sectional view of an authentic steamed layered rice cake, a smooth curved top and subtle stacked rice layers.",
+      "sky": "matte subdued ochre brown (#956B4C)",
+      "medium": "Macro food cross-section photograph",
+      "light": "soft sidelight on moist set rice batter",
+      "finish": "Use the supplied verified photo of this Huazhou food or specimen to preserve its real shape, ingredients and colors. Match genuine layered Huazhou bojichui rice cake, with the tray out of this crop. Use the natural rounded shoulder for the upper edge and let the real stacked rice layers show below. Follow the specimen's layer count and keep the textures free of cream or frosting."
+    },
+    {
+      "id": "D04_woodcut_river",
+      "act": "D",
+      "subject": "An original ink woodcut of two winding rivers across a rounded landform, inspired by Huazhou's river system.",
+      "sky": "unprinted warm old paper (#E6DCC6) with very subtle tooth",
+      "medium": "Scan-like image of an original ink woodcut",
+      "light": "even light that shows delicate knife marks and wood grain",
+      "finish": "Use a broad solid block of ink for the rounded edge and carve two winding river patterns inside it. The Jianjiang and Luo waterways inspire the carving. Treat it as an original art motif without implying a real map or archival print."
+    },
+    {
+      "id": "D05_paper_roof",
+      "act": "D",
+      "subject": "An original layered paper relief of a curved tiled roof fragment inspired by southern Guangdong vernacular architecture.",
+      "sky": "unmarked deep blue-gray paper (#334653)",
+      "medium": "Photograph of an original layered paper relief",
+      "light": "raking light that shows real paper thickness and layer shadows",
+      "finish": "Make one curved physical paper edge with overlapping tiled roof detail below it, inspired by southern Guangdong vernacular roofs. Keep the scale at individual tiles, with no building skyline, finials or claim of depicting Huazhou Confucian Temple."
+    },
+    {
+      "id": "D06_oil_surface",
+      "act": "D",
+      "subject": "An abstract enlarged convex amber oil meniscus with tiny glints, inspired by the fragrant oil used in Huazhou cooking.",
+      "sky": "flat dark brown (#4B3028)",
+      "medium": "Physically inspired fine-art liquid macro",
+      "light": "gentle transmitted warm light with tiny contained glints",
+      "finish": "Use one stable convex amber oil meniscus as the edge. Recess all glints inside the oil with no splashes, droplets, overexposed patches or second rim. The image evokes Huazhou aromatic cooking oil as an abstraction."
+    },
+    {
+      "id": "E01_paper_land",
+      "act": "E",
+      "subject": "An original cut-paper miniature world of pomelo leaves, fields and flowing rivers arranged inside a rounded landmass.",
+      "sky": "blank light warm-gray paper (#D7CFC0)",
+      "medium": "Photograph of an original cut-paper relief",
+      "light": "soft side light and restrained layered paper tones",
+      "finish": "Build a convex outer edge from actual paper layers. Recess pomelo leaves, river patterns and fields within it. Evoke the orchard-and-river landscape of Huazhou as a symbolic paper world, with no depiction of a real map and no leaves breaking the edge."
+    },
+    {
+      "id": "E02_clay_city",
+      "act": "E",
+      "subject": "A handcrafted clay miniature curved terrain with recessed windows and paths evoking a small riverside city at dusk.",
+      "sky": "flat dark indigo (#19283B)",
+      "medium": "Photograph of an original hand-shaped clay miniature",
+      "light": "low-saturation warm window lights on matte clay",
+      "finish": "Keep the entire profile on one broad rounded clay terrain surface. All paths and window lights remain recessed in low relief, evoking a small Huazhou riverside city without recreating any building or plan. Avoid upright buildings above the edge."
+    },
+    {
+      "id": "E03_citrus_world",
+      "act": "E",
+      "subject": "An imagined planet-like sphere made of the velvety dried Huajuhong rind, with fine river-like veins embedded in its surface.",
+      "sky": "deep blue (#23354A) with a very subtle gradient",
+      "medium": "Original surreal still-life photograph aesthetic",
+      "light": "thin warm rim lighting over brown-gold rind with gentle shadow falloff",
+      "finish": "Build the imaginary world's continuous limb from recognizable dry, finely fuzzy Huajuhong rind. Put embedded river-like veins in the surface. Keep the sphere's side and bottom exits outside the crop and avoid a luminous ring. The world is an artistic metaphor."
+    },
+    {
+      "id": "E04_dawn_limb",
+      "act": "E",
+      "subject": "An imagined dark ochre planetary limb with a thin restrained dawn glow, its textured surface recalling the land of Huazhou.",
+      "sky": "near-black navy (#111C24) with a very subtle gradient",
+      "medium": "Original abstract planetary-limb art",
+      "light": "restrained amber dawn light tightly hugging the dark ochre surface",
+      "finish": "Use one textured ochre planetary surface to evoke the land of Huazhou. Let a very narrow amber highlight sit on the same edge for the cut to the dark dawn bookend. No detached halo, second arc, stars or flare. Treat it as an imagined homecoming, without an orbital or geographical claim."
+    }
+  ]
+}

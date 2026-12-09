@@ -1,0 +1,324 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "open": {
+  "from": 0,
+  "to": 48
+ },
+ "shots": [
+  {
+   "id": "A01_juhong_fresh",
+   "act": "A",
+   "from": 48,
+   "to": 78
+  },
+  {
+   "id": "A02_jianjiang",
+   "act": "A",
+   "from": 78,
+   "to": 108
+  },
+  {
+   "id": "A03_juhong_dried",
+   "act": "A",
+   "from": 108,
+   "to": 138
+  },
+  {
+   "id": "A04_shilongshan",
+   "act": "A",
+   "from": 138,
+   "to": 168
+  },
+  {
+   "id": "A05_xuegong_tile",
+   "act": "A",
+   "from": 168,
+   "to": 198
+  },
+  {
+   "id": "A06_orchard",
+   "act": "A",
+   "from": 198,
+   "to": 228
+  },
+  {
+   "id": "A07_juhong_peel",
+   "act": "A",
+   "from": 228,
+   "to": 258
+  },
+  {
+   "id": "A08_confluence",
+   "act": "A",
+   "from": 258,
+   "to": 288
+  },
+  {
+   "id": "B01_tongshui",
+   "act": "B",
+   "from": 288,
+   "to": 306
+  },
+  {
+   "id": "B02_tuoluobing",
+   "act": "B",
+   "from": 306,
+   "to": 324
+  },
+  {
+   "id": "B03_niuza",
+   "act": "B",
+   "from": 324,
+   "to": 342
+  },
+  {
+   "id": "B04_bojichui",
+   "act": "B",
+   "from": 342,
+   "to": 360
+  },
+  {
+   "id": "B05_xiangyouji",
+   "act": "B",
+   "from": 360,
+   "to": 378
+  },
+  {
+   "id": "B06_sugar_black",
+   "act": "B",
+   "from": 378,
+   "to": 396
+  },
+  {
+   "id": "B07_tuoluo_section",
+   "act": "B",
+   "from": 396,
+   "to": 414
+  },
+  {
+   "id": "B08_tea_infusion",
+   "act": "B",
+   "from": 414,
+   "to": 432
+  },
+  {
+   "id": "C01_xuegong_stone",
+   "act": "C",
+   "from": 432,
+   "to": 444
+  },
+  {
+   "id": "C02_bamboo",
+   "act": "C",
+   "from": 444,
+   "to": 456
+  },
+  {
+   "id": "C03_minzhu_road",
+   "act": "C",
+   "from": 456,
+   "to": 468
+  },
+  {
+   "id": "C04_market_scale",
+   "act": "C",
+   "from": 468,
+   "to": 480
+  },
+  {
+   "id": "C05_rural_terrace",
+   "act": "C",
+   "from": 480,
+   "to": 492
+  },
+  {
+   "id": "C06_fan",
+   "act": "C",
+   "from": 492,
+   "to": 504
+  },
+  {
+   "id": "C07_riverwalk",
+   "act": "C",
+   "from": 504,
+   "to": 516
+  },
+  {
+   "id": "C08_lantern",
+   "act": "C",
+   "from": 516,
+   "to": 528
+  },
+  {
+   "id": "D01_fuzz_macro",
+   "act": "D",
+   "from": 528,
+   "to": 536
+  },
+  {
+   "id": "D02_glaze",
+   "act": "D",
+   "from": 536,
+   "to": 544
+  },
+  {
+   "id": "D03_rice_layers",
+   "act": "D",
+   "from": 544,
+   "to": 552
+  },
+  {
+   "id": "D04_woodcut_river",
+   "act": "D",
+   "from": 552,
+   "to": 560
+  },
+  {
+   "id": "D05_paper_roof",
+   "act": "D",
+   "from": 560,
+   "to": 568
+  },
+  {
+   "id": "D06_oil_surface",
+   "act": "D",
+   "from": 568,
+   "to": 576
+  },
+  {
+   "id": "E01_paper_land",
+   "act": "E",
+   "from": 576,
+   "to": 582
+  },
+  {
+   "id": "E02_clay_city",
+   "act": "E",
+   "from": 582,
+   "to": 588
+  },
+  {
+   "id": "E03_citrus_world",
+   "act": "E",
+   "from": 588,
+   "to": 594
+  },
+  {
+   "id": "E04_dawn_limb",
+   "act": "E",
+   "from": 594,
+   "to": 600
+  }
+ ],
+ "texts": [
+  {
+   "text": "\u4e00\u65b9\u6c34\u571f",
+   "from": 288,
+   "to": 432
+  },
+  {
+   "text": "\u4e07\u822c\u70df\u706b",
+   "from": 432,
+   "to": 528
+  },
+  {
+   "text": "\u7686\u662f\u5316\u5dde",
+   "from": 528,
+   "to": 600
+  }
+ ],
+ "cuts": [
+  48,
+  78,
+  108,
+  138,
+  168,
+  198,
+  228,
+  258,
+  288,
+  306,
+  324,
+  342,
+  360,
+  378,
+  396,
+  414,
+  432,
+  444,
+  456,
+  468,
+  480,
+  492,
+  504,
+  516,
+  528,
+  536,
+  544,
+  552,
+  560,
+  568,
+  576,
+  582,
+  588,
+  594,
+  600
+ ],
+ "montage": {
+  "from": 48,
+  "to": 600
+ },
+ "end": {
+  "from": 600,
+  "beats": [
+   {
+    "text": "\u4e00\u57ce\u4e07\u8c61\uff0c\u4e00\u5473\u4e61\u6101",
+    "seconds": 0.4,
+    "from": 600,
+    "to": 612
+   },
+   {
+    "text": "\u5e7f\u4e1c \u00b7 \u5316\u5dde",
+    "seconds": 2.6,
+    "from": 612,
+    "to": 714
+   }
+  ],
+  "tilt": {
+   "from": 670,
+   "to": 714
+  },
+  "limbApexStart": 0.47,
+  "limbApexEnd": 0.47
+ },
+ "durationInFrames": 720,
+ "totalShots": 36,
+ "status": "planned",
+ "camera": {
+  "apexX": 0.5,
+  "yStart": 0.47,
+  "yEnd": 0.47,
+  "openLimbApex": 0.47
+ },
+ "text": {
+  "inkProbe": {
+   "x": [
+    0.34,
+    0.66
+   ],
+   "yAbove": [
+    0.16,
+    0.02
+   ]
+  },
+  "darkInkAbove": 0.47,
+  "lightInk": "#F4F1EA",
+  "darkInk": "#151412",
+  "font": "Noto Serif SC",
+  "sizeStart": 80,
+  "sizeEnd": 118,
+  "gapAboveApex": 0.03
+ }
+}

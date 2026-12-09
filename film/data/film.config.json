@@ -1,0 +1,54 @@
+{
+  "title": "化州 · 一城万象",
+  "englishTitle": "HUAZHOU — A WORLD WITHIN",
+  "status": "planned",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "targetDurationSeconds": 24,
+  "targetTotalFrames": 720,
+  "targetTotalShots": 36,
+  "allowMixedMedia": true,
+  "supportedMediaTypes": [
+    "still",
+    "subtle-motion",
+    "procedural",
+    "3d-render",
+    "authorized-video"
+  ],
+  "apex": {
+    "x": 0.5,
+    "yRange": [0.47, 0.47],
+    "yStart": 0.47,
+    "yEnd": 0.47,
+    "sagitta": 0.14,
+    "maxExtraScale": 1.6
+  },
+  "text": {
+    "inkProbe": {"x": [0.34, 0.66], "yAbove": [0.16, 0.02]},
+    "darkInkAbove": 0.47,
+    "lightInk": "#F4F1EA",
+    "darkInk": "#151412",
+    "font": "Noto Serif SC",
+    "sizeStart": 80,
+    "sizeEnd": 118,
+    "gapAboveApex": 0.03
+  },
+  "open": {"seconds": 1.6, "limbApex": 0.47},
+  "acts": [
+    {"act": "A", "frames": [30, 30, 30, 30, 30, 30, 30, 30]},
+    {"act": "B", "frames": [18, 18, 18, 18, 18, 18, 18, 18], "text": "一方水土"},
+    {"act": "C", "frames": [12, 12, 12, 12, 12, 12, 12, 12], "text": "万般烟火"},
+    {"act": "D", "frames": [8, 8, 8, 8, 8, 8], "text": "皆是化州"},
+    {"act": "E", "frames": [6, 6, 6, 6], "text": "皆是化州"}
+  ],
+  "end": {
+    "beats": [
+      {"text": "一城万象，一味乡愁", "seconds": 0.4},
+      {"text": "广东 · 化州", "seconds": 2.6}
+    ],
+    "tiltSeconds": 1.4666666666666666,
+    "limbApexStart": 0.47,
+    "limbApexEnd": 0.47
+  }
+}

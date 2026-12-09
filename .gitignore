@@ -1,0 +1,55 @@
+# Dependencies and local environments
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editors, operating systems and temporary work
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+*.tmp
+*.log
+.cache/
+.remotion/
+.remotion-cache/
+tmp/
+temp/
+/test-output/
+
+# Local review evidence, bundles and reproducible outputs
+/reports/
+/film/out/
+/film/public/shots/
+/film/public/pilot_shots/
+/film/public/audio/
+*.bundle
+
+# Keep third-party references and local research archives private
+/reference/
+/reference-projects/
+/film/reference/*
+!/film/reference/arc-guide.png
+!/film/reference/arc-guide-annotated.png
+!/film/reference/SHOT-REFERENCES.md
+
+# Publish the seven source PNGs authorized for this production baseline.
+/film/public/shots_raw/*
+!/film/public/shots_raw/P0[1-7].png

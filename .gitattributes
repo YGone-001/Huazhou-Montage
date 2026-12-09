@@ -1,0 +1,4 @@
+# Preserve the exact bytes of the locked production baseline on every checkout.
+/film/data/film.config.json -text whitespace=cr-at-eol
+/film/data/shotlist.json -text whitespace=cr-at-eol
+/film/data/timeline.json -text whitespace=cr-at-eol
