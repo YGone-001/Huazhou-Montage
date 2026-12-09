@@ -62,6 +62,8 @@ def manifest(spec, shots):
     size, aspect = default_size(spec), spec.get("aspect", "16:9")
     items = []
     for s in shots:
+        if s.get("role") in ("open", "end") or s.get("mediaType") == "procedural":
+            continue
         it = {"id": s["id"], "act": s.get("act"), "aspect": s.get("aspect", aspect),
               "size": s.get("size", size), "out": f"public/shots_raw/{s['id']}.png",
               "prompt": build_prompt(spec, s)}

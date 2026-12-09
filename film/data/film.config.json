@@ -1,7 +1,7 @@
 {
   "title": "化州 · 一城万象",
   "englishTitle": "HUAZHOU — A WORLD WITHIN",
-  "status": "planned",
+  "status": "storyboard_locked_production_launched",
   "width": 1920,
   "height": 1080,
   "fps": 30,
@@ -9,6 +9,10 @@
   "targetTotalFrames": 720,
   "targetTotalShots": 36,
   "allowMixedMedia": true,
+  "camera": {
+    "zoomStart": 1.0,
+    "zoomEnd": 1.028
+  },
   "supportedMediaTypes": [
     "still",
     "subtle-motion",

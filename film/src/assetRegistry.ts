@@ -6,6 +6,7 @@ export type AcceptanceStatus =
   | 'PARTIAL'
   | 'PENDING_VERIFICATION'
   | 'PENDING_INPUT'
+  | 'DRAFT'
   | 'NOT_EXECUTED';
 
 export interface AssetRegistrationParams {
@@ -43,6 +44,7 @@ export interface MediaAssetEntry {
   totalFrames?: number | null;
   validFrameRange?: [number, number] | null;
   framePattern?: string | null;
+  proceduralVariant?: string | null;
   registration?: AssetRegistrationParams | null;
   temporalStabilization?: TemporalCorrectionFrame[] | null;
   culturalStatus: AcceptanceStatus;
@@ -78,6 +80,7 @@ const VALID_STATUSES: ReadonlySet<string> = new Set([
   'PARTIAL',
   'PENDING_VERIFICATION',
   'PENDING_INPUT',
+  'DRAFT',
   'NOT_EXECUTED',
 ]);
 

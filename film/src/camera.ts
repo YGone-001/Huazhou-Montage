@@ -10,3 +10,11 @@ export const apexYAt = (frame: number) =>
     ...clamp,
     easing: Easing.inOut(Easing.sin),
   }) * H;
+
+// Continuous global camera scale spanning all montage hard cuts without per-shot reset.
+export const globalZoomAt = (frame: number) => {
+  const cam = (config as {camera?: {zoomStart?: number; zoomEnd?: number}}).camera;
+  const z0 = cam?.zoomStart ?? 1.0;
+  const z1 = cam?.zoomEnd ?? 1.028;
+  return interpolate(frame, [from, Math.max(from + 1, to - 1)], [z0, z1], clamp);
+};

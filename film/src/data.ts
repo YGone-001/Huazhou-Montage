@@ -1,6 +1,8 @@
 import timelineJson from '../data/timeline.json';
 import registrationJson from '../data/registration.json';
 import configJson from '../data/film.config.json';
+import assetRegistryJson from '../data/asset-registry.json';
+import {AssetRegistryDocument, MediaAssetEntry} from './assetRegistry';
 
 export type Registration = {
   src: string;
@@ -12,7 +14,26 @@ export type Registration = {
   ink: 'light' | 'dark';
 };
 
-export type ShotSlot = {id: string; act: string; from: number; to: number};
+export type ShotSlot = {
+  id: string;
+  role?: 'open' | 'montage' | 'end';
+  act: string;
+  from: number;
+  to: number;
+  frames?: number;
+  title?: string;
+  catalogRef?: string;
+  mediaType?: 'still' | 'video' | 'procedural' | 'sequence';
+  proceduralVariant?: string | null;
+  assetId?: string | null;
+  assetStatus?: string;
+  ink?: 'light' | 'dark';
+  skyHex?: string;
+  subjectHex?: string;
+  arcCarrier?: string;
+  batch?: string;
+};
+
 export type TextBeat = {
   text: string;
   from: number;
@@ -20,12 +41,17 @@ export type TextBeat = {
   morph?: {from: string; start: number; frames: number};
 };
 
-export const timeline = timelineJson as typeof timelineJson & {
+export const timeline = timelineJson as unknown as Omit<typeof timelineJson, 'shots' | 'allShots' | 'texts'> & {
   shots: ShotSlot[];
+  allShots?: ShotSlot[];
   texts: TextBeat[];
 };
 export const registration = registrationJson as unknown as Record<string, Registration>;
 export const config = configJson;
+export const assetRegistry = assetRegistryJson as unknown as AssetRegistryDocument;
+export const assetsById: Record<string, MediaAssetEntry> = Object.fromEntries(
+  (assetRegistry.assets ?? []).map((entry) => [entry.shotId, entry]),
+);
 
 export const W = timeline.width;
 export const H = timeline.height;

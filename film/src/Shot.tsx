@@ -3,7 +3,7 @@ import {Img, OffthreadVideo, staticFile} from 'remotion';
 import {MediaAssetEntry, TemporalCorrectionFrame} from './assetRegistry';
 import {apexYAt} from './camera';
 import {config, H, registration, ShotSlot, W} from './data';
-import {ProceduralHorizon} from './ProceduralHorizon';
+import {ProceduralHorizon, ProceduralVariant} from './ProceduralHorizon';
 
 export interface MixedMediaShotProps {
   asset: MediaAssetEntry;
@@ -44,7 +44,8 @@ export const MixedMediaShot: React.FC<MixedMediaShotProps> = ({
   const apexX = W * config.apex.x;
 
   if (asset.mediaType === 'procedural') {
-    return <ProceduralHorizon frame={localFrame} apexY={apexY} zoom={zoom} apexX={apexX} />;
+    const variant = (asset.proceduralVariant as ProceduralVariant | undefined) ?? 'jianjiang';
+    return <ProceduralHorizon frame={localFrame} apexY={apexY} zoom={zoom} apexX={apexX} variant={variant} />;
   }
 
   const reg = asset.registration;

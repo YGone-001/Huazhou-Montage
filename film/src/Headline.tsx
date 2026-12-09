@@ -71,7 +71,7 @@ export const Headline: React.FC<{
         fill={color}
         fontFamily={SERIF}
         fontSize={size}
-        style={{fontWeight: SERIF_WEIGHT, letterSpacing: '-0.005em'}}
+        style={{fontWeight: SERIF_WEIGHT, letterSpacing: '0.12em'}}
       >
         <textPath href="#headline-arc" startOffset="50%" textAnchor="middle">
           {content}

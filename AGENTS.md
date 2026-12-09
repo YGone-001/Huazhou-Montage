@@ -1,26 +1,44 @@
 # Huazhou-Montage 智能体长期协作与制作规范
 
-## 1. 项目定位
+## 1. 项目定位与分工
 
 《化州 · 一城万象》（`HUAZHOU — A WORLD WITHIN`）是一部面向广东省茂名市化州市的原创城市形象宣传短片，独立制作，最终目标为 **24.000 秒、1920×1080、30 FPS、720 帧、36 个镜头**的高质量成片。
+
+- **主力开发 Agent**：`Antigravity Neon High`（统筹工程架构、分镜与时间轴锁定、混合媒介渲染管线、视觉/几何/音频客观 QA 及官方文档归档）。
+- **多工具协同生产方式**：
+  - **ChatGPT Image**：生成高质感静态摄影或艺术关键帧（附 `film/reference/arc-guide.png` 与实景参考）。
+  - **Nano Banana**：基于真实参考图进行地标形制保真、局部修正与构图精调。
+  - **Google Flow（Browser-Assisted）**：基于本地导出且完成配准的 `1920×1080` 首帧，制作需要真实运动表现力的动态镜头（`S02`、`S06`、`S09`、`S12/P03`、`S14`、`S21`）。
+  - **Codex / 专项模块协同**：对独立且具备明确验收接口的大型专项模块（如复杂动态排版、水墨 Shader、多批次调度或专业配乐编排），须先完成能力缺口审计与专项计划，经用户确认后再启动大规模开发。
 
 核心原则：**最终真实渲染画面与实际观看效果，优先于代码规模、技术复杂度和自动化比例。** 编译通过、产出 MP4 或单脚本数值通过仅属于技术检查，不能替代目视审片与地域文化真实性验收。
 
 ## 2. 开发与制作规范
 
-- **开始前核对上下文**：阅读本文件、[README](README.md)、[生产状态](docs/PRODUCTION-STATUS.md)、[素材与授权清单](docs/ASSET-INVENTORY.md) 及本地 `reports/` 中最新报告，确认当前分支、工作树、HEAD 与本轮交付边界。
-- **原始素材保护**：`film/public/shots_raw/` 中由用户提供的原始素材按固定镜头 ID 保存，严禁篡改、覆盖、重命名或删除用户源文件；配准裁剪与天空延展产物写入 `film/public/pilot_shots/` 或 `film/public/shots/`。
+- **开始前核对上下文**：阅读本文件、[README](README.md)、[正式分镜](docs/FORMAL-STORYBOARD.md)、[生产状态](docs/PRODUCTION-STATUS.md)、[素材与授权清单](docs/ASSET-INVENTORY.md) 及本地 `reports/` 中最新报告，确认当前分支、工作树、HEAD 与本轮交付边界。
+- **新设备可移植运行规范**：代码、配置与脚本中严禁硬编码旧设备绝对路径（如 `F:\AI_Project\...`）；所有运行路径必须基于 `Path(__file__).resolve()` 或仓库相对路径。跨设备迁移后须重建或核对 `node_modules`、Python 依赖（`numpy`、`Pillow`、`opencv-python`、`scipy`、`matplotlib`）与系统工具（Node.js、Python、FFmpeg/FFprobe、Chrome），不得导入旧设备浏览器会话、Cookie 或凭据。
+- **原始素材保护**：`film/public/shots_raw/` 中由用户提供的原始素材按固定镜头 ID 保存，严禁篡改、覆盖、重命名或删除用户源文件；扩展名与字节格式不一致（如 `JPEG-in-.png`）须通过 [asset_registry.py](film/scripts/asset_registry.py) 在 `film/public/assets_normalized/` 无损派生归一化，配准裁剪产物写入 `film/public/pilot_shots/` 或 `film/public/shots/`。
 - **指纹绑定与强制复验**：人工轮廓测点与 `registration_overrides` 必须绑定原始文件 SHA-256。一旦替换或更新任何源图，旧测点与旧验收结论自动作废，必须重新执行配准、渲染与视觉审片。
-- **可复核证据**：所有几何误差、切帧连续性、亮度与音频曲线均须来自真实解码帧与脚本实测输出，严禁伪造测点、调低阈值或将“渲染成功”等同于“美术验收通过”。
-- **化州地域真实性**：正式选题以用户提供的 35 项化州代表性文化元素为主库，优先呈现化橘红、化州拖罗饼、化州牛杂、化州香油鸡、化州糖水、跳花棚与化州年例，以及鉴江、罗江、化州学宫、鼓楼、文光塔等本地地标。真实地点与非遗项目须以可信实物或实地参考核对，严禁拿外地建筑、外地菜式、普通傩面具或臆造商标冒充化州风物。
-- **费用与数据边界**：未经用户明确授权，严禁调用任何收费图像、视频或音频生成 API；严禁将本地 `reference/` 视频或未公开素材上传至外部服务。
-- **Google Flow 协同生产规范**：
-  - 需通过浏览器操作 Google Flow 生产或测试动态素材时，**优先使用 Antigravity 官方内置 Browser Agent**（不得绕过登录、MFA、CAPTCHA 或平台权限限制，未经用户批准不得安装第三方插件或 Cookie 桥接 MCP 服务）。
-  - 涉及消耗生成积分、付费超分辨率或后续批量动态素材生成前，必须先展示实际模型、分辨率、时长、候选数与积分消耗并取得用户明确授权。
+- **可复核证据**：所有几何误差、切帧连续性、亮度与音频曲线均须来自真实解码帧与脚本实测输出，严禁伪造测点、调低阈值、用占位预演冒充正式成片或将“渲染成功”等同于“美术/文化验收通过”。
+- **化州地域真实性及既有创意例外规则**：
+  - 正式选题以 [HUAZHOU-CULTURAL-CATALOG.md](docs/HUAZHOU-CULTURAL-CATALOG.md) 的 35 项化州文化元素为主库，搭配鉴江、罗江、两江交汇与化州城市夜景。真实地点与非遗项目须以可信实物或实地参考核对，严禁拿外地建筑、外地菜式或臆造地标冒充化州风物。
+  - **`P06` 跳花棚约束**：当前 `P06.png` 圆形木质展台属于原创摄影布景（非传统仪式道具），其圆弧几何与面部完整性虽可通过技术检查，但在取得化州市文化馆/国家级非遗档案等可信角色实物证据并逐项比对前，**严禁将 `P06` 文化真实性虚假标为通过**，必须保持 `PENDING_VERIFICATION`（`CULTURAL_AUTHENTICITY_PENDING`），正式发布前须关闭核验或替换。
+  - **`P07` 化州年例最新创意规则**：依用户明确创意决策与审阅结论，允许保留一个位于圆桌中间偏下区域的“王老古”红色饮料纸箱；前提是**纸箱完整位于共享圆弧下方、不遮挡圆桌远侧边缘、不干扰圆弧测量、不成为宴席压倒性主体、配准后与核心菜品均完整保留、不得增加其他商业包装且不得暗示真实品牌赞助**。保留其 AI 生成属性，正式公开发布前须另行核对商业标识与合规问题，不得因允许保留纸箱而自动将其全部文化/发布合规项标为通过。
+- **费用与外部生成积分授权规范**：
+  - 未经用户明确授权，严禁调用任何收费图像、视频或音频生成 API；严禁将本地 `reference/` 视频或未公开素材上传至外部服务。
+  - 使用 Antigravity 官方内置 Browser Agent 操作 Google Flow 时，不得绕过登录、MFA、CAPTCHA 或平台权限限制，严禁安装第三方 Cookie 桥接插件或未审 MCP 服务。
+  - **任何消耗外部生成积分（如 Google Flow 视频生成、付费超分辨率）或批量生产素材的操作前，必须展示实际模型、分辨率、时长、候选数与当期页面实测积分消耗并取得用户明确授权**（历史余额记录仅作参考，不可当作当前实测余额）。
   - 所有外部生成任务必须在本地 `reports/` 保留真实记录：模型名称、完整提示词、输入素材 SHA-256、实际积分消耗、原始输出文件路径、解码校验及验收状态。
-  - 严禁访问其他账户数据；严禁将浏览器会话信息、Cookie、Profile 数据或任何认证凭据写入或提交至 Git；Flow 原始下载视频（`film/public/videos_raw/`）及动态派生帧默认保存在本地，不随代码入库。
+- **专项模块提前说明原则**：涉及中文动态排版、复杂水墨 Shader、三维器物序列、原创配乐同步、多批次调度或最终发布质检等非最小化能力扩展时，必须先输出缺口审计与专项开发方案（明确对应镜头、实现方案、输入输出、负责 Agent 及验收标准），经用户确认后再行开发。
 
-## 3. 本地研究资料
+## 3. 正式 36 镜头生产工作流
+
+1. **分镜与时间轴锁定**：以 `film/data/film.config.json`、`film/data/shotlist.json`（精确 36 镜：`S01` 序章 48f + A 组 8×30f + B 组 8×18f + C 组 8×12f + D 组 6×8f + E 组 4×6f + `S36` 片尾 120f = 720f / 24.000s @ 30 FPS）和 `film/scripts/build_timeline.py` 为唯一时间轴真值。
+2. **分批参考与生产任务单**：每批先落实真实参考照片与物理圆弧载体，按工具分发 `ChatGPT Image` / `Nano Banana` / `Google Flow` 任务单。
+3. **动态帧率与时序锁定**：`P03` 等 24 FPS 动态素材须经 `TemporalHorizonLock`、`MotionStabilityAnalyzer` 与 `minterpolate` 30 FPS 对照验证无重影/畸变后再入片。
+4. **预演与正式合成双轨验证**：未齐备全部正式素材前，使用 `director-animatic.tsx` 渲染带清晰 `PLACEHOLDER` 标识的 720p 导演预演核对节奏；仅当全量 36 镜通过几何、视觉、文化与许可四重门禁，方可执行 `HorizonFilm` 1080p 最终渲染与发行质检。
+
+## 4. 本地研究资料
 
 以下两个本地目录专用于技术研究与视觉对照，默认已被 `.gitignore` 忽略，**严禁提交至远端仓库，也不得设为正式主工程的构建或运行时强制依赖**：
 
@@ -51,38 +69,29 @@
    git clone reference-projects/china.bundle reference-projects/china
    git -C reference-projects/china checkout 8051bd96e34cbc9b0f625d3605fd921e8055bba5
    ```
-3. 若无本地备份且远端可访问，使用非 shallow 完整克隆并检出锁定版本：
-   ```powershell
-   git clone https://github.com/y-wi/horizon-montage-generic.git reference-projects/horizon-montage-generic
-   git -C reference-projects/horizon-montage-generic checkout 8b644a2bdfc210077442a367e963331542b86969
-
-   git clone https://github.com/zahT3/china.git reference-projects/china
-   git -C reference-projects/china checkout 8051bd96e34cbc9b0f625d3605fd921e8055bba5
-   ```
+3. 若无本地备份且远端可访问，使用非 shallow 完整克隆并检出锁定版本。
 4. 若因网络或鉴权原因无法获取参考工程，必须在报告中如实记录不可用状态，主工程 `film/` 必须仍可独立正常运行。
 
-## 4. 影片制作约束
+## 5. 影片制作硬约束
 
-- **时间轴锁定**：正式成片固定为 **36 镜、24.000 秒、30 FPS、720 帧**（0 基帧 `[0, 720)`，含序章、主体文化镜头与片尾）。
-- **混合媒介原则**：36 镜允许结合静帧摄影级素材、克制微动效、程序化动画（Canvas / SVG / Shader / Three.js）、确定性 3D 渲染与经授权视频；禁止为了展示技术而增添多余动效。
-- **圆弧几何基准**：画幅 1920×1080，当前基准抛物线 `y(x) = 507.6 + 151.2 × ((x - 960) / 960)²`（顶点 47% H、两侧下沉 14% H），构图以 [arc-guide.png](film/reference/arc-guide.png) 为准。任何全局几何调整（如评估 50.5% 弧顶或其他弓高）均须先在隔离目录完成对比实测并获明确决策，禁止擅自改写基准线后宣称优化成功。
-- **相机与剪辑语言**：连续全局相机变换跨越硬切，禁止每镜独立随机缩放或叠化/闪白转场。单镜可见圆弧平均误差参考阈值 ≤10 px，单点 ≤24 px，相邻切帧平均差 ≤12 px。
+- **时间轴锁定**：正式成片固定为 **36 镜、24.000 秒、30 FPS、720 帧**（0 基半开区间 `[0, 720)`，包含序章 `S01`、34 个主体镜头 `S02–S35` 与片尾 `S36`）。
+- **混合媒介原则**：36 镜结合静帧摄影、克制动态视频（Flow）、确定性程序化 SVG/Canvas 与序列帧/三维素材；禁止为了展示技术而增添多余动效或破坏静态古建结构。
+- **圆弧几何基准**：画幅 `1920×1080`，基准抛物线 `y(x) = 507.6 + 151.2 × ((x - 960) / 960)²`（`X = 50% W`、`Y = 47% H`、`Sagitta = 14% H`），构图以 [arc-guide.png](film/reference/arc-guide.png) 为准，严禁擅自改写基准线。
+- **相机与剪辑语言**：连续全局相机变换（`1.000× → 1.028×`）跨越硬切，禁止每镜独立随机缩放或叠化/闪白转场。单镜可见圆弧 `MAE ≤ 10 px`，单点 `≤ 24 px`，相邻切帧平均差 `≤ 12 px`。
 
-## 5. Git 规范
+## 6. Git 规范
 
-- 正式工作分支为 `main`。
-- 提交标题使用一句清晰的 Conventional Commits（如 `feat: ...`、`fix: ...`、`docs: ...`、`chore: ...`），严禁在提交信息中出现 `phase`、`stage`、`Px`、`T1` 等阶段代号（`P06`、`P07` 等真实镜头 ID 可按需使用）。
-- 本轮已由用户明确授权重建唯一根提交并同步远端；**本轮之后恢复正常前向提交，默认严禁 force push**。
-- 严禁执行 `git reset --hard`、`git clean -fd` 等破坏性清理命令；禁止提交密钥、环境变量、代理配置、参考视频、`reference-projects/`、`reports/` 或渲染产物。
+- 正式工作分支为 `main`，使用正常前向提交与推送，严禁 force push（除非用户另有明确书面授权）。
+- 提交标题使用一句清晰的 Conventional Commits（如 `feat: ...`、`fix: ...`、`docs: ...`、`chore: ...`），严禁在提交信息中出现 `phase`、`stage`、`Px`、`T1` 等阶段代号。
+- 严禁执行 `git reset --hard`、`git clean -fd` 等破坏性清理命令；严禁提交密钥、环境变量、代理配置、浏览器会话/Cookie、`/reference/`、`/reference-projects/`、`/reports/`、`/film/out/`、`/film/public/videos_raw/`、`/film/public/videos_derived/`、`/film/public/assets_normalized/` 或渲染产物。
 
-## 6. 报告与文档规范
+## 7. 报告与文档规范
 
-- 详细参考分析、逐镜测量 JSON/CSV、接触表、实验对比图、临时计划及每轮最终报告（如 `reports/INDEPENDENT-PRODUCTION-REBASELINE-FINAL-REPORT.md`）均保存在本地 `reports/`，默认不入库。
-- 长期架构、状态台账与可复现规范维护在 `docs/` 与根目录文档（`README.md`、`AGENTS.md`、`CREATIVE-BRIEF.md`、`THIRD-PARTY-LICENSES.md`）。
-- 每次任务收尾前须检查本文件是否需要同步更新，确保约束与工程现状一致。
+- 详细分镜卡片、批次提示词、测量 JSON/CSV、接触表、预演分析及每轮最终报告均保存在本地 `reports/`，默认不入库。
+- 长期架构、正式分镜总表、状态台账与可复现配置维护在 `docs/` 与根目录文档。
 
-## 7. 授权与许可证
+## 8. 授权与许可证
 
 - 本项目原创代码与配置文件适用根目录 [LICENSE](LICENSE)（MIT License，`Copyright (c) 2026 YGone-001`）。
 - 仓库内包含的上游模板代码、胶片颗粒、开源字体（SIL OFL 1.1）、AI 生成图像、合成音频及本地研究资料分别受各自原始许可与条款约束；根目录 MIT **不自动覆盖或重授权**任何第三方资产。
-- 公开仓库必须始终完整保留法律与开源协议要求的版权声明与许可证文件（见 [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md) 与 [film/LICENSE](film/LICENSE)）；外部致谢可在公开发布时继续完善，但现阶段不得删改法定归属信息。
+- 公开仓库必须始终完整保留法律与开源协议要求的版权声明与许可证文件（见 [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md) 与 [film/LICENSE](film/LICENSE)）；现阶段不得删改法定归属信息，暂不增加自愿致谢章节。

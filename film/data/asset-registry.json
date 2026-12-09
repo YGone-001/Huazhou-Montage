@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T10:56:32+00:00",
+  "generatedAt": "2026-12-09T12:53:36+00:00",
   "geometryContract": {
     "width": 1920,
     "height": 1080,
@@ -208,7 +208,7 @@
       "mediaType": "still",
       "sourcePath": "film/public/shots_raw/P07.png",
       "normalizedPath": "film/public/assets_normalized/P07.png",
-      "sourceHash": "c90a6250e2d8cf2660afa8485b538b3f107506865eb0369d4724e52aa5aa7c57",
+      "sourceHash": "0cb26fdf55fa24b7fb185f6330fc77ae0708ad99576d44f1c82a00afcea4eb1e",
       "actualFormat": "JPEG-in-.png",
       "width": 2720,
       "height": 1530,
@@ -221,18 +221,18 @@
         "w": 2716,
         "h": 1526,
         "apex": [
-          1360.9,
-          715.8
+          1359.1,
+          716.5
         ],
         "scale": 0.72553,
         "apexX": 960.0,
         "ink": "light",
-        "sourceHash": "c90a6250e2d8cf2660afa8485b538b3f107506865eb0369d4724e52aa5aa7c57"
+        "sourceHash": "0cb26fdf55fa24b7fb185f6330fc77ae0708ad99576d44f1c82a00afcea4eb1e"
       },
-      "culturalStatus": "FAIL",
+      "culturalStatus": "PENDING_VERIFICATION",
       "geometryStatus": "PASS",
-      "visualStatus": "FAIL",
-      "notes": "周边碗筷突出已清理、红布桌沿几何可配准；但桌心仍存在“王老古”字样红色商业饮料纸箱，视觉与文化真实性均不通过。"
+      "visualStatus": "PASS",
+      "notes": "依最新创意规则，允许保留中下区域单个“王老古”红色饮料纸箱（不遮挡圆桌远沿且不占主导）；AI生成，公开发布前须另行核对商业标识及年例菜式细节合规性。"
     },
     {
       "shotId": "P03_MOTION",

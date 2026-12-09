@@ -1,6 +1,6 @@
 import {AbsoluteFill, Audio, interpolate, staticFile, useCurrentFrame} from 'remotion';
-import {apexYAt} from './camera';
-import {config, H, registration, timeline} from './data';
+import {apexYAt, globalZoomAt} from './camera';
+import {assetsById, config, H, registration, timeline} from './data';
 import {EndCard} from './EndCard';
 import {Grain} from './Grain';
 import {Headline} from './Headline';
@@ -20,20 +20,23 @@ export const HorizonFilm: React.FC = () => {
     scene = <Limb apexY={timeline.camera.openLimbApex * H} dawn={1} />;
   } else if (frame < end.from) {
     const slot = shots.find((s) => frame >= s.from && frame < s.to)!;
-    scene = <Shot slot={slot} frame={frame} />;
+    const asset = (slot.assetId && assetsById[slot.assetId]) || assetsById[slot.id];
+    const zoom = globalZoomAt(frame);
+    scene = <Shot slot={slot} frame={frame} asset={asset} zoom={zoom} />;
     const beatIndex = texts.findIndex((t) => frame >= t.from && frame < t.to);
     const beat = texts[beatIndex];
     if (beat) {
       const first = texts[0];
       const size = [config.text.sizeStart, 96, config.text.sizeEnd][beatIndex];
       const intro = interpolate(frame, [first.from, first.from + 7], [0, 1], clamp);
+      const ink = asset?.registration?.ink ?? registration[slot.id]?.ink ?? slot.ink ?? 'light';
       headline = (
         <Headline
           beat={beat}
           frame={frame}
           apexY={apexYAt(frame)}
           size={size}
-          ink={registration[slot.id]?.ink ?? 'light'}
+          ink={ink}
           intro={intro}
         />
       );
