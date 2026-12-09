@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T10:07:21+00:00",
+  "generatedAt": "2026-12-09T10:56:32+00:00",
   "geometryContract": {
     "width": 1920,
     "height": 1080,
@@ -238,21 +238,36 @@
       "shotId": "P03_MOTION",
       "title": "化州牛杂（Google Flow 动态镜头）",
       "mediaType": "video",
-      "sourcePath": null,
+      "sourcePath": "film/public/videos_raw/P03_motion.mp4",
       "normalizedPath": null,
-      "sourceHash": null,
-      "actualFormat": "MP4",
-      "width": 1920,
-      "height": 1080,
-      "fps": 30,
-      "durationSec": null,
-      "totalFrames": null,
-      "validFrameRange": null,
-      "registration": null,
+      "sourceHash": "a069f8b2ee90c74dc3c28129705bf2daeff57831d85544ec3ee9bfc98601c00f",
+      "actualFormat": "H264/MP4",
+      "width": 1280,
+      "height": 720,
+      "fps": 24.0,
+      "durationSec": 7.93,
+      "totalFrames": 190,
+      "validFrameRange": [
+        6,
+        30
+      ],
+      "registration": {
+        "src": "videos_raw/P03_motion.mp4",
+        "w": 1280,
+        "h": 720,
+        "apex": [
+          641.0,
+          337.94
+        ],
+        "scale": 1.50465,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "a069f8b2ee90c74dc3c28129705bf2daeff57831d85544ec3ee9bfc98601c00f"
+      },
       "culturalStatus": "PASS",
-      "geometryStatus": "PENDING_INPUT",
-      "visualStatus": "PENDING_INPUT",
-      "notes": "Awaiting film/public/videos_raw/P03_motion.mp4 generated from film/out/flow-inputs/P03_START.png."
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Veo 3.1 Lite 720p@24fps (190 frames); TemporalHorizonLock meanRawMae=2.58px, MotionStabilityAnalyzer PASS, qualified in HybridMediaPilot [6, 30) @ 30fps (arc MAE 3.50px)."
     },
     {
       "shotId": "PROC_JIANJIANG",

@@ -1,6 +1,6 @@
 # 生产状态
 
-**当前状态（2026-12-09 Mixed-Media Production Qualification）：已完成新版 `P02`、`P06`、`P07` 源图复验与七镜头试片第三版实测、35 项文化选题库归档、`P03_START.png` 首帧导出与验证，以及 `AssetRegistry`、`MixedMediaRenderer`、`TemporalHorizonLock`、`MotionStabilityAnalyzer` 工程建设与 7 项可控合成测试；Google Flow 官方 Browser Agent 检查停驻于未登录认证态（`PENDING_INPUT`），真实 `P03_motion.mp4` 尚未入库，混合媒介试片与 24 秒 / 36 镜头正式成片均未完成。**
+**当前状态（2026-12-09 VID-001 + DEV-002 实拍与混媒真片验收通过）：已完成新版 `P02`、`P06`、`P07` 源图复验与七镜头试片第三版实测、35 项文化选题库归档、`P03_START.png` 导出，以及通过 Antigravity 官方 Browser Agent 在 Google Flow 生成真实动态素材 `P03_motion.mp4` 并完成全量 `TemporalHorizonLock`、`MotionStabilityAnalyzer` 与 `HUAZHOU-HYBRID-MEDIA-PILOT.mp4`（96 帧 / 3.2 秒）真实混合媒介试片渲染验收。当前 P06 文化真实性维持待核验、P07 视觉/文化仍未通过，24 秒 / 36 镜头正式成片尚未开始批量制作。**
 
 ## 1. 基线环境与正式目标
 
@@ -24,30 +24,33 @@
 
 **解码帧连续性实测**：帧内最大平均像素差 `0.0015`，切点最小平均像素差 `0.1439`；6 处相邻硬切均值全部 `≤ 12 px`：`P01→P02` `3.9 px`、`P02→P03` `5.0 px`、`P03→P04` `1.7 px`、`P04→P05` `6.0 px`、`P05→P06` `6.1 px`、`P06→P07` `4.0 px`。
 
-## 3. 混合媒介工程能力与 Google Flow 状态
+## 3. 混合媒介工程能力与真实 Flow 混合试片验收
 
 - **已完成工程模块**：
   - `AssetRegistry`（[assetRegistry.ts](../film/src/assetRegistry.ts)、[asset_registry.py](../film/scripts/asset_registry.py)、[asset-registry.json](../film/data/asset-registry.json)）：支持 `still` / `video` / `procedural` / `sequence` 四类素材，完成真格式识别（PNG vs `JPEG-in-.png`）、SHA-256 绑定与 9 条资产校验；对 `JPEG-in-.png` 在派生目录 `film/public/assets_normalized/` 无损转存，原始文件保持零修改。
   - `MixedMediaRenderer`（[Shot.tsx](../film/src/Shot.tsx)、[ProceduralHorizon.tsx](../film/src/ProceduralHorizon.tsx)、[hybrid-pilot.tsx](../film/src/hybrid-pilot.tsx)）：在保持 `SevenIconsPilot` 与 `HorizonFilm` 零回归的前提下，支持确定性 `<OffthreadVideo>` 裁切播放与时间轴驱动共享圆弧 SVG 场景 `PROC_JIANJIANG`（`鉴江墨韵`），并通过 `tsc --noEmit` 类型检查。
-  - `TemporalHorizonLock`（[temporal_horizon_lock.py](../film/scripts/temporal_horizon_lock.py)）与 `MotionStabilityAnalyzer`（[motion_stability_analyzer.py](../film/scripts/motion_stability_analyzer.py)）：实现逐帧弧追踪、Savitzky-Golay 平滑、仅平移+等比缩放安全稳像、阻塞/形变区间剔除、重复帧/冻结/周期性采样卡顿检测及局部微动免疫。
-  - **可控合成测试**：[test_mixed_media.py](../film/scripts/test_mixed_media.py) 7/7 项全部通过（覆盖无漂移微动、已知平移、已知缩放、局部遮挡、重复冻结、周期异常采样、SHA-256 失效验证），**仅作为合成技术验证证据，不替代真实视频验收**。
-- **P03 首帧与 Google Flow 状态（VID-001）**：
-  - 已导出 [P03_START.png](../film/out/flow-inputs/P03_START.png)（1920×1080 PNG，SHA-256 `292297425e537df46c64a6e2c6c4c170536cba5448552f0b8949de8b7c7d8cab`，实测弧 `MAE = 3.485 px`、`Max = 8.368 px`）。
-  - 通过 Antigravity 官方 Browser Agent 访问 `https://flow.google.com/` 验证了可用性，但当前内置浏览器会话未登录 Google 账号（跳转 `accounts.google.com` 时依规自动停驻）。因此真实 Flow 动态视频 `film/public/videos_raw/P03_motion.mp4` 与混合媒介成片 `film/out/HUAZHOU-HYBRID-MEDIA-PILOT.mp4` 当前处于 `PENDING_INPUT` 状态。
+  - `TemporalHorizonLock`（[temporal_horizon_lock.py](../film/scripts/temporal_horizon_lock.py)）与 `MotionStabilityAnalyzer`（[motion_stability_analyzer.py](../film/scripts/motion_stability_analyzer.py)）：通过 7/7 项可控合成测试（[test_mixed_media.py](../film/scripts/test_mixed_media.py)，独立标明 `SYNTHETIC_CONTROLLABLE_TEST`）并已直接用于真实 Flow 视频验收。
+- **真实 Google Flow 动态素材验收（VID-001）**：
+  - 已通过 Antigravity 官方 Browser Agent（`Veo 3.1 - Lite`、16:9、`720p`、8 秒、1 候选、实际消耗 `10 个点数` / 余额 `1,040`，无付费超分）从 [P03_START.png](../film/out/flow-inputs/P03_START.png) 生成并归档本地原画质文件 `film/public/videos_raw/P03_motion.mp4`（3,806,764 字节、`1280×720` H.264、`24 fps`、190 帧、SHA-256 `a069f8b2ee90c74dc3c28129705bf2daeff57831d85544ec3ee9bfc98601c00f`，带 AAC 音轨但在片中静音）。
+  - 全部 190 帧真实量化结果：`TemporalHorizonLock` 测得 `meanRawMaePx = 2.58 px`、`apexYRangePx = 1.03 px`、`sagittaRangePx = 3.47 px`、`usableFrameCount = 190/190`；`MotionStabilityAnalyzer` 判定 **`PASS`**（`duplicateFrameCount = 0`、`periodicCadenceJudder = false`、`medianBgFlow = 0.0071`、`medianRoiFlowP95 = 0.986`、`lockedCameraLocalMotionPreserved = true`）。视觉上仅中后段（约 2.1s 后）锅沿上方有轻微透明水汽，已主动截取极净前段 `[6, 30)`（30 fps 合成帧）入片。
+- **真实混合媒介试片验收（`film/out/HUAZHOU-HYBRID-MEDIA-PILOT.mp4`）**：
+  - 实测规格：`1920×1080` H.264、30 FPS、96 帧（3.200 秒）、SHA-256 `7954a643e25f4d2b45af8b691cd9edfe7cf829b78cdb5dfa71ca226992ba2ab5`，无黑帧（最小帧亮度 `27.33`），两次独立渲染平均绝对差 `0.6449 px`。
+  - 四镜各自中帧全部覆盖 `37/37` 样本点且 `MAE ≤ 5 px`：`P01_STILL (f12)` `2.79 px`、`P03_MOTION (f36)` `3.50 px`、`P04_STILL (f60)` `4.46 px`、`PROC_JIANJIANG (f84)` `4.11 px`。
+  - 三处硬切（`[24, 48, 72]`）均值全部 `≤ 4 px`：`P01→P03_MOTION (23/24)` `3.73 px`、`P03_MOTION→P04 (47/48)` `2.22 px`、`P04→PROC_JIANJIANG (71/72)` `3.78 px`；动态镜跨度 `f24→f47` 内弧变化仅 `0.54 px`，汤面微沸保留（帧间均差 `1.746`，同时实测到 24→30 fps 抽取每 5 步约 `0.5` 级轻度保留步，正式片中建议视情况插帧或同帧率适配）。
 
 ## 4. 未关闭事项与下一轮工作
 
 1. **清除 `P07` 桌中“王老古”红色商业纸箱**（保留已清理外沿与洁净圆桌构图）。
 2. **补充 `P06` 跳花棚面具实物参考图**，核验面具形制后再确认文化真实性。
-3. **完成 `P03_motion.mp4` 实拍/AI 动态素材获取与混合媒介真片验收**：用户在内置浏览器登录 Google Flow 授权生成（或手动提供 `film/public/videos_raw/P03_motion.mp4`）后，执行 `TemporalHorizonLock` + `MotionStabilityAnalyzer` 与 `npm --prefix film run hybrid:render` 真实 96 帧渲染验收。
-4. **36 镜头正式分镜与混合媒介配比设计**（见本地最终报告 H 节）。
+3. **36 镜头正式分镜与混合媒介配比设计**（待确认后启动其余正式镜头制作与原声配乐，见本地最终报告 H 节）。
 
 ## 5. 本地验证证据索引
 
 | 证据内容 | 本地路径（不入库） |
 |---|---|
-| 本轮混合媒介与复验最终报告 | `reports/MIXED-MEDIA-PRODUCTION-QUALIFICATION-FINAL-REPORT.md` |
-| P03 首帧验证数据、叠图与备用仓库审计 | `reports/flow-vid001/` |
+| 本轮混合媒介与真实 Flow 验收报告 | `reports/MIXED-MEDIA-PRODUCTION-QUALIFICATION-FINAL-REPORT.md` |
+| Flow 生成台账、时序锁、稳定性及密集对照图 | `reports/flow-vid001/` |
+| 真实混合媒介试片 QA 与切帧接触表 | `reports/hybrid-pilot/`、`film/out/HUAZHOU-HYBRID-MEDIA-PILOT.mp4` |
 | 第三版七镜头试片接触表与切帧 QA | `reports/pilot-v3/`、`film/out/pilot-registration-sheet.jpg`、`film/out/pilot-cut-boundary-sheet.jpg` |
 | 可控合成测试实际输出 JSON | `reports/mixed-media-tests/synthetic-test-results.json` |
 | 四部参考短片分析报告（含新增第四部） | `reports/reference-analysis/` |

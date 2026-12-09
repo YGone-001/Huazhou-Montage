@@ -21,8 +21,8 @@
 | 镜头 / 资产 ID | 媒介类型 | 本地路径（不入库） | 规格 / 指纹 | 当前状态 |
 |---|---|---|---|---|
 | `P03_START` | still（导出首帧） | `film/out/flow-inputs/P03_START.png` | 1920×1080 PNG，2,902,556 字节，`292297425e537df46c64a6e2c6c4c170536cba5448552f0b8949de8b7c7d8cab` | 已交付验证（`arc MAE = 3.485 px`） |
-| `P03_MOTION` | video | `film/public/videos_raw/P03_motion.mp4` | 1920×1080 MP4（待生成并核验） | `PENDING_INPUT`（等待 Google Flow 登录授权或手工提供） |
-| `PROC_JIANJIANG` | procedural | `film/src/ProceduralHorizon.tsx` | 1920×1080 / 30 FPS / 24 帧程序化 SVG 共享圆弧场景 | 通过 schema 与 TypeScript 校验（待入混合试片同框实测） |
+| `P03_MOTION` | video | `film/public/videos_raw/P03_motion.mp4` | 1280×720 H.264/MP4，24 fps，190 帧（7.9167s），3,806,764 字节，`a069f8b2ee90c74dc3c28129705bf2daeff57831d85544ec3ee9bfc98601c00f` | **PASS**（Veo 3.1 Lite / 10 点数；时序锁 MAE 2.58px；已入混合试片实测） |
+| `PROC_JIANJIANG` | procedural | `film/src/ProceduralHorizon.tsx` | 1920×1080 / 30 FPS / 24 帧程序化 SVG 共享圆弧场景 | **PASS**（已在 `HUAZHOU-HYBRID-MEDIA-PILOT.mp4` 实测 MAE `4.11 px`） |
 
 ## 3. 工程代码、字体与辅助资产
 

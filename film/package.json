@@ -10,7 +10,7 @@
     "pilot:register": "python scripts/register_pilot.py",
     "pilot:render": "remotion render src/pilot.tsx SevenIconsPilot out/HUAZHOU-SEVEN-ICONS-PILOT.mp4 --codec=h264 --crf=16 --muted --timeout=90000",
     "pilot:qa": "python scripts/check_pilot.py",
-    "hybrid:render": "remotion render src/hybrid-pilot.tsx HybridMediaPilot out/HUAZHOU-HYBRID-MEDIA-PILOT.mp4 --codec=h264 --crf=16 --muted --timeout=90000",
+    "hybrid:render": "remotion render src/hybrid-pilot.tsx HybridMediaPilot out/HUAZHOU-HYBRID-MEDIA-PILOT.mp4 --props=out/hybrid-pilot-spec.json --codec=h264 --crf=16 --muted --timeout=90000",
     "test:mixed-media": "python scripts/test_mixed_media.py",
     "still": "remotion still src/index.ts HorizonFilm"
   },
