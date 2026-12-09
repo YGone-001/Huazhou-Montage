@@ -1,50 +1,53 @@
 # 生产状态
 
-**当前状态（2026-12-09 重新定基）：已完成新设备迁移、本地参考工程库与参考视频深度分析、新版 P01–P07 源图接入及七镜头试片真实重配准渲染。试片技术规格与前五镜几何连续性通过，但 P06（跳花棚）与 P07（化州年例）视觉与文化验收仍未通过。24 秒 / 36 镜头正式成片尚未制作完成。**
+**当前状态（2026-12-09 Mixed-Media Production Qualification）：已完成新版 `P02`、`P06`、`P07` 源图复验与七镜头试片第三版实测、35 项文化选题库归档、`P03_START.png` 首帧导出与验证，以及 `AssetRegistry`、`MixedMediaRenderer`、`TemporalHorizonLock`、`MotionStabilityAnalyzer` 工程建设与 7 项可控合成测试；Google Flow 官方 Browser Agent 检查停驻于未登录认证态（`PENDING_INPUT`），真实 `P03_motion.mp4` 尚未入库，混合媒介试片与 24 秒 / 36 镜头正式成片均未完成。**
 
 ## 1. 基线环境与正式目标
 
-- **设备与环境**：Windows 10/11 x64（`10.0.19045.0`）、Node.js `v24.14.1`、npm `11.11.0`、Remotion `4.0.484`、Python `3.12.10`（OpenCV `5.0.0`、NumPy `2.5.3`、Pillow `12.3.0`、SciPy `1.18.1`）、FFmpeg / FFprobe `9.0.2`。
-- **正式影片目标**：《化州 · 一城万象》（`HUAZHOU — A WORLD WITHIN`），`1920×1080`、30 FPS、720 帧、24.000 秒、**共 36 个镜头**（1 序章 + 34 文化主体槽位 + 1 片尾），允许混合使用静帧、微动效、程序化动画、确定性 3D 与经授权视频。当前 `film/data/film.config.json` 与 `film/data/shotlist.json` 为 `planned` 规划态。
-- **圆弧几何基线**：维持顶点 `(960, 507.6)`（47.0% H）、两侧下沉 `151.2 px`（14.0% H）作为当前可比对基线，[arc-guide.png](../film/reference/arc-guide.png) 未作修改。
+- **设备与环境**：Windows 10/11 x64（`10.0.19045.0`）、Node.js `v24.14.1`、npm `11.11.0`、Remotion `4.0.484`（内置 `<OffthreadVideo>`）、Python `3.12.10`（OpenCV `5.0.0`、NumPy `2.5.3`、Pillow `12.3.0`、SciPy `1.18.1`）、FFmpeg / FFprobe `9.0.2`。
+- **正式影片目标**：《化州 · 一城万象》（`HUAZHOU — A WORLD WITHIN`），`1920×1080`、30 FPS、720 帧、24.000 秒、**共 36 个镜头**（1 序章 + 34 文化主体槽位 + 1 片尾），允许混合使用静帧、微动效、程序化动画、确定性 3D 与经授权视频。当前 [film.config.json](../film/data/film.config.json) 与 [shotlist.json](../film/data/shotlist.json) 保持 `planned` 规划态，35 项创意选题库保存于 [HUAZHOU-CULTURAL-CATALOG.md](HUAZHOU-CULTURAL-CATALOG.md)。
+- **圆弧几何基线**：已决策保留顶点 `(960, 507.6)`（47.0% H）、两侧下沉 `151.2 px`（14.0% H），[arc-guide.png](../film/reference/arc-guide.png) 未作修改。
 
-## 2. 新版七镜头试片真实复验结果
+## 2. 新版七镜头试片真实复验结果（第三版，`pilot-v3`）
 
-新版 P01–P07 源图已替换 `film/public/shots_raw/` 中旧图，SHA-256 全部更新并已解除旧测点继承。以 `1920×1080`、30 FPS、126 帧（4.200 秒、每镜 18 帧、全局缩放 `1.000×–1.028×`、无音频字幕转场）重新配准并实测解码帧：
+用户更新了 `P02.png`、`P06.png`、`P07.png` 后，已先验证旧指纹自动失效，再以真实物理边界测点重新完成配准与 126 帧（4.200 秒、30 FPS、1920×1080、每镜 18 帧、全局缩放 `1.000×–1.028×`）真片渲染与解码 QA，**几何、视觉、文化真实性三项分别判定**：
 
-| 镜头 | 源图规格与封装 | 弧平均误差 | 最大误差 | 天空亮度 | 额外缩放 / 底裁 | 实画验收结论 |
-|---|---|---:|---:|---:|---:|---|
-| P01 化橘红 | 1672×941 (PNG) | 2.9 px | 7.4 px | 0.142 | 1.033× / 2.3% | **通过**。绒毛清晰、竹篮边干净；剖面橘瓣偏橙黄属轻微细节提示。 |
-| P02 化州拖罗饼 | 2720×1530 (JPEG-in-.png) | 6.3 px | 14.0 px | 0.150 | 1.109× / 7.5% | **几何与取景修复**。底部切口剖面已完整保留在画内；馅料偏五仁果仁丝混合感，后续需核对纯椰丝实拍。 |
-| P03 化州牛杂 | 2720×1530 (JPEG-in-.png) | 3.4 px | 6.9 px | 0.085 | 1.025× / 1.4% | **通过**。清汤、蜂窝肚、牛筋、白萝卜辨识度高，剪刀与竹签稳居下部安全区。 |
-| P04 化州香油鸡 | 2720×1530 (JPEG-in-.png) | 4.5 px | 10.3 px | 0.188 | 1.025× / 1.1% | **通过**。斩件低矮铺盘、金黄鸡皮与沙姜香油反光真实，白瓷盘沿连续。 |
-| P05 化州糖水 | 1671×941 (PNG) | 3.6 px | 10.9 px | 0.439 | 1.044× / 3.3% | **背景明度已显著改善**（由旧版 `0.755` 降至 `0.439` 灰蓝）。碗沿完整，但内容物为红枣莲子百合薏米桂圆，与传统绿豆海带品种存在差异。 |
-| P06 跳花棚 | 1671×941 (PNG) | 30.6 px | 39.0 px | 0.007 | 1.425× / 19.1% | **未通过**。额顶弧度过陡导致放大 1.43× 并截断眼部、两侧下沉脱离目标弧；额头出现 AI 错字，且造型偏向通用傩戏面具，缺乏化州跳花棚角色级实物依据（文化真实性待核验）。 |
-| P07 化州年例 | 2720×1530 (JPEG-in-.png) | 47.7 px | 73.9 px | 0.091 | 1.431× / 20.4% | **未通过**。旧版商业包装问题**未关闭**：桌正中仍保留显眼红盒 **“王老古”** 错字商业饮料箱；后沿白瓷碗筷突出并打断圆桌后沿；桌面透视过陡致左右两侧大幅落出目标弧。 |
+| 镜头 | 实测弧平均误差 / 最大误差 | 天空亮度 | 几何结论 | 视觉结论 | 文化真实性结论 | 关键核查说明 |
+|---|---:|---:|---|---|---|---|
+| P01 化橘红 | 2.8 px / 7.4 px | 0.142 | **PASS** | **PASS** | **PASS** | 绒毛与竹篮后沿清晰，保留复用。 |
+| P02 化州拖罗饼 | 5.8 px / 12.9 px | 0.146 | **PASS** | **PASS** | **PASS** | Nano Banana 已成功改为可见椰丝细丝与芝麻馅料，切面完整保留在画内。 |
+| P03 化州牛杂 | 3.5 px / 6.9 px | 0.085 | **PASS** | **PASS** | **PASS** | 清汤、牛肚、牛筋、白萝卜、剪刀与竹签清晰稳定；已导出 `P03_START.png` 供动态生成。 |
+| P04 化州香油鸡 | 4.5 px / 10.3 px | 0.188 | **PASS** | **PASS** | **PASS** | 斩件形态、金黄鸡皮与沙姜香油质感合理，白瓷盘沿连续。 |
+| P05 化州糖水 | 3.7 px / 10.9 px | 0.439 | **PASS** | **PASS** | **PASS** | 已按正式决策接受当前红枣莲子百合类糖水版本。 |
+| P06 跳花棚 | 4.2 px / 21.1 px | 0.155 | **PASS** | **PASS** | **PENDING_VERIFICATION** | 新版以圆形木质展台后沿承接共享圆弧，4 具面具全位于台沿以下，无遮挡截断；展台属于原创展示布景而非传统道具，且当前工作区尚无化州跳花棚角色级实物参考图，故文化真实性维持待核验。 |
+| P07 化州年例 | 3.4 px / 7.8 px | 0.074 | **PASS** | **FAIL** | **FAIL** | 周边突出碗筷已清除，红布圆桌后沿已洁净且几何连续；但**桌面正中仍保留带有明显错字“王老古”的红色商业饮料纸箱**，必须清除该商业包装方可通过。 |
 
-**相邻硬切连续性**：`P01→P02` 4.3 px、`P02→P03` 5.9 px、`P03→P04` 1.7 px、`P04→P05` 6.1 px（前四处全部 ≤12 px）；`P05→P06` 27.9 px、`P06→P07` 22.5 px（因 P06/P07 两侧落弧超限）。
+**解码帧连续性实测**：帧内最大平均像素差 `0.0015`，切点最小平均像素差 `0.1439`；6 处相邻硬切均值全部 `≤ 12 px`：`P01→P02` `3.9 px`、`P02→P03` `5.0 px`、`P03→P04` `1.7 px`、`P04→P05` `6.0 px`、`P05→P06` `6.1 px`、`P06→P07` `4.0 px`。
 
-## 3. 参考影片分析与几何隔离对照摘要
+## 3. 混合媒介工程能力与 Google Flow 状态
 
-- 已对 `reference/` 内三部 1080p 参考短片完成逐帧、几何、美术媒介与音频节奏分析（详见本地 `reports/reference-analysis/`）：
-  1. `mmexport1796780611513.mp4`（25 fps，20.00s，38 镜）：弧顶中位 **49.64%**、弓高 **22.97%**，切点与音频起音中位同步差 60.0 ms，融合实感静帧、微动与粒子火花。
-  2. `mmexport1796780677390.mp4`（30 fps，19.50s，51 镜）：弧顶中位 **48.18%**、弓高 **22.28%**，全片近乎纯静帧加居中地名标签，中段至末端加速切至 3–6 帧，同步差 50.0 ms。
-  3. `mmexport1796780809788.mp4`（25 fps，20.00s，20 镜）：弧顶中位 **50.69%**、弓高 **16.52%**，因切点接近均速（约 0.92s/镜）而缺少后段加速张力。
-- **几何对照实验结论**（本地 `reports/geometry-experiment/`）：对新版七图实测 `47.0%/14.0%` 与 `50.5%/14.0%`、`50.5%/16.5%`、`49.5%/18.0%` 对比显示，P01–P05 当前原图天然弧度集中在 `13.3%–15.2%` 弓高、额外缩放仅 `1.03×–1.11×`，维持 `47.0% / 14.0%` 最有利于保留 P02 底部剖面（仅裁 7.5% vs 50.5% 方案裁 10.9%）；P06 与 P07 的问题根源在于取景角度过陡与画面主体缺陷，而非全局基线参数。本轮决定**暂不修改**正式几何基线。
+- **已完成工程模块**：
+  - `AssetRegistry`（[assetRegistry.ts](../film/src/assetRegistry.ts)、[asset_registry.py](../film/scripts/asset_registry.py)、[asset-registry.json](../film/data/asset-registry.json)）：支持 `still` / `video` / `procedural` / `sequence` 四类素材，完成真格式识别（PNG vs `JPEG-in-.png`）、SHA-256 绑定与 9 条资产校验；对 `JPEG-in-.png` 在派生目录 `film/public/assets_normalized/` 无损转存，原始文件保持零修改。
+  - `MixedMediaRenderer`（[Shot.tsx](../film/src/Shot.tsx)、[ProceduralHorizon.tsx](../film/src/ProceduralHorizon.tsx)、[hybrid-pilot.tsx](../film/src/hybrid-pilot.tsx)）：在保持 `SevenIconsPilot` 与 `HorizonFilm` 零回归的前提下，支持确定性 `<OffthreadVideo>` 裁切播放与时间轴驱动共享圆弧 SVG 场景 `PROC_JIANJIANG`（`鉴江墨韵`），并通过 `tsc --noEmit` 类型检查。
+  - `TemporalHorizonLock`（[temporal_horizon_lock.py](../film/scripts/temporal_horizon_lock.py)）与 `MotionStabilityAnalyzer`（[motion_stability_analyzer.py](../film/scripts/motion_stability_analyzer.py)）：实现逐帧弧追踪、Savitzky-Golay 平滑、仅平移+等比缩放安全稳像、阻塞/形变区间剔除、重复帧/冻结/周期性采样卡顿检测及局部微动免疫。
+  - **可控合成测试**：[test_mixed_media.py](../film/scripts/test_mixed_media.py) 7/7 项全部通过（覆盖无漂移微动、已知平移、已知缩放、局部遮挡、重复冻结、周期异常采样、SHA-256 失效验证），**仅作为合成技术验证证据，不替代真实视频验收**。
+- **P03 首帧与 Google Flow 状态（VID-001）**：
+  - 已导出 [P03_START.png](../film/out/flow-inputs/P03_START.png)（1920×1080 PNG，SHA-256 `292297425e537df46c64a6e2c6c4c170536cba5448552f0b8949de8b7c7d8cab`，实测弧 `MAE = 3.485 px`、`Max = 8.368 px`）。
+  - 通过 Antigravity 官方 Browser Agent 访问 `https://flow.google.com/` 验证了可用性，但当前内置浏览器会话未登录 Google 账号（跳转 `accounts.google.com` 时依规自动停驻）。因此真实 Flow 动态视频 `film/public/videos_raw/P03_motion.mp4` 与混合媒介成片 `film/out/HUAZHOU-HYBRID-MEDIA-PILOT.mp4` 当前处于 `PENDING_INPUT` 状态。
 
-## 4. 未解决问题与下一轮优先路线
+## 4. 未关闭事项与下一轮工作
 
-1. **优先重做 P07（化州年例）**：必须彻底移除桌中“王老古”纸箱及一切商品包装，将后沿餐具与高脚杯撤离桌面后缘，采用更平缓的高俯视角控制桌沿弓高在 `13%–15%`。
-2. **补充实物依据后重做 P06（跳花棚）**：先由用户提供化州市文化馆或非遗传承人的真实跳花棚角色面具/演出现场参考图，再选择“圆形木盘静物承托”或“平缓建筑/舞台前景”视角，杜绝通用傩面具与错字。
-3. **微调确认 P02 与 P05 细节**：确认 P02 是否需要纯白椰丝剖面特写、P05 是否需要替换为明确可见绿豆与海带的化州清甜糖水，或保留当前已过几何关的实拍风格版本。
-4. **确认 36 镜混合媒介分镜**：结合用户提供的 35 项文化元素筛选组合，避免连续美食同质化，合理分配鉴江、罗江、学宫、鼓楼、文光塔与非遗的静帧、程序化动画（Canvas/Shader/SVG）及局部微动效方案。
+1. **清除 `P07` 桌中“王老古”红色商业纸箱**（保留已清理外沿与洁净圆桌构图）。
+2. **补充 `P06` 跳花棚面具实物参考图**，核验面具形制后再确认文化真实性。
+3. **完成 `P03_motion.mp4` 实拍/AI 动态素材获取与混合媒介真片验收**：用户在内置浏览器登录 Google Flow 授权生成（或手动提供 `film/public/videos_raw/P03_motion.mp4`）后，执行 `TemporalHorizonLock` + `MotionStabilityAnalyzer` 与 `npm --prefix film run hybrid:render` 真实 96 帧渲染验收。
+4. **36 镜头正式分镜与混合媒介配比设计**（见本地最终报告 H 节）。
 
 ## 5. 本地验证证据索引
 
 | 证据内容 | 本地路径（不入库） |
 |---|---|
-| 本轮完整定基与参考分析报告 | `reports/INDEPENDENT-PRODUCTION-REBASELINE-FINAL-REPORT.md` |
-| 三部参考影片分析数据与接触表 | `reports/reference-analysis/` |
-| 新版七镜头试片全量证据与亮度图 | `reports/pilot-v2/` |
-| 圆弧几何参数隔离对照实验 | `reports/geometry-experiment/` |
-| 试片渲染成片与切帧 QA 图 | `film/out/HUAZHOU-SEVEN-ICONS-PILOT.mp4`、`film/out/pilot-registration-sheet.jpg`、`film/out/pilot-cut-boundary-sheet.jpg` |
+| 本轮混合媒介与复验最终报告 | `reports/MIXED-MEDIA-PRODUCTION-QUALIFICATION-FINAL-REPORT.md` |
+| P03 首帧验证数据、叠图与备用仓库审计 | `reports/flow-vid001/` |
+| 第三版七镜头试片接触表与切帧 QA | `reports/pilot-v3/`、`film/out/pilot-registration-sheet.jpg`、`film/out/pilot-cut-boundary-sheet.jpg` |
+| 可控合成测试实际输出 JSON | `reports/mixed-media-tests/synthetic-test-results.json` |
+| 四部参考短片分析报告（含新增第四部） | `reports/reference-analysis/` |

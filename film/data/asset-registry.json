@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T10:07:21+00:00",
+  "geometryContract": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "apexX": 0.5,
+    "apexY": 0.47,
+    "sagitta": 0.14
+  },
+  "assets": [
+    {
+      "shotId": "P01",
+      "title": "化橘红",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/P01.png",
+      "normalizedPath": null,
+      "sourceHash": "5458f61454295937982f83a55e662ef9943ec623b444fa1f6e0831839e9d1040",
+      "actualFormat": "PNG",
+      "width": 1672,
+      "height": 941,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "pilot_shots/P01.jpg",
+        "w": 1668,
+        "h": 937,
+        "apex": [
+          818.7,
+          434.8
+        ],
+        "scale": 1.19011,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "5458f61454295937982f83a55e662ef9943ec623b444fa1f6e0831839e9d1040"
+      },
+      "culturalStatus": "PASS",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "化橘红鲜果与竹篮后沿清晰，保留复用。"
+    },
+    {
+      "shotId": "P02",
+      "title": "化州拖罗饼",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/P02.png",
+      "normalizedPath": "film/public/assets_normalized/P02.png",
+      "sourceHash": "3d5dbccac781eb541bbdf54eeaff7e6393a6ad48ae87f4f44fe5c977da136e71",
+      "actualFormat": "JPEG-in-.png",
+      "width": 2720,
+      "height": 1530,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "pilot_shots/P02.jpg",
+        "w": 2716,
+        "h": 1526,
+        "apex": [
+          1366.9,
+          684.8
+        ],
+        "scale": 0.77631,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "3d5dbccac781eb541bbdf54eeaff7e6393a6ad48ae87f4f44fe5c977da136e71"
+      },
+      "culturalStatus": "PASS",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Nano Banana 已定向修正椰丝细丝与芝麻馅料，饼皮后沿完整。"
+    },
+    {
+      "shotId": "P03",
+      "title": "化州牛杂",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/P03.png",
+      "normalizedPath": "film/public/assets_normalized/P03.png",
+      "sourceHash": "a47fc20a45a5fcec5bb09043e3f52c98e635f6655c40c2e998dbdeb8a88abc45",
+      "actualFormat": "JPEG-in-.png",
+      "width": 2720,
+      "height": 1530,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "pilot_shots/P03.jpg",
+        "w": 2716,
+        "h": 1526,
+        "apex": [
+          1359.3,
+          715.4
+        ],
+        "scale": 0.72553,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "a47fc20a45a5fcec5bb09043e3f52c98e635f6655c40c2e998dbdeb8a88abc45"
+      },
+      "culturalStatus": "PASS",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "清汤、牛肚、白萝卜、牛肉、剪刀与竹签清晰，不锈钢锅沿稳定。"
+    },
+    {
+      "shotId": "P04",
+      "title": "化州香油鸡",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/P04.png",
+      "normalizedPath": "film/public/assets_normalized/P04.png",
+      "sourceHash": "a37f033a126b606675e386c2d133577a3ed942a3d6d7df0a2abc4003cd89c523",
+      "actualFormat": "JPEG-in-.png",
+      "width": 2720,
+      "height": 1530,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "pilot_shots/P04.jpg",
+        "w": 2716,
+        "h": 1526,
+        "apex": [
+          1353.4,
+          719.8
+        ],
+        "scale": 0.72553,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "a37f033a126b606675e386c2d133577a3ed942a3d6d7df0a2abc4003cd89c523"
+      },
+      "culturalStatus": "PASS",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "白切香油鸡斩件皮色与白瓷盘后沿合规，保留复用。"
+    },
+    {
+      "shotId": "P05",
+      "title": "化州糖水",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/P05.png",
+      "normalizedPath": null,
+      "sourceHash": "e7faf9bb94eb2af65c5b8c3f252789ae0ad9f912882fb67d13bdda3f3e1b30e4",
+      "actualFormat": "PNG",
+      "width": 1671,
+      "height": 941,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "pilot_shots/P05.jpg",
+        "w": 1667,
+        "h": 937,
+        "apex": [
+          809.7,
+          430.3
+        ],
+        "scale": 1.20334,
+        "apexX": 960.0,
+        "ink": "dark",
+        "sourceHash": "e7faf9bb94eb2af65c5b8c3f252789ae0ad9f912882fb67d13bdda3f3e1b30e4"
+      },
+      "culturalStatus": "PASS",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "接受当前红枣莲子百合类糖水表现。"
+    },
+    {
+      "shotId": "P06",
+      "title": "跳花棚",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/P06.png",
+      "normalizedPath": "film/public/assets_normalized/P06.png",
+      "sourceHash": "bbb890934de9f3323bfd5f6ba7872e08067b4c533271022795cbee3f7b2ee80c",
+      "actualFormat": "JPEG-in-.png",
+      "width": 2720,
+      "height": 1530,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "pilot_shots/P06.jpg",
+        "w": 2716,
+        "h": 1526,
+        "apex": [
+          1358.7,
+          718.6
+        ],
+        "scale": 0.72553,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "bbb890934de9f3323bfd5f6ba7872e08067b4c533271022795cbee3f7b2ee80c"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "圆形木质展台属于原创展示布景，不宣称为传统仪式道具；缺少跳花棚角色级实物参考前，文化真实性保持待核验。"
+    },
+    {
+      "shotId": "P07",
+      "title": "化州年例",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/P07.png",
+      "normalizedPath": "film/public/assets_normalized/P07.png",
+      "sourceHash": "c90a6250e2d8cf2660afa8485b538b3f107506865eb0369d4724e52aa5aa7c57",
+      "actualFormat": "JPEG-in-.png",
+      "width": 2720,
+      "height": 1530,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "pilot_shots/P07.jpg",
+        "w": 2716,
+        "h": 1526,
+        "apex": [
+          1360.9,
+          715.8
+        ],
+        "scale": 0.72553,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "c90a6250e2d8cf2660afa8485b538b3f107506865eb0369d4724e52aa5aa7c57"
+      },
+      "culturalStatus": "FAIL",
+      "geometryStatus": "PASS",
+      "visualStatus": "FAIL",
+      "notes": "周边碗筷突出已清理、红布桌沿几何可配准；但桌心仍存在“王老古”字样红色商业饮料纸箱，视觉与文化真实性均不通过。"
+    },
+    {
+      "shotId": "P03_MOTION",
+      "title": "化州牛杂（Google Flow 动态镜头）",
+      "mediaType": "video",
+      "sourcePath": null,
+      "normalizedPath": null,
+      "sourceHash": null,
+      "actualFormat": "MP4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": null,
+      "culturalStatus": "PASS",
+      "geometryStatus": "PENDING_INPUT",
+      "visualStatus": "PENDING_INPUT",
+      "notes": "Awaiting film/public/videos_raw/P03_motion.mp4 generated from film/out/flow-inputs/P03_START.png."
+    },
+    {
+      "shotId": "PROC_JIANJIANG",
+      "title": "鉴江墨韵（程序化共享圆弧场景）",
+      "mediaType": "procedural",
+      "sourcePath": null,
+      "normalizedPath": null,
+      "sourceHash": null,
+      "actualFormat": "PROCEDURAL_SVG",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "durationSec": 0.8,
+      "totalFrames": 24,
+      "validFrameRange": [
+        0,
+        24
+      ],
+      "registration": null,
+      "culturalStatus": "PASS",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Deterministic frame-driven SVG shared-horizon river reflection anchored to 47%/14% parabola."
+    }
+  ]
+}

@@ -40,6 +40,10 @@ temp/
 /film/public/shots/
 /film/public/pilot_shots/
 /film/public/audio/
+/film/public/videos_raw/
+/film/public/videos_derived/
+/film/public/assets_normalized/
+/film/public/sequences/
 *.bundle
 
 # Keep third-party references and local research archives private
