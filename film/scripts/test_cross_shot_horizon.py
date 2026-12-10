@@ -120,8 +120,8 @@ class PhysicalEdgeTests(unittest.TestCase):
         assets=json.loads((qa.FILM/"data/asset-registry.json").read_text(encoding="utf8"))["assets"]
         self.assertEqual([error for item in assets for error in registry.validate_entry(item)],[])
         p03=next(item for item in assets if item["shotId"]=="P03_MOTION")
-        s02=self.timeline["allShots"][1]
-        frame=qa.source_frame(p03,s02,79,30)
+        s02=next(slot for slot in self.timeline["allShots"] if slot["id"] == "S02")
+        frame=qa.source_frame(p03,s02,s02["to"] - 1,30)
         self.assertEqual((p03["fps"],frame["renderInputRate"],frame["renderInputFrame"]),(24,30,37))
         self.assertAlmostEqual(frame["inputTimestampSec"],37/30)
         self.assertEqual(len(self.timeline["allShots"]),36)

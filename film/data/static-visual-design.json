@@ -1,0 +1,1750 @@
+{
+  "shots": {
+    "S01": {
+      "triage": "C",
+      "primaryHorizonDescription": "滨水步道外护栏顶边",
+      "reviewNote": "滨水步道护栏顶边；下移 15 px、14 px 窄带实测 MAE 7.6 / 最大 18.1。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            632
+          ],
+          [
+            480,
+            542
+          ],
+          [
+            960,
+            501
+          ],
+          [
+            1440,
+            542
+          ],
+          [
+            1920,
+            633
+          ]
+        ],
+        "halfBandPx": 14,
+        "luminanceSign": 0,
+        "minContrast": 4.0
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "futureMotionRequirement": "河面微波及晨光渐起，护栏和城市建筑稳定。",
+      "flowRequired": null,
+      "existingVideoReuseStatus": "CHECK_REUSE"
+    },
+    "S02": {
+      "triage": "B",
+      "primaryHorizonDescription": "汤锅远侧钢边的上轮廓",
+      "reviewNote": "食材与蒸汽在锅唇下方，避开内侧高光。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            704
+          ],
+          [
+            480,
+            556
+          ],
+          [
+            960,
+            508
+          ],
+          [
+            1440,
+            555
+          ],
+          [
+            1920,
+            701
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": 1
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "PASS",
+      "futureMotionRequirement": "清汤牛杂小幅沸腾，食物、钢锅唇及器具保持形制。",
+      "flowRequired": null,
+      "existingVideoReuseStatus": "CHECK_REUSE"
+    },
+    "S03": {
+      "triage": "C",
+      "primaryHorizonDescription": "近景树冠山脊的天际线",
+      "reviewNote": "近景林坡天际线；15 px 窄带、亮上暗下实测 MAE 9.1 / 最大 23.6。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            647
+          ],
+          [
+            480,
+            553
+          ],
+          [
+            960,
+            475
+          ],
+          [
+            1440,
+            540
+          ],
+          [
+            1920,
+            645
+          ]
+        ],
+        "halfBandPx": 15,
+        "luminanceSign": -1,
+        "minContrast": 4.0
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED"
+    },
+    "S04": {
+      "triage": "B",
+      "primaryHorizonDescription": "鉴江前景草岸与水的交线",
+      "reviewNote": "避免把地平线或后方河湾作为测点。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            686
+          ],
+          [
+            480,
+            535
+          ],
+          [
+            960,
+            478
+          ],
+          [
+            1440,
+            550
+          ],
+          [
+            1920,
+            670
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": 0
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "futureMotionRequirement": "鉴江水面缓流，近景草岸不动。",
+      "flowRequired": null,
+      "existingVideoReuseStatus": "CHECK_REUSE"
+    },
+    "S05": {
+      "triage": "A",
+      "primaryHorizonDescription": "竹篮最外侧远缘",
+      "reviewNote": "化橘红鲜果完整，局部叶片跨过篮边。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            670
+          ],
+          [
+            480,
+            549
+          ],
+          [
+            960,
+            512
+          ],
+          [
+            1440,
+            546
+          ],
+          [
+            1920,
+            671
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": 1
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "PASS"
+    },
+    "S06": {
+      "triage": "A",
+      "primaryHorizonDescription": "蓝图最外侧亮线",
+      "reviewNote": "使用实际程序图，隔离第二条平行蓝线。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            658
+          ],
+          [
+            480,
+            544
+          ],
+          [
+            960,
+            508
+          ],
+          [
+            1440,
+            545
+          ],
+          [
+            1920,
+            658
+          ]
+        ],
+        "halfBandPx": 10,
+        "luminanceSign": 1
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "PASS"
+    },
+    "S07": {
+      "triage": "D",
+      "primaryHorizonDescription": "果园单一坡肩与薄雾交界",
+      "reviewNote": "连续坡肩已改善，C06 弓高需联合确认。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            646
+          ],
+          [
+            480,
+            540
+          ],
+          [
+            960,
+            506
+          ],
+          [
+            1440,
+            537
+          ],
+          [
+            1920,
+            638
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": -1
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "inscriptionVisualStatus": "PASS"
+    },
+    "S08": {
+      "triage": "B",
+      "primaryHorizonDescription": "瀑布岩顶与水雾的外沿",
+      "reviewNote": "瀑布岩顶连续边；上移 10 px、18 px 窄带实测 MAE 6.2 / 最大 17.6。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            664
+          ],
+          [
+            480,
+            534
+          ],
+          [
+            960,
+            495
+          ],
+          [
+            1440,
+            531
+          ],
+          [
+            1920,
+            649
+          ]
+        ],
+        "halfBandPx": 18,
+        "luminanceSign": -1,
+        "minContrast": 4.0
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "futureMotionRequirement": "瀑布及水雾持续流动，岩顶宽幅外缘保持。",
+      "flowRequired": null,
+      "existingVideoReuseStatus": "CHECK_REUSE"
+    },
+    "S09": {
+      "triage": "B",
+      "primaryHorizonDescription": "炭焙竹筛最外缘",
+      "reviewNote": "蒸汽、麻绳与内侧亮纹分别处理。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            672
+          ],
+          [
+            480,
+            549
+          ],
+          [
+            960,
+            509
+          ],
+          [
+            1440,
+            548
+          ],
+          [
+            1920,
+            671
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": 1
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "PASS",
+      "futureMotionRequirement": "橘红炭焙烟轻拂，竹筛轮廓不动。",
+      "flowRequired": null,
+      "existingVideoReuseStatus": "CHECK_REUSE",
+      "inscriptionVisualStatus": "PASS"
+    },
+    "S10": {
+      "triage": "G",
+      "primaryHorizonDescription": "山体真实树冠边界",
+      "reviewNote": "现名宝山塔缺乏可信实物图证。当前 AI 塔景保留审查，构图更换待明确。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            738
+          ],
+          [
+            480,
+            625
+          ],
+          [
+            960,
+            573
+          ],
+          [
+            1440,
+            623
+          ],
+          [
+            1920,
+            733
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": -1
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+    },
+    "S11": {
+      "triage": "D",
+      "primaryHorizonDescription": "茶盏瓷口远侧外沿",
+      "reviewNote": "碗口两侧转入近缘，宽度不足处留空。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            480,
+            571
+          ],
+          [
+            960,
+            507
+          ],
+          [
+            1440,
+            570
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": -1
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED"
+    },
+    "S12": {
+      "triage": "I",
+      "primaryHorizonDescription": "石桥面最外侧栏顶",
+      "reviewNote": "栏柱、屋脊与后方建筑分开；学宫实物及构图需复核。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            661
+          ],
+          [
+            480,
+            541
+          ],
+          [
+            960,
+            482
+          ],
+          [
+            1440,
+            535
+          ],
+          [
+            1920,
+            641
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": 1
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+    },
+    "S13": {
+      "triage": "D",
+      "primaryHorizonDescription": "香油鸡白瓷盘远沿",
+      "reviewNote": "宽瓷盘和左移勺位保留实质淋油空间，窄油流穿过盘沿的区域单列遮挡。仍须两侧实际切帧复核。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            637
+          ],
+          [
+            240,
+            578
+          ],
+          [
+            480,
+            539
+          ],
+          [
+            720,
+            516
+          ],
+          [
+            960,
+            507
+          ],
+          [
+            1200,
+            514
+          ],
+          [
+            1440,
+            535
+          ],
+          [
+            1680,
+            573
+          ],
+          [
+            1920,
+            639
+          ]
+        ],
+        "halfBandPx": 21,
+        "luminanceSign": 1,
+        "occlusionRegions": [
+          [
+            786,
+            841
+          ]
+        ]
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "futureMotionRequirement": "手持勺持续淋香油，白瓷盘稳定，保持淋油落点与鸡肉形制。",
+      "flowRequired": null,
+      "existingVideoReuseStatus": "CHECK_REUSE_OR_NEW",
+      "inscriptionOverrides": {
+        "inscriptionLiftPx": 0
+      },
+      "imageCandidate": {
+        "path": "film/public/shots_candidates/S13_static_v2_wide_chicken_platter.png",
+        "sha256": "0810318ba1c394e58e26f65f5ecbd4f3b3eea8eb31c257d1ac8ae9e8376a7934",
+        "tool": "Native ChatGPT Image edit",
+        "registrationTransform": {
+          "scale": 1.175,
+          "leftPx": -32.875,
+          "topPx": -4.7000000000000455
+        }
+      },
+      "inscriptionVisualStatus": "FAIL"
+    },
+    "S14": {
+      "triage": "I",
+      "primaryHorizonDescription": "鼓楼石台基前缘",
+      "reviewNote": "台基与建筑层线接近水平，形制及主弧待复核。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            480,
+            550
+          ],
+          [
+            960,
+            550
+          ],
+          [
+            1440,
+            550
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": 0
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "inscriptionOverrides": {
+        "inscriptionLiftPx": 100
+      }
+    },
+    "S15": {
+      "triage": "C",
+      "primaryHorizonDescription": "南药陈列台外侧台唇",
+      "reviewNote": "区分木器反光、陈列品及内外两重边缘。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            624
+          ],
+          [
+            480,
+            551
+          ],
+          [
+            960,
+            535
+          ],
+          [
+            1440,
+            544
+          ],
+          [
+            1920,
+            620
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": 0
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "inscriptionOverrides": {
+        "inscriptionLiftPx": 0
+      }
+    },
+    "S16": {
+      "triage": "E",
+      "primaryHorizonDescription": "拖罗饼承托木案的真实边缘",
+      "reviewNote": "新候选保留真实双手掰开姿势，右手截断木盘远边；椰丝牵连感偏长，需依据实物修正，现有视频继续保留。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            662
+          ],
+          [
+            240,
+            573
+          ],
+          [
+            480,
+            532
+          ],
+          [
+            720,
+            508
+          ],
+          [
+            960,
+            504
+          ],
+          [
+            1200,
+            514
+          ],
+          [
+            1350,
+            526
+          ],
+          [
+            1860,
+            604
+          ],
+          [
+            1920,
+            624
+          ]
+        ],
+        "halfBandPx": 22,
+        "luminanceSign": 1,
+        "occlusionRegions": [
+          [
+            1350,
+            1815
+          ]
+        ]
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "futureMotionRequirement": "双手掰开拖罗饼，露出可见椰丝馅；承载边缘不被手持续遮挡。",
+      "flowRequired": null,
+      "existingVideoReuseStatus": "CHECK_REUSE_OR_NEW",
+      "imageCandidate": {
+        "path": "film/public/shots_candidates/S16_static_v2_tuoluo_tray.png",
+        "sha256": "431c3c32f88129fa4abf45420053a24c2075ce54e9c8e70c49d865fa5739d2f5",
+        "tool": "Native ChatGPT Image edit",
+        "registrationTransform": {
+          "scale": 1.176,
+          "leftPx": -30.191999999999894,
+          "topPx": 14.856000000000051
+        }
+      },
+      "inscriptionOverrides": {
+        "inscriptionLiftPx": 0
+      },
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+    },
+    "S17": {
+      "triage": "I",
+      "primaryHorizonDescription": "寺院前景护栏上边",
+      "reviewNote": "真实寺院、屋檐与林线分开，护栏主形方向待复核。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            880
+          ],
+          [
+            480,
+            865
+          ],
+          [
+            960,
+            835
+          ],
+          [
+            1440,
+            856
+          ],
+          [
+            1920,
+            830
+          ]
+        ],
+        "halfBandPx": 35,
+        "luminanceSign": 0
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+    },
+    "S18": {
+      "triage": "A",
+      "primaryHorizonDescription": "水墨桥填色外缘",
+      "reviewNote": "程序边缘与远景线条可分辨。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            657
+          ],
+          [
+            480,
+            545
+          ],
+          [
+            960,
+            507
+          ],
+          [
+            1440,
+            545
+          ],
+          [
+            1920,
+            656
+          ]
+        ],
+        "halfBandPx": 10,
+        "luminanceSign": -1
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "PASS",
+      "inscriptionVisualStatus": "PASS"
+    },
+    "S19": {
+      "triage": "E",
+      "primaryHorizonDescription": "糖水白瓷碗远唇",
+      "reviewNote": "宽碗沿及汤勺可见，汤流局部遮挡远唇。前接簸箕炊、后接宝山公园候选，实测弓高不足。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            -39.889816425421806,
+            600.389604482636
+          ],
+          [
+            -15.155429060183351,
+            594.2060076413263
+          ],
+          [
+            9.578958305055096,
+            588.0224108000167
+          ],
+          [
+            34.31334567029356,
+            583.075533326969
+          ],
+          [
+            59.047733035532005,
+            578.1286558539213
+          ],
+          [
+            83.78212040077045,
+            574.4184977491356
+          ],
+          [
+            108.51650776600891,
+            569.4716202760878
+          ],
+          [
+            133.25089513124738,
+            565.761462171302
+          ],
+          [
+            157.9852824964858,
+            560.8145846982544
+          ],
+          [
+            182.71966986172427,
+            557.1044265934686
+          ],
+          [
+            207.45405722696273,
+            553.3942684886829
+          ],
+          [
+            232.18844459220117,
+            549.6841103838971
+          ],
+          [
+            256.92283195743966,
+            547.2106716473733
+          ],
+          [
+            281.6572193226781,
+            543.5005135425874
+          ],
+          [
+            306.3916066879165,
+            541.0270748060636
+          ],
+          [
+            331.125994053155,
+            538.5536360695397
+          ],
+          [
+            355.86038141839344,
+            536.0801973330159
+          ],
+          [
+            380.5947687836319,
+            533.6067585964921
+          ],
+          [
+            405.32915614887037,
+            531.1333198599682
+          ],
+          [
+            430.0635435141088,
+            529.8966004917063
+          ],
+          [
+            454.79793087934723,
+            527.4231617551825
+          ],
+          [
+            479.53231824458567,
+            526.1864423869206
+          ],
+          [
+            504.26670560982416,
+            524.9497230186586
+          ],
+          [
+            529.0010929750626,
+            522.4762842821348
+          ],
+          [
+            553.735480340301,
+            521.2395649138729
+          ],
+          [
+            652.6730298012549,
+            517.529406809087
+          ],
+          [
+            677.4074171664934,
+            516.2926874408251
+          ],
+          [
+            702.1418045317317,
+            515.0559680725632
+          ],
+          [
+            726.8761918969702,
+            515.0559680725632
+          ],
+          [
+            751.6105792622087,
+            513.8192487043013
+          ],
+          [
+            776.3449666274471,
+            512.5825293360393
+          ],
+          [
+            801.0793539926856,
+            512.5825293360393
+          ],
+          [
+            825.8137413579241,
+            512.5825293360393
+          ],
+          [
+            850.5481287231624,
+            511.3458099677774
+          ],
+          [
+            875.2825160884009,
+            511.3458099677774
+          ],
+          [
+            900.0169034536394,
+            510.1090905995155
+          ],
+          [
+            924.7512908188778,
+            510.1090905995155
+          ],
+          [
+            949.4856781841163,
+            510.1090905995155
+          ],
+          [
+            974.2200655493547,
+            510.1090905995155
+          ],
+          [
+            998.9544529145932,
+            510.1090905995155
+          ],
+          [
+            1023.6888402798317,
+            510.1090905995155
+          ],
+          [
+            1048.4232276450703,
+            510.1090905995155
+          ],
+          [
+            1073.1576150103087,
+            510.1090905995155
+          ],
+          [
+            1097.8920023755472,
+            511.3458099677774
+          ],
+          [
+            1122.6263897407853,
+            511.3458099677774
+          ],
+          [
+            1147.3607771060238,
+            511.3458099677774
+          ],
+          [
+            1172.0951644712623,
+            512.5825293360393
+          ],
+          [
+            1196.8295518365007,
+            512.5825293360393
+          ],
+          [
+            1221.5639392017392,
+            513.8192487043013
+          ],
+          [
+            1246.2983265669777,
+            515.0559680725632
+          ],
+          [
+            1271.0327139322162,
+            516.2926874408251
+          ],
+          [
+            1295.7671012974547,
+            517.529406809087
+          ],
+          [
+            1320.5014886626932,
+            518.766126177349
+          ],
+          [
+            1345.2358760279317,
+            520.002845545611
+          ],
+          [
+            1369.9702633931702,
+            521.2395649138729
+          ],
+          [
+            1394.7046507584087,
+            522.4762842821348
+          ],
+          [
+            1419.4390381236467,
+            523.7130036503967
+          ],
+          [
+            1444.1734254888852,
+            526.1864423869206
+          ],
+          [
+            1468.9078128541237,
+            527.4231617551825
+          ],
+          [
+            1493.6422002193622,
+            529.8966004917063
+          ],
+          [
+            1518.3765875846007,
+            532.3700392282301
+          ],
+          [
+            1543.1109749498391,
+            534.843477964754
+          ],
+          [
+            1567.8453623150776,
+            536.0801973330159
+          ],
+          [
+            1592.5797496803161,
+            539.7903554378017
+          ],
+          [
+            1617.3141370455546,
+            542.2637941743255
+          ],
+          [
+            1642.048524410793,
+            545.9739522791112
+          ],
+          [
+            1666.7829117760316,
+            548.4473910156352
+          ],
+          [
+            1691.51729914127,
+            550.920829752159
+          ],
+          [
+            1716.2516865065081,
+            554.6309878569448
+          ],
+          [
+            1740.9860738717466,
+            558.3411459617305
+          ],
+          [
+            1765.720461236985,
+            562.0513040665163
+          ],
+          [
+            1790.4548486022236,
+            565.761462171302
+          ],
+          [
+            1815.189235967462,
+            570.7083396443497
+          ],
+          [
+            1839.9236233327006,
+            574.4184977491356
+          ],
+          [
+            1864.658010697939,
+            579.3653752221832
+          ],
+          [
+            1889.3923980631776,
+            584.3122526952309
+          ],
+          [
+            1914.126785428416,
+            589.2591301682786
+          ],
+          [
+            1938.8611727936545,
+            594.2060076413263
+          ],
+          [
+            1963.595560158893,
+            599.1528851143739
+          ],
+          [
+            1988.3299475241315,
+            606.5732013239455
+          ]
+        ],
+        "halfBandPx": 15,
+        "luminanceSign": 1,
+        "occlusionRegions": [
+          [
+            561.1557965498725,
+            641.5425554868975
+          ]
+        ]
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "futureMotionRequirement": "手持钢勺向白瓷碗注汤，手、勺、落点保持连续物理关系，碗唇固定。",
+      "flowRequired": true,
+      "existingVideoReuseStatus": "NEW_IF_STATIC_LOCKED",
+      "imageCandidate": {
+        "path": "film/public/shots_candidates/S19_static_v3_broad_porcelain.png",
+        "sha256": "ec7c6c2b6dafbc5fcb20e9b9d97da2dac9cd86e66dbd0ae411f42e00198baad9",
+        "tool": "Native ChatGPT Image edit",
+        "registrationTransform": {
+          "scale": 1.2367193682619226,
+          "leftPx": -54.730448844564876,
+          "topPx": -83.51620616620733
+        }
+      },
+      "inscriptionOverrides": {
+        "ink": "light",
+        "inscriptionLiftPx": 0
+      },
+      "inscriptionVisualStatus": "PASS"
+    },
+    "S20": {
+      "triage": "I",
+      "primaryHorizonDescription": "柑村砖拱外沿",
+      "reviewNote": "砖拱转折至两端平肩，红砖形制待核对。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            681
+          ],
+          [
+            480,
+            596
+          ],
+          [
+            960,
+            431
+          ],
+          [
+            1440,
+            592
+          ],
+          [
+            1920,
+            681
+          ]
+        ],
+        "halfBandPx": 35,
+        "luminanceSign": 0
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+    },
+    "S21": {
+      "triage": "A",
+      "primaryHorizonDescription": "竹制簸箕远沿",
+      "reviewNote": "内侧蒸米与外沿分开，竹扎条作为局部遮挡。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            642
+          ],
+          [
+            480,
+            535
+          ],
+          [
+            960,
+            496
+          ],
+          [
+            1440,
+            533
+          ],
+          [
+            1920,
+            647
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": 1
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "PASS",
+      "inscriptionVisualStatus": "PASS"
+    },
+    "S22": {
+      "triage": "B",
+      "primaryHorizonDescription": "观赛步道石栏上沿",
+      "reviewNote": "观众遮挡实测边界，划桨、舟体不计入圆弧。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            688
+          ],
+          [
+            480,
+            561
+          ],
+          [
+            960,
+            515
+          ],
+          [
+            1440,
+            570
+          ],
+          [
+            1920,
+            672
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": 0
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "futureMotionRequirement": "保留龙舟划桨、队员节奏和水面运动，观赛平台不变形。",
+      "flowRequired": null,
+      "existingVideoReuseStatus": "CHECK_REUSE"
+    },
+    "S23": {
+      "triage": "I",
+      "primaryHorizonDescription": "民俗冠体主体外轮廓",
+      "reviewNote": "珠花与绒球断续，实际形制需化州非遗资料。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            480,
+            703
+          ],
+          [
+            960,
+            619
+          ],
+          [
+            1440,
+            695
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": 0
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+    },
+    "S24": {
+      "triage": "G",
+      "primaryHorizonDescription": "鉴江桥上部钢拱轮廓",
+      "reviewNote": "钢拱短而陡，需核对真实桥梁并寻找同场真实前景。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            480,
+            569
+          ],
+          [
+            960,
+            402
+          ],
+          [
+            1440,
+            573
+          ]
+        ],
+        "halfBandPx": 35,
+        "luminanceSign": 0
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+    },
+    "S25": {
+      "triage": "D",
+      "primaryHorizonDescription": "禾楼铜鼓的鼓口实缘",
+      "reviewNote": "保留铜鼓口沿和表面凸钉，等比重取景降低轮廓偏差。器物与禾楼舞的呈现依据仍待查实。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            -136.65193025852773,
+            689.8252893388144
+          ],
+          [
+            411.7745893144363,
+            564.1442119366768
+          ],
+          [
+            960.2011088874002,
+            510.44411522849083
+          ],
+          [
+            1508.6276284603646,
+            561.859101438456
+          ],
+          [
+            2057.054148033328,
+            694.3955103352557
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": 1
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "localRegistration": {
+        "sourceHash": "81f528f8a4c0e4db5dedb7f3af8853df3eaec4aec0654ee48ce94a75009dc55a",
+        "renderInputHash": "81f528f8a4c0e4db5dedb7f3af8853df3eaec4aec0654ee48ce94a75009dc55a",
+        "transform": {
+          "scale": 1.032331801673418,
+          "leftPx": -458.0163202515413,
+          "topPx": -152.52614529538386
+        }
+      }
+    },
+    "S26": {
+      "triage": "D",
+      "primaryHorizonDescription": "第一排年例灯笼的上边",
+      "reviewNote": "保留节庆桥景，灯体与石栏不可混采，C25/C26 需联合。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            633
+          ],
+          [
+            480,
+            554
+          ],
+          [
+            960,
+            510
+          ],
+          [
+            1440,
+            549
+          ],
+          [
+            1920,
+            634
+          ]
+        ],
+        "halfBandPx": 19,
+        "luminanceSign": 1
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "inscriptionVisualStatus": "PASS"
+    },
+    "S27": {
+      "triage": "A",
+      "primaryHorizonDescription": "车轮钢缘与天空分界",
+      "reviewNote": "河茂铁路原创意象，接木刻已具备近期几何证据。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            658
+          ],
+          [
+            480,
+            545
+          ],
+          [
+            960,
+            508
+          ],
+          [
+            1440,
+            545
+          ],
+          [
+            1920,
+            658
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": -1
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "PASS",
+      "inscriptionVisualStatus": "PASS"
+    },
+    "S28": {
+      "triage": "A",
+      "primaryHorizonDescription": "木刻纸与第一色带边界",
+      "reviewNote": "避开装饰缝线与下层色带。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            658
+          ],
+          [
+            480,
+            545
+          ],
+          [
+            960,
+            507
+          ],
+          [
+            1440,
+            545
+          ],
+          [
+            1920,
+            657
+          ]
+        ],
+        "halfBandPx": 10,
+        "luminanceSign": -1
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "PASS",
+      "inscriptionVisualStatus": "PASS"
+    },
+    "S29": {
+      "triage": "C",
+      "primaryHorizonDescription": "南药器物最外层金属穹顶",
+      "reviewNote": "只跟轮廓，剔除下方的镜面反射。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            733
+          ],
+          [
+            480,
+            589
+          ],
+          [
+            960,
+            510
+          ],
+          [
+            1440,
+            586
+          ],
+          [
+            1920,
+            742
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": 0
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "PASS",
+      "inscriptionOverrides": {
+        "inscriptionLiftPx": 0
+      }
+    },
+    "S30": {
+      "triage": "I",
+      "primaryHorizonDescription": "前景山坡与天空交界",
+      "reviewNote": "塔体遮挡中心，准确层数、河岸位置待复核。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            804
+          ],
+          [
+            480,
+            672
+          ],
+          [
+            1440,
+            683
+          ],
+          [
+            1920,
+            806
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": -1
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "inscriptionOverrides": {
+        "inscriptionLiftPx": 100
+      },
+      "inscriptionVisualStatus": "FAIL"
+    },
+    "S31": {
+      "triage": "A",
+      "primaryHorizonDescription": "程序金色带最上方连续边缘",
+      "reviewNote": "区分上缘和其余多条流纹。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            662
+          ],
+          [
+            480,
+            547
+          ],
+          [
+            960,
+            508
+          ],
+          [
+            1440,
+            546
+          ],
+          [
+            1920,
+            662
+          ]
+        ],
+        "halfBandPx": 10,
+        "luminanceSign": 1
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "PASS",
+      "inscriptionVisualStatus": "PASS"
+    },
+    "S32": {
+      "triage": "C",
+      "primaryHorizonDescription": "湿沙与近水的颜色交界",
+      "reviewNote": "水线渐变，沙纹和浪缘容易竞争。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            734
+          ],
+          [
+            480,
+            601
+          ],
+          [
+            960,
+            555
+          ],
+          [
+            1440,
+            584
+          ],
+          [
+            1920,
+            717
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": 0
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED"
+    },
+    "S33": {
+      "triage": "D",
+      "primaryHorizonDescription": "滨水平台近景护栏顶边",
+      "reviewNote": "夜间近栏为实体边界，排除河岸建筑和反射。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            751
+          ],
+          [
+            480,
+            668
+          ],
+          [
+            960,
+            613
+          ],
+          [
+            1440,
+            674
+          ],
+          [
+            1920,
+            753
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": 0
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED"
+    },
+    "S34": {
+      "triage": "I",
+      "primaryHorizonDescription": "夜景滨水平台近栏边",
+      "reviewNote": "栏顶偏低且单侧斜出；铭文试抬高以避塔，但夜景前景与字位连续性仍待构图修正。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            875
+          ],
+          [
+            480,
+            855
+          ],
+          [
+            960,
+            923
+          ],
+          [
+            1440,
+            959
+          ],
+          [
+            1920,
+            951
+          ]
+        ],
+        "halfBandPx": 35,
+        "luminanceSign": 0
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "futureMotionRequirement": "河面反光和夜景微动，塔尖、塔身与前栏均稳定。",
+      "flowRequired": null,
+      "existingVideoReuseStatus": "CHECK_REUSE_OR_NEW",
+      "inscriptionOverrides": {
+        "inscriptionLiftPx": 360
+      },
+      "inscriptionVisualStatus": "FAIL"
+    },
+    "S35": {
+      "triage": "F",
+      "primaryHorizonDescription": "晨光云海中前景山脊",
+      "reviewNote": "独立修图候选建立宽幅林脊，保留黎明云海与云流空间。作为原创粤西山丘意象审查，具体化州取景仍待证。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            658
+          ],
+          [
+            240,
+            580
+          ],
+          [
+            480,
+            552
+          ],
+          [
+            720,
+            520
+          ],
+          [
+            960,
+            506
+          ],
+          [
+            1200,
+            516
+          ],
+          [
+            1440,
+            552
+          ],
+          [
+            1680,
+            590
+          ],
+          [
+            1920,
+            653
+          ]
+        ],
+        "halfBandPx": 21,
+        "luminanceSign": -1
+      },
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "futureMotionRequirement": "晨光和云海缓动，宽幅自然山脊不改变轮廓。",
+      "flowRequired": null,
+      "existingVideoReuseStatus": "CHECK_REUSE_OR_NEW",
+      "imageCandidate": {
+        "path": "film/public/shots_candidates/S35_static_v2_wooded_ridge.png",
+        "sha256": "77e1a268fc6f50305b01fc46686e4ce460f768e16206762cb3a21fa9a2d01263",
+        "tool": "Native ChatGPT Image edit",
+        "registrationTransform": {
+          "scale": 1.173,
+          "leftPx": -20.628000000000043,
+          "topPx": -26.11500000000001
+        }
+      }
+    },
+    "S36": {
+      "triage": "D",
+      "primaryHorizonDescription": "片尾滨水近栏",
+      "reviewNote": "同一处实景候选，排除后期扫光及水面反射。",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            751
+          ],
+          [
+            480,
+            668
+          ],
+          [
+            960,
+            613
+          ],
+          [
+            1440,
+            674
+          ],
+          [
+            1920,
+            753
+          ]
+        ],
+        "halfBandPx": 25,
+        "luminanceSign": 0
+      },
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED"
+    }
+  },
+  "cutVisualReviews": {
+    "S03>S04": {
+      "status": "PASS",
+      "note": "树冠换到河腰草岸，近景凸脊仍是主要锚点。"
+    },
+    "S08>S07": {
+      "status": "PASS",
+      "note": "瀑布岩面上缘与果园坡肩在同一视觉带，水流到林纹材质切换清楚。"
+    },
+    "S05>S09": {
+      "status": "PASS",
+      "note": "同尺度竹编容器由鲜果切干果，弧顶保持清楚，色温变化服务于工艺。"
+    },
+    "S29>S31": {
+      "status": "PASS",
+      "note": "金属穹顶到金色程序带的中心与尺度接近，视线落点连续。"
+    },
+    "S09>S11": {
+      "status": "FAIL",
+      "note": "宽篮沿切入边界不足的茶杯，两侧主轮廓消失。"
+    },
+    "S11>S15": {
+      "status": "FAIL",
+      "note": "杯口和多层环柜高度与尺度差异明显。"
+    },
+    "S13>S16": {
+      "status": "FAIL",
+      "note": "盘沿接木盘后被前景右手遮断，边界的辨识度直接降低。"
+    },
+    "S16>S21": {
+      "status": "FAIL",
+      "note": "手部断开的木盘不能接续完整竹簸箕上缘。"
+    },
+    "S19>S10": {
+      "status": "FAIL",
+      "note": "低弓高碗边切到尖向树林和塔尖，主体重心移位。"
+    },
+    "S10>S06": {
+      "status": "FAIL",
+      "note": "塔尖与堆叠林坡的主焦点切入单一蓝图弧线，环边未连续。"
+    },
+    "S12>S18": {
+      "status": "FAIL",
+      "note": "横贯栏柱及桥洞的复合结构切到水墨宽弧，主要边缘高度跳变。"
+    },
+    "S18>S14": {
+      "status": "FAIL",
+      "note": "水墨宽弧切到鼓楼的水平主檐和基座，缺少可感知的对应边。"
+    },
+    "S14>S17": {
+      "status": "FAIL",
+      "note": "水平城楼切入多层庙宇和偏低外护栏，轮廓落点改变。"
+    },
+    "S17>S30": {
+      "status": "FAIL",
+      "note": "偏低且近水平的石栏切到林坡塔体，主边缘明显下移或中断。"
+    },
+    "S30>S34": {
+      "status": "FAIL",
+      "note": "日景山脊塔切入低位斜栏和江边夜景，塔体相近但可见载体错位。"
+    },
+    "S34>S20": {
+      "status": "FAIL",
+      "note": "夜景近栏位置过低，切到居中的砖拱外轮廓。"
+    },
+    "S28>S23": {
+      "status": "FAIL",
+      "note": "程序宽弧接戏服尖角和窄饰边，两侧轮廓消失。"
+    },
+    "S25>S22": {
+      "status": "FAIL",
+      "note": "鼓边切到被人群及立柱打断的看台栏，圆弧显著性下降。"
+    },
+    "S22>S26": {
+      "status": "FAIL",
+      "note": "人群遮挡的看台护栏无法接到视觉显著的灯阵线。"
+    },
+    "S27>S24": {
+      "status": "FAIL",
+      "note": "宽弧轮沿切到桥拱独立小轮廓，两侧落点消失。"
+    },
+    "S24>S33": {
+      "status": "FAIL",
+      "note": "桥拱和夜色近栏高度及范围不一致。"
+    },
+    "S33>S35": {
+      "status": "FAIL",
+      "note": "下沉近栏换为中部林脊，视觉重心跳跃。"
+    },
+    "S35>S36": {
+      "status": "FAIL",
+      "note": "晨晖宽林脊切到片尾较低的两江近栏，主要边缘未接。"
+    }
+  }
+}

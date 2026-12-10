@@ -200,7 +200,7 @@ def pair_metrics(before, after):
     }
 
 
-def compare(before, after, neighborhoods, visual):
+def compare(before, after, neighborhoods, visual, *, require_drift=True):
     unknown = dict.fromkeys(("apexDeltaX", "apexDeltaY", "sagittaDelta", "curvatureDelta",
                             "commonCoverage", "pairwiseMAE", "pairwiseP95", "pairwiseMax", "nearCutDriftP95"))
     if before is None or after is None:
@@ -222,7 +222,7 @@ def compare(before, after, neighborhoods, visual):
         or delta["apexDeltaX"] > 12 or delta["apexDeltaY"] > 8 or delta["sagittaDelta"] > 12
         or (drift is not None and drift > DRIFT_P95_LIMIT)
     )
-    geometry = "FAIL" if bad else "PASS" if drift is not None else "MANUAL_REVIEW_REQUIRED"
+    geometry = "FAIL" if bad else "PASS" if drift is not None or not require_drift else "MANUAL_REVIEW_REQUIRED"
     final = "FAIL" if geometry == "FAIL" or visual == "FAIL" else geometry if visual == "PASS" else "MANUAL_REVIEW_REQUIRED"
     return out | {"geometryStatus": geometry, "finalStatus": final}
 

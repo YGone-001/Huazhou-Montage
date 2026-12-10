@@ -1,5 +1,29 @@
 # 生产状态
 
+## 分主题剪辑与静态母版验收
+
+2026-12-11，按导演意见将原来分散的五个美食镜头排成连续段落，山水、南药、古建非遗与现代城市也各自成段。正式构建与独立静态审阅使用同一重排时间轴。稳定镜头 ID、原始媒介映射、每镜时长、片头片尾及 720 帧总长保留。
+
+本地已建立 36 镜静态审阅图和配准台账，当前状态 `IMAGE_LOCK = PENDING_VERIFICATION`。本轮仅运行单帧渲染，完整静态审片、动态生产、音乐和发行均尚未启用。
+
+2026-12-11 复验结果：36/36 镜有真实 1920×1080 母版，零占位；单镜真实圆弧 `14` 通过 / `19` 待复核 / `3` 失败（`S02`、`S13`、`S19`）；35 处静态切点 `1` 通过 / `23` 失败 / `11` 待复核；构图 `10` 通过 / `26` 待复核；文化 `8` 通过 / `28` 待核验；铭文 `9` 通过 / `23` 待复核 / `4` 失败（`S03`、`S13`、`S30`、`S34`）。七项门禁仍为 `2/7`，`render` 被拒绝，`HUAZHOU-STATIC-VISUAL-MASTER.mp4` 未生成。详细逐镜数据见 `reports/static-visual-master/static-shot-qa.json` 与 `static-cut-qa.json`，总报告见 `reports/FULL-STORYBOARD-IMAGE-PRODUCTION-AND-STATIC-VISUAL-LOCK-FINAL-REPORT.md`。
+
+本轮用 Trae 内置浏览器的 Gemini 图像页实际生成 2 张 `S26` 年例灯阵候选（Nano Banana 3，`2720×1530` JPEG）。两张候选的灯笼顶缘弓高分别为 `102.5 px` 与 `189.7 px`，均未达到 `151.2 px` 基准，未进入正式母版。完整提示词、SHA-256、实测数据与网页端无法上传参考图的限制记录在 `reports/static-visual-master/S26-NANOBANANA-RECORD.md`。Google Flow 调用 `0` 次、积分 `0`。
+
+工程回归：`npm --prefix film run typecheck` 通过；交叉镜头 13 项、混合媒介 7/7、静态母版 5 项测试通过。
+
+
+在本地候选与历史动态素材齐备时，从仓库根目录执行以下步骤。
+
+```powershell
+python film/scripts/static_visual_master.py prepare
+python film/scripts/static_visual_master.py make-stills
+python film/scripts/static_visual_master.py make-boundary-titles
+python film/scripts/static_visual_master.py audit
+```
+
+`render` 子命令要求七项静态门禁同时通过，审片文件交付后由导演确认 `IMAGE_LOCK`。Google Flow 仍需批次实时报价和独立授权。
+
 ## V7 视觉预演与圆弧复验
 
 2026-12-10，Codex 接管工程与素材生产。当前仓库确有 `CrossShotHorizonQA` 可执行实现，配准自动分支统一采用源像素曲率除以目标曲率。预演 S02 使用已核验的 30 FPS MCI 文件，保留 24 FPS 原片及独立指纹。S29 如实登记为静帧。程序化资产版本号与源码 SHA-256 分开存储。
@@ -11,11 +35,9 @@ V7 自主制作并接入 S07 连续果园坡肩、S26 年例灯阵局部编辑�
 ```powershell
 python film/scripts/asset_registry.py --check
 npm --prefix film run test:cross-shot
-python film/scripts/cross_shot_horizon_qa.py film/out/HUAZHOU-DIRECTOR-ANIMATIC-V7.mp4 reports/cross-shot-qa/v7-cross-shot-metrics.json --semantics film/data/physical-horizons.json
-python film/scripts/review_animatic.py
 ```
 
-`physical-horizons.json` 绑定本轮真实输出指纹。重渲改变 MP4 字节时，须对该次渲染重新核对实际主边缘、源指纹与影片指纹，防止旧证据串用。
+V7 的 `physical-horizons.json` 和切点编号绑定 `16cea642f006db3f22dd4e44e79481d566853dfc` 的时间轴与真实输出指纹。V7 复验使用该提交的时间轴。重排后的切点使用独立静态台账。
 
 ## V6 专项交接核对
 

@@ -1,7 +1,7 @@
 {
   "title": "化州 · 一城万象",
   "englishTitle": "HUAZHOU — A WORLD WITHIN",
-  "status": "storyboard_locked_production_launched",
+  "status": "plan_a_category_edit_pending_visual_lock",
   "width": 1920,
   "height": 1080,
   "fps": 30,
@@ -58,34 +58,33 @@
   "acts": [
     {
       "act": "A",
+      "title": "山水生态",
       "frames": [
         32,
-        32
+        22,
+        18,
+        18,
+        8
       ]
     },
     {
       "act": "B",
+      "title": "化橘红与南药",
       "frames": [
-        22,
-        20,
         20,
         18,
         18,
-        18,
-        18,
-        18
+        16,
+        10,
+        8
       ]
     },
     {
       "act": "C",
+      "title": "化州风味",
       "frames": [
+        32,
         16,
-        16,
-        16,
-        16,
-        14,
-        14,
-        14,
         14,
         14,
         14
@@ -93,29 +92,36 @@
     },
     {
       "act": "D",
+      "title": "古建与非遗",
       "frames": [
-        12,
-        12,
-        12,
-        12,
+        18,
+        20,
+        16,
+        14,
+        16,
+        14,
         10,
         10,
+        14,
         10,
+        12,
+        12,
+        12,
         10
       ]
     },
     {
       "act": "E",
+      "title": "交通与新城",
       "frames": [
         10,
-        8,
-        8,
-        8,
-        10
+        12,
+        8
       ]
     },
     {
       "act": "F",
+      "title": "晨晖揭晓",
       "frames": [
         76
       ]

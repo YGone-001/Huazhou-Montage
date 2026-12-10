@@ -1,5 +1,9 @@
 # 素材与授权清单
 
+## 独立静态母版
+
+静态试配来源与处理见 [static-visual-master.json](../film/data/static-visual-master.json)，正式混合媒介来源继续登记在 [asset-registry.json](../film/data/asset-registry.json)。配准图、切帧证据和本轮未经正式验收的原生图片候选留本地。S13 保留手持勺淋油构图，S16 保留双手掰饼和椰丝，S19 保留注汤空间，S35 将尖峰改为宽的树冠山脊。四个候选均有原始 PNG、输入与输出 SHA-256、提示词及实测。历史动态源保留。S25 在原图上等比重取景。
+
 ## V7 审片素材与时间基
 
 | 正式镜头 | 实际入片资产 | 来源与当前验收 |
@@ -102,6 +106,8 @@
 - `film/public/videos_raw/PA_S19_action_motion.mp4`（`5ce87d82...d3ee`）：`S19` v1 失败候选（`f0_mae = 90.86` 偏离 `S17_v4_START.png`），保留本地审计，未进入 `Animatic V5`。
 - `film/public/shots_candidates/S25_v5_living_banquet.jpg`（`f456f7d5...7f8e`）：独立留存未来《化州烟火专题》。
 - `film/public/shots_candidates/S27_v2_railway_wheel.png`（`c9bc184b574096c192c5c231a388bf866ea18716f6582d0ea13a452ea0ccab08`）：ChatGPT Image 原创铁路车轮微距，作为河茂铁路的视觉意象。仅用于 V6 审片候选，C26 连续性仍 `FAIL`，C27 待完成专项验收。
+- `film/public/shots_candidates/S26_v4_lantern_arc.jpg`（`f766a5b6d95d77361eaa1aec792f6177f7df11ce11194720e3fd92da0d831a61`）：2026-12-11 Nano Banana 3 无参考文本生成，`2720×1530` JPEG，灯笼顶缘弓高 `102.5 px`，对基准弧 `MAE 11.1 px`，未进入正式母版。
+- `film/public/shots_candidates/S26_v5_lantern_arc.jpg`（`91e67667993d44b4c7e6465015b29010197f85b564dab9e1645bce363972eeab`）：同日 Nano Banana 3 第二张候选，`2720×1530` JPEG，弓高 `189.7 px`，对基准弧 `MAE 31.7 px`，未进入正式母版。两次生成的提示词、费用与工具限制见 `reports/static-visual-master/S26-NANOBANANA-RECORD.md`。
 
 ## 5. 工程代码、字体与许可证
 
