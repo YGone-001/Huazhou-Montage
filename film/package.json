@@ -20,6 +20,9 @@
     "animatic:v3:diag": "remotion render src/director-animatic.tsx DirectorAnimaticV3Diagnostic out/HUAZHOU-DIRECTOR-ANIMATIC-V3-DIAGNOSTIC.mp4 --codec=h264 --crf=18 --muted --concurrency=2 --timeout=180000",
     "animatic:v4": "remotion render src/director-animatic.tsx DirectorAnimaticV3 out/HUAZHOU-DIRECTOR-ANIMATIC-V4.mp4 --codec=h264 --crf=17 --muted --concurrency=2 --timeout=180000",
     "animatic:v5": "remotion render src/director-animatic.tsx DirectorAnimaticV3 out/HUAZHOU-DIRECTOR-ANIMATIC-V5.mp4 --codec=h264 --crf=17 --muted --concurrency=2 --timeout=180000",
+    "animatic:v7": "remotion render src/director-animatic.tsx DirectorAnimaticV3 out/HUAZHOU-DIRECTOR-ANIMATIC-V7.mp4 --codec=h264 --crf=17 --muted --concurrency=3 --timeout=180000",
+    "animatic:v7:no-text": "remotion render src/director-animatic.tsx PlanACleanStill1080 out/HUAZHOU-DIRECTOR-ANIMATIC-V7-NO-TEXT.mp4 --codec=h264 --crf=17 --muted --concurrency=2 --timeout=180000",
+    "test:cross-shot": "python scripts/test_cross_shot_horizon.py",
     "test:mixed-media": "python scripts/test_mixed_media.py",
     "still": "remotion still src/index.ts HorizonFilm"
   },

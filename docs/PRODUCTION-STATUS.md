@@ -1,5 +1,22 @@
 # 生产状态
 
+## V7 视觉预演与圆弧复验
+
+2026-12-10，Codex 接管工程与素材生产。当前仓库确有 `CrossShotHorizonQA` 可执行实现，配准自动分支统一采用源像素曲率除以目标曲率。预演 S02 使用已核验的 30 FPS MCI 文件，保留 24 FPS 原片及独立指纹。S29 如实登记为静帧。程序化资产版本号与源码 SHA-256 分开存储。
+
+V7 自主制作并接入 S07 连续果园坡肩、S26 年例灯阵局部编辑，保留 S27 河茂铁路钢轮意象及三段动态饮食动作。三个 MP4 为本地纯净版、诊断版和无字版，沿用锁定的 36 镜和 720 帧。逐帧复核定位 35/35 真实硬切。实体几何目前 1 处通过、3 处超标、31 处待复核，几何通过的 C27 仍待正常速度美术验收。地标与民俗形制继续独立核对，成片发行验收开放。
+
+从仓库根目录复验：
+
+```powershell
+python film/scripts/asset_registry.py --check
+npm --prefix film run test:cross-shot
+python film/scripts/cross_shot_horizon_qa.py film/out/HUAZHOU-DIRECTOR-ANIMATIC-V7.mp4 reports/cross-shot-qa/v7-cross-shot-metrics.json --semantics film/data/physical-horizons.json
+python film/scripts/review_animatic.py
+```
+
+`physical-horizons.json` 绑定本轮真实输出指纹。重渲改变 MP4 字节时，须对该次渲染重新核对实际主边缘、源指纹与影片指纹，防止旧证据串用。
+
 ## V6 专项交接核对
 
 2026-12-10 从 V5 源提交 `b0404de7da06e3556e6209c26de5b191315108c1` 重新解码原片，复现全部 35 处硬切。V5 的切帧审阅记录为 19 处明显失配及 16 处待核验。原专项报告已丢失，当前检出未恢复 `CrossShotHorizonQA` 及原先的 V6 工程候选。后续测量继续以真实主边缘和正常速度审片为验收依据。

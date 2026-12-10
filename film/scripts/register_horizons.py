@@ -28,6 +28,15 @@ APEX_Y_RANGE = [v * FH for v in CFG["apex"]["yRange"]]  # every apex height the 
 TARGET_A = CFG["apex"]["sagitta"] * FH / (FW / 2) ** 2      # curvature in output px
 MAX_SCALE = CFG["apex"].get("maxExtraScale", 1.7)
 TEXT_BOX = CFG["text"]["inkProbe"]                          # relative box above apex
+MAX_EDGE_MAE_PX = 10.0
+MAX_EDGE_RESIDUAL_PX = 24.0
+
+
+def curvature_scale(a_source, a_target=TARGET_A):
+    """Return source-to-canvas scale for coefficients expressed in pixel coordinates."""
+    if not (math.isfinite(a_source) and math.isfinite(a_target)) or min(a_source, a_target) <= 1e-7:
+        raise ValueError("A finite convex source and target curvature is required")
+    return a_source / a_target
 
 
 def column_edges(gray, rgb, k, min_y=0.12):
@@ -79,7 +88,7 @@ def fit_parabola(pts, iters=5):
 def solve_scale(W, H, x0, y0, a):
     """Total scale S (source px -> output px) and apex X in output."""
     cover = max(FW / W, FH / H)
-    s_curv = (a / TARGET_A)  # output curvature = a / S  -> want TARGET_A
+    s_curv = curvature_scale(a)
     ax = APEX_X
     need = [cover * 1.01]
     for yt in APEX_Y_RANGE:

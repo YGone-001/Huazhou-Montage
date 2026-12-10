@@ -36,6 +36,10 @@ export interface MediaAssetEntry {
   sourcePath: string | null;
   normalizedPath?: string | null;
   sourceHash: string | null;
+  renderInputHash?: string;
+  renderFps?: number;
+  renderTotalFrames?: number;
+  proceduralVersion?: string;
   actualFormat: string;
   width: number;
   height: number;
@@ -102,8 +106,11 @@ export function validateMediaAsset(entry: MediaAssetEntry): string[] {
   if (!entry.actualFormat || typeof entry.actualFormat !== 'string') {
     errors.push(`${prefix} actualFormat must be specified`);
   }
-  if (entry.sourcePath && entry.sourceHash !== null && !SHA256_RE.test(entry.sourceHash)) {
-    errors.push(`${prefix} sourceHash must be lowercase 64-char SHA-256 or null when missing`);
+  if (entry.sourcePath && (entry.sourceHash === null || !SHA256_RE.test(entry.sourceHash))) {
+    errors.push(`${prefix} sourceHash must be a lowercase SHA-256 for a declared source`);
+  }
+  if (entry.renderInputHash && !SHA256_RE.test(entry.renderInputHash)) {
+    errors.push(`${prefix} renderInputHash must be a lowercase SHA-256`);
   }
   if (entry.mediaType === 'still' && entry.sourcePath && !entry.registration && entry.visualStatus === 'PASS') {
     errors.push(`${prefix} PASS still asset must include registration metadata`);
@@ -117,12 +124,9 @@ export function validateMediaAsset(entry: MediaAssetEntry): string[] {
       if (!Number.isInteger(start) || !Number.isInteger(end) || start < 0 || end <= start) {
         errors.push(`${prefix} invalid validFrameRange [${start}, ${end}]`);
       }
-      if (
-        entry.totalFrames !== undefined &&
-        entry.totalFrames !== null &&
-        end > entry.totalFrames
-      ) {
-        errors.push(`${prefix} validFrameRange end (${end}) exceeds totalFrames (${entry.totalFrames})`);
+      const renderFrames = entry.renderTotalFrames ?? entry.totalFrames;
+      if (renderFrames !== undefined && renderFrames !== null && end > renderFrames) {
+        errors.push(`${prefix} validFrameRange end (${end}) exceeds render frame count (${renderFrames})`);
       }
     }
   }

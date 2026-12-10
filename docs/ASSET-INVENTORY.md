@@ -1,5 +1,17 @@
 # 素材与授权清单
 
+## V7 审片素材与时间基
+
+| 正式镜头 | 实际入片资产 | 来源与当前验收 |
+|---|---|---|
+| `S07` | `S07_v3_cinematic.png` | ChatGPT Image 编辑既有果园源图，取连续坡肩。真实园区背景有地方资料，AI 画面机位仍 `PENDING_VERIFICATION`。[茂名市政府园区资料](https://www.maoming.gov.cn/zlmm/yzmm/content/post_1641931.html) |
+| `S26` | `S26_v3_lantern_row.png` | ChatGPT Image 编辑既有年例夜景，保留石桥、人物、灯火和水面，调整第一排灯绳。场景为艺术重构，C25/C26 几何仍开放。[茂名市政府年例资料](https://www.maoming.gov.cn/zt/mmjxzlzgc/jcmm/content/post_113496.html) |
+| `S27` | `S27_v2_railway_wheel.png` | ChatGPT Image 生成钢轮微距作为河茂铁路意象。C27 实体几何通过，C26 及导演审片待确认。[河茂铁路项目资料](https://gdxk.southcn.com/mm/zdgcxmzl/content/post_748421.html) |
+| `S02` | `P03_MOTION` | 24 FPS 原片与 30 FPS MCI 派生文件分别登记内容指纹。实际合成 `[48,80)` 读取派生文件 `[6,38)`，本地派生文件不入 Git。 |
+| `S29` | `PA_S29` | 实际为静态 JPEG，由全局相机驱动。 |
+
+源文件、Remotion 实际输入和程序化版本分别记录于 `film/data/asset-registry.json`。候选与费用详档留本地 `reports/`。
+
 ## 1. 七镜头历史源图（`film/public/shots_raw/`）
 
 所有源图由用户提供（ChatGPT Image / Nano Banana 生成或定向修图），原始文件保持字节级完整（未作改名、删减或二次有损编码）。其中 `P02`、`P03`、`P04`、`P06`、`P07` 字节头为 JPEG（`JPEG-in-.png`），由 [asset_registry.py](../film/scripts/asset_registry.py) 无损解码转存至 `film/public/assets_normalized/`（Git 忽略）。本清单不授予对任何第三方商标或 AI 服务生成内容的通用再分发许可。[OpenAI Terms of Use](https://openai.com/policies/terms-of-use/)

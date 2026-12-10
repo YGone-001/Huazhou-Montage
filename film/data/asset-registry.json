@@ -252,7 +252,7 @@
         60
       ],
       "registration": {
-        "src": "videos_raw/P03_motion.mp4",
+        "src": "videos_derived/P03_motion_30fps_mci.mp4",
         "w": 1280,
         "h": 720,
         "apex": [
@@ -267,15 +267,18 @@
       "culturalStatus": "PASS",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "Veo 3.1 Lite 720p@24fps (190 frames); TemporalHorizonLock meanRawMae=2.58px, MotionStabilityAnalyzer PASS, qualified in HybridMediaPilot [6, 30) @ 30fps (arc MAE 3.50px)."
+      "notes": "Native Veo output 24 fps retained as source; Remotion uses the existing 30 fps MCI derivative. Approved render window uses 30 fps indices.",
+      "renderInputHash": "13efb7ac07da0567b4f54fd74b61c2fe5190985c42142efc3d7fe0479b9b72fc",
+      "renderFps": 30.0,
+      "renderTotalFrames": 60
     },
     {
       "shotId": "PROC_JIANJIANG",
       "title": "鉴江墨韵（程序化共享圆弧场景）",
       "mediaType": "procedural",
-      "sourcePath": null,
+      "sourcePath": "film/src/ProceduralHorizon.tsx",
       "normalizedPath": null,
-      "sourceHash": null,
+      "sourceHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
       "actualFormat": "PROCEDURAL_SVG",
       "width": 1920,
       "height": 1080,
@@ -290,7 +293,9 @@
       "culturalStatus": "PASS",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "Deterministic frame-driven SVG shared-horizon river reflection anchored to 47%/14% parabola."
+      "notes": "Deterministic frame-driven SVG shared-horizon river reflection anchored to 47%/14% parabola.",
+      "renderInputHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
+      "proceduralVersion": "jianjiang_v1"
     },
     {
       "shotId": "S02",
@@ -322,7 +327,8 @@
       "culturalStatus": "PENDING_VERIFICATION",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "Nano Banana 3 0-credit still; natural convex riverbank + distant hills; cultural reference verification pending."
+      "notes": "Nano Banana 3 0-credit still; natural convex riverbank + distant hills; cultural reference verification pending.",
+      "renderInputHash": "01db094137060328f4365b99580943d38999edd8e8d0c40dc70f64f2c1683850"
     },
     {
       "shotId": "S03",
@@ -354,7 +360,8 @@
       "culturalStatus": "PENDING_VERIFICATION",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "Nano Banana 3 0-credit still; SHA-256 bound edgeSamples forested ridge; on-site Shilongshan photo comparison pending."
+      "notes": "Nano Banana 3 0-credit still; SHA-256 bound edgeSamples forested ridge; on-site Shilongshan photo comparison pending.",
+      "renderInputHash": "a959100b9baabed61a6e29e08f76286deab80ad4888b751d296fa28f179d6f2f"
     },
     {
       "shotId": "S09",
@@ -386,7 +393,8 @@
       "culturalStatus": "PENDING_VERIFICATION",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "Nano Banana 3 0-credit still; Lab auto-PASS promenade balustrade arc; geographic aerial map comparison pending."
+      "notes": "Nano Banana 3 0-credit still; Lab auto-PASS promenade balustrade arc; geographic aerial map comparison pending.",
+      "renderInputHash": "0d95a8bfb96a90bc410941e37ed494c3702548caca78edea0015aae42cc8decf"
     },
     {
       "shotId": "S18",
@@ -418,7 +426,8 @@
       "culturalStatus": "PENDING_VERIFICATION",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "Nano Banana 3 v2; convex Zhuangyuan Bridge crest + uncropped Dacheng Hall roof; on-site temple photo comparison pending."
+      "notes": "Nano Banana 3 v2; convex Zhuangyuan Bridge crest + uncropped Dacheng Hall roof; on-site temple photo comparison pending.",
+      "renderInputHash": "443b17dab47685bc186fb28b9a66ff3da11dceba1249e6f48fa355293776eabc"
     },
     {
       "shotId": "S21",
@@ -450,7 +459,8 @@
       "culturalStatus": "PENDING_VERIFICATION",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "Nano Banana 3 0-credit still; convex viewing terrace + dragon boat teams; Hejiang field photo comparison pending."
+      "notes": "Nano Banana 3 0-credit still; convex viewing terrace + dragon boat teams; Hejiang field photo comparison pending.",
+      "renderInputHash": "eae1890c07afbf7388a069e782adf7d734b1544c985718cbad887dde9368ad17"
     },
     {
       "shotId": "S34",
@@ -482,7 +492,8 @@
       "culturalStatus": "PENDING_VERIFICATION",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "Nano Banana 3 v3; broad gentle convex riverfront balustrade + county-scale illuminated bridge; on-site reference comparison pending."
+      "notes": "Nano Banana 3 v3; broad gentle convex riverfront balustrade + county-scale illuminated bridge; on-site reference comparison pending.",
+      "renderInputHash": "441e1e0c8ef3b2517c26d4dad7c98d5125a79a8ae1bd636c176a5ab592e52d2a"
     },
     {
       "shotId": "P01_V2_ENV",
@@ -514,7 +525,8 @@
       "culturalStatus": "PASS",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "Preserves P01 Huajuhong fruits/basket arc (MAE=0.95px) with sunlit Lingnan orchard bokeh background; P01.png original untouched."
+      "notes": "Preserves P01 Huajuhong fruits/basket arc (MAE=0.95px) with sunlit Lingnan orchard bokeh background; P01.png original untouched.",
+      "renderInputHash": "f9300cc0e10dbc2bfe3c025863697a671c7bd974ba651ecd4ea93145ad03bed7"
     },
     {
       "shotId": "P02_V2_ENV",
@@ -546,7 +558,8 @@
       "culturalStatus": "PASS",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "Preserves P02 coconut-shred cross-section & crust arc (MAE=0.71px) with warm Lingnan pastry workshop bokeh background; P02.png original untouched."
+      "notes": "Preserves P02 coconut-shred cross-section & crust arc (MAE=0.71px) with warm Lingnan pastry workshop bokeh background; P02.png original untouched.",
+      "renderInputHash": "7175a3c9b518c0d66bad540888d7e1ec58dd7c52fbdde3a396fa754b9ece1f2d"
     },
     {
       "shotId": "P07_V2_ENV",
@@ -578,7 +591,8 @@
       "culturalStatus": "PENDING_VERIFICATION",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "Preserves P07 red table, dishes & single lower-center '王老古' carton cleanly below arc (MAE=0.96px) with western Guangdong courtyard lanterns; commercial compliance pending before public release."
+      "notes": "Preserves P07 red table, dishes & single lower-center '王老古' carton cleanly below arc (MAE=0.96px) with western Guangdong courtyard lanterns; commercial compliance pending before public release.",
+      "renderInputHash": "1bc1797549b5e5310072a1d091b1da1a35104011a04bb3012e66df0897987d71"
     },
     {
       "shotId": "S02_MOTION",
@@ -692,7 +706,7 @@
       "proceduralVariant": "xuegong_blueprint",
       "sourcePath": "film/src/ProceduralHorizon.tsx",
       "normalizedPath": null,
-      "sourceHash": "deterministic_procedural_xuegong_blueprint_v1",
+      "sourceHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
       "actualFormat": "SVG/TSX",
       "width": 1920,
       "height": 1080,
@@ -704,7 +718,9 @@
       "culturalStatus": "PASS",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "47%/14% 共享圆弧深蓝青花建筑线稿程序化研究（呼应《衡阳》蓝图媒介转场）。"
+      "notes": "47%/14% 共享圆弧深蓝青花建筑线稿程序化研究（呼应《衡阳》蓝图媒介转场）。",
+      "renderInputHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
+      "proceduralVersion": "deterministic_procedural_xuegong_blueprint_v1"
     },
     {
       "shotId": "PROC_BAIMEI_INK",
@@ -713,7 +729,7 @@
       "proceduralVariant": "baimei_ink",
       "sourcePath": "film/src/ProceduralHorizon.tsx",
       "normalizedPath": null,
-      "sourceHash": "deterministic_procedural_baimei_ink_v1",
+      "sourceHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
       "actualFormat": "SVG/TSX",
       "width": 1920,
       "height": 1080,
@@ -725,7 +741,9 @@
       "culturalStatus": "PASS",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "47%/14% 宣纸古墨书院石拱与梅影留白程序化场景。"
+      "notes": "47%/14% 宣纸古墨书院石拱与梅影留白程序化场景。",
+      "renderInputHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
+      "proceduralVersion": "deterministic_procedural_baimei_ink_v1"
     },
     {
       "shotId": "PROC_LINGNAN_WOODBLOCK",
@@ -734,7 +752,7 @@
       "proceduralVariant": "lingnan_woodblock",
       "sourcePath": "film/src/ProceduralHorizon.tsx",
       "normalizedPath": null,
-      "sourceHash": "deterministic_procedural_lingnan_woodblock_v1",
+      "sourceHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
       "actualFormat": "SVG/TSX",
       "width": 1920,
       "height": 1080,
@@ -746,7 +764,9 @@
       "culturalStatus": "PASS",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "47%/14% 素米宣纸套色木刻版画山海浪弧程序化场景。"
+      "notes": "47%/14% 素米宣纸套色木刻版画山海浪弧程序化场景。",
+      "renderInputHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
+      "proceduralVersion": "deterministic_procedural_lingnan_woodblock_v1"
     },
     {
       "shotId": "PROC_CITRUS_GOLD_FLOW",
@@ -755,7 +775,7 @@
       "proceduralVariant": "citrus_gold_flow",
       "sourcePath": "film/src/ProceduralHorizon.tsx",
       "normalizedPath": null,
-      "sourceHash": "deterministic_procedural_citrus_gold_flow_v1",
+      "sourceHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
       "actualFormat": "SVG/TSX",
       "width": 1920,
       "height": 1080,
@@ -767,7 +787,9 @@
       "culturalStatus": "PASS",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "47%/14% 纯黑底炽金流焰药香纹弧，冲刺高潮视觉张力。"
+      "notes": "47%/14% 纯黑底炽金流焰药香纹弧，冲刺高潮视觉张力。",
+      "renderInputHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
+      "proceduralVersion": "deterministic_procedural_citrus_gold_flow_v1"
     },
     {
       "shotId": "PROC_DAWN_REVEAL",
@@ -776,7 +798,7 @@
       "proceduralVariant": "dawn_reveal",
       "sourcePath": "film/src/ProceduralHorizon.tsx",
       "normalizedPath": null,
-      "sourceHash": "deterministic_procedural_dawn_reveal_v1",
+      "sourceHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
       "actualFormat": "SVG/TSX",
       "width": 1920,
       "height": 1080,
@@ -788,7 +810,9 @@
       "culturalStatus": "PASS",
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
-      "notes": "S35《这里是》片尾前破云日出氛围程序化研究，阶段 3 将由真实 Flow 视频升级。"
+      "notes": "S35《这里是》片尾前破云日出氛围程序化研究，阶段 3 将由真实 Flow 视频升级。",
+      "renderInputHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
+      "proceduralVersion": "deterministic_procedural_dawn_reveal_v1"
     },
     {
       "shotId": "PA_S13_ACTION",
@@ -1770,6 +1794,105 @@
       "geometryStatus": "PASS",
       "visualStatus": "PASS",
       "notes": "Veo 3.1 Lite 10cr; luminous golden dawn cloud flow across steady mountain ridge [114,214) covering 76f reveal; Lab dy=6.09px. rawSha256=ef0db44ecdf6 mciSha256=8fd9fa82e85a credits=10"
+    },
+    {
+      "shotId": "PA_S07_CINEMATIC",
+      "title": "广垦（茂名）国家热带农业公园",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/S07_v3_cinematic.png",
+      "normalizedPath": null,
+      "sourceHash": "10fd54d78d98fa50d11c099df82bec00e6185fa2f5e2778d0394139a025a7852",
+      "actualFormat": "PNG",
+      "width": 1672,
+      "height": 941,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "shots_raw/S07_v3_cinematic.png",
+        "w": 1672,
+        "h": 941,
+        "apex": [
+          831.26519,
+          439.79258
+        ],
+        "scale": 1.155561173,
+        "apexX": 960.0,
+        "ink": "dark",
+        "sourceHash": "10fd54d78d98fa50d11c099df82bec00e6185fa2f5e2778d0394139a025a7852"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PENDING_VERIFICATION",
+      "visualStatus": "PENDING_VERIFICATION",
+      "notes": "AI-generated cinematic reconstruction. Source registered; adjoining cut and release review pending.",
+      "renderInputHash": "10fd54d78d98fa50d11c099df82bec00e6185fa2f5e2778d0394139a025a7852"
+    },
+    {
+      "shotId": "PA_S27_RAIL_WHEEL",
+      "title": "化州站（雾感铁路桥轨弧）",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/S27_v2_railway_wheel.png",
+      "normalizedPath": null,
+      "sourceHash": "c9bc184b574096c192c5c231a388bf866ea18716f6582d0ea13a452ea0ccab08",
+      "actualFormat": "PNG",
+      "width": 1672,
+      "height": 941,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "shots_raw/S27_v2_railway_wheel.png",
+        "w": 1672,
+        "h": 941,
+        "apex": [
+          834.2157,
+          441.1486
+        ],
+        "scale": 1.151766163,
+        "apexX": 960.0,
+        "ink": "dark",
+        "sourceHash": "c9bc184b574096c192c5c231a388bf866ea18716f6582d0ea13a452ea0ccab08"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PENDING_VERIFICATION",
+      "visualStatus": "PENDING_VERIFICATION",
+      "notes": "AI-generated cinematic reconstruction. Source registered; adjoining cut and release review pending.",
+      "renderInputHash": "c9bc184b574096c192c5c231a388bf866ea18716f6582d0ea13a452ea0ccab08"
+    },
+    {
+      "shotId": "PA_S26_LANTERN_ROW",
+      "title": "化州年例（万家红灯拱桥夜色）",
+      "mediaType": "still",
+      "sourcePath": "film/public/shots_raw/S26_v3_lantern_row.png",
+      "normalizedPath": null,
+      "sourceHash": "245a190737028aaeff766618e9dfc0562dbe01112f8339529855ecbc78a12f71",
+      "actualFormat": "PNG",
+      "width": 1672,
+      "height": 941,
+      "fps": null,
+      "durationSec": null,
+      "totalFrames": null,
+      "validFrameRange": null,
+      "registration": {
+        "src": "shots_raw/S26_v3_lantern_row.png",
+        "w": 1672,
+        "h": 941,
+        "apex": [
+          831.3346192357503,
+          370.9901702091749
+        ],
+        "scale": 1.374,
+        "apexX": 960,
+        "ink": "light",
+        "sourceHash": "245a190737028aaeff766618e9dfc0562dbe01112f8339529855ecbc78a12f71"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PENDING_VERIFICATION",
+      "visualStatus": "PENDING_VERIFICATION",
+      "notes": "AI edit of approved Nianli lantern scene; revised practical lantern suspension. Country and physical continuity remain under review.",
+      "renderInputHash": "245a190737028aaeff766618e9dfc0562dbe01112f8339529855ecbc78a12f71"
     }
   ]
 }

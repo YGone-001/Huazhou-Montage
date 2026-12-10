@@ -1,0 +1,1511 @@
+{
+  "coordinateSpace": "1920x1080 registered frame before global camera",
+  "cleanVideoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f",
+  "visualReviews": {
+    "C01": "MANUAL_REVIEW_REQUIRED",
+    "C02": "MANUAL_REVIEW_REQUIRED",
+    "C03": "MANUAL_REVIEW_REQUIRED",
+    "C04": "MANUAL_REVIEW_REQUIRED",
+    "C05": "MANUAL_REVIEW_REQUIRED",
+    "C06": "MANUAL_REVIEW_REQUIRED",
+    "C07": "MANUAL_REVIEW_REQUIRED",
+    "C08": "MANUAL_REVIEW_REQUIRED",
+    "C09": "FAIL",
+    "C10": "FAIL",
+    "C11": "MANUAL_REVIEW_REQUIRED",
+    "C12": "MANUAL_REVIEW_REQUIRED",
+    "C13": "MANUAL_REVIEW_REQUIRED",
+    "C14": "MANUAL_REVIEW_REQUIRED",
+    "C15": "FAIL",
+    "C16": "FAIL",
+    "C17": "FAIL",
+    "C18": "FAIL",
+    "C19": "FAIL",
+    "C20": "FAIL",
+    "C21": "MANUAL_REVIEW_REQUIRED",
+    "C22": "MANUAL_REVIEW_REQUIRED",
+    "C23": "FAIL",
+    "C24": "FAIL",
+    "C25": "MANUAL_REVIEW_REQUIRED",
+    "C26": "MANUAL_REVIEW_REQUIRED",
+    "C27": "MANUAL_REVIEW_REQUIRED",
+    "C28": "MANUAL_REVIEW_REQUIRED",
+    "C29": "FAIL",
+    "C30": "FAIL",
+    "C31": "MANUAL_REVIEW_REQUIRED",
+    "C32": "MANUAL_REVIEW_REQUIRED",
+    "C33": "FAIL",
+    "C34": "FAIL",
+    "C35": "FAIL"
+  },
+  "shots": {
+    "S01": {
+      "primaryHorizonDescription": "两江露台护栏上沿，立柱和舟影排除",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "382319ae924d959c92b922486af93acc31f22e293a0b974d5bd33b303da4ed58",
+      "renderInputHash": "382319ae924d959c92b922486af93acc31f22e293a0b974d5bd33b303da4ed58",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S02": {
+      "primaryHorizonDescription": "钢锅朝向摄影机反侧的外沿",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "a069f8b2ee90c74dc3c28129705bf2daeff57831d85544ec3ee9bfc98601c00f",
+      "renderInputHash": "13efb7ac07da0567b4f54fd74b61c2fe5190985c42142efc3d7fe0479b9b72fc",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S03": {
+      "primaryHorizonDescription": "石龙山前景林冠与晨雾交界",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "e1f609cd3e091f9fe342f2415c43d1eec3bcffe96cc31b844014365fd3386097",
+      "renderInputHash": "a959100b9baabed61a6e29e08f76286deab80ad4888b751d296fa28f179d6f2f",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S04": {
+      "primaryHorizonDescription": "鉴江前草岸边缘与水天背景交界",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "a03b7ca314138f0b030e81760c766008ae910409d1e273bb5000d4fb24e81a15",
+      "renderInputHash": "a03b7ca314138f0b030e81760c766008ae910409d1e273bb5000d4fb24e81a15",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S05": {
+      "primaryHorizonDescription": "竹篮口远缘，翘起编丝为局部遮挡",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            70,
+            629
+          ],
+          [
+            350,
+            568
+          ],
+          [
+            650,
+            523
+          ],
+          [
+            960,
+            506
+          ],
+          [
+            1280,
+            522
+          ],
+          [
+            1560,
+            558
+          ],
+          [
+            1850,
+            634
+          ]
+        ],
+        "halfBandPx": 16,
+        "luminanceSign": -1
+      },
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "93f957c7e4788d744b6fa889d026de52628593696f5276c03929cf5f107729e4",
+      "renderInputHash": "f9300cc0e10dbc2bfe3c025863697a671c7bd974ba651ecd4ea93145ad03bed7",
+      "approvedFrameRange": [
+        134,
+        154
+      ],
+      "registrationEvidence": "Real cut-frame contact sheets and scoped search corridor",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S06": {
+      "primaryHorizonDescription": "蓝图最外侧亮线的上缘",
+      "physicalEdgeSource": "procedural rendered pixels",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            660
+          ],
+          [
+            240,
+            591
+          ],
+          [
+            480,
+            545
+          ],
+          [
+            720,
+            518
+          ],
+          [
+            960,
+            508
+          ],
+          [
+            1200,
+            518
+          ],
+          [
+            1440,
+            545
+          ],
+          [
+            1680,
+            591
+          ],
+          [
+            1920,
+            660
+          ]
+        ],
+        "halfBandPx": 8,
+        "luminanceSign": 1
+      },
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
+      "renderInputHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
+      "approvedFrameRange": [
+        154,
+        174
+      ],
+      "registrationEvidence": "Real cut-frame contact sheets and scoped search corridor",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S07": {
+      "primaryHorizonDescription": "主果园坡肩的树冠与薄雾交界",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            62.98,
+            628.02
+          ],
+          [
+            93.02,
+            619.93
+          ],
+          [
+            123.07,
+            611.84
+          ],
+          [
+            153.11,
+            604.91
+          ],
+          [
+            183.16,
+            597.97
+          ],
+          [
+            213.2,
+            592.2
+          ],
+          [
+            243.25,
+            586.42
+          ],
+          [
+            273.29,
+            579.48
+          ],
+          [
+            303.33,
+            573.71
+          ],
+          [
+            333.38,
+            566.77
+          ],
+          [
+            363.42,
+            562.15
+          ],
+          [
+            393.47,
+            557.53
+          ],
+          [
+            423.51,
+            550.6
+          ],
+          [
+            453.56,
+            543.66
+          ],
+          [
+            483.6,
+            540.2
+          ],
+          [
+            513.65,
+            536.73
+          ],
+          [
+            543.69,
+            530.95
+          ],
+          [
+            573.74,
+            527.48
+          ],
+          [
+            603.78,
+            524.02
+          ],
+          [
+            633.83,
+            521.71
+          ],
+          [
+            663.87,
+            519.4
+          ],
+          [
+            693.91,
+            517.08
+          ],
+          [
+            723.96,
+            514.77
+          ],
+          [
+            754.0,
+            512.46
+          ],
+          [
+            784.05,
+            510.15
+          ],
+          [
+            814.09,
+            510.15
+          ],
+          [
+            844.14,
+            509.0
+          ],
+          [
+            874.18,
+            507.84
+          ],
+          [
+            904.23,
+            507.84
+          ],
+          [
+            934.27,
+            506.68
+          ],
+          [
+            964.32,
+            505.53
+          ],
+          [
+            994.36,
+            505.53
+          ],
+          [
+            1024.4,
+            507.84
+          ],
+          [
+            1054.45,
+            510.15
+          ],
+          [
+            1084.49,
+            511.31
+          ],
+          [
+            1114.54,
+            513.62
+          ],
+          [
+            1144.58,
+            513.62
+          ],
+          [
+            1174.63,
+            514.77
+          ],
+          [
+            1204.67,
+            517.08
+          ],
+          [
+            1234.72,
+            520.55
+          ],
+          [
+            1264.76,
+            524.02
+          ],
+          [
+            1294.81,
+            528.64
+          ],
+          [
+            1324.85,
+            530.95
+          ],
+          [
+            1354.9,
+            534.42
+          ],
+          [
+            1384.94,
+            536.73
+          ],
+          [
+            1414.98,
+            539.04
+          ],
+          [
+            1445.03,
+            542.51
+          ],
+          [
+            1475.07,
+            547.13
+          ],
+          [
+            1505.12,
+            552.91
+          ],
+          [
+            1535.16,
+            558.68
+          ],
+          [
+            1565.21,
+            564.46
+          ],
+          [
+            1595.25,
+            567.93
+          ],
+          [
+            1625.3,
+            573.71
+          ],
+          [
+            1655.34,
+            580.64
+          ],
+          [
+            1685.39,
+            586.42
+          ],
+          [
+            1715.43,
+            594.51
+          ],
+          [
+            1745.48,
+            599.13
+          ],
+          [
+            1775.52,
+            603.75
+          ],
+          [
+            1805.56,
+            613.0
+          ],
+          [
+            1835.61,
+            619.93
+          ],
+          [
+            1865.65,
+            626.86
+          ]
+        ],
+        "halfBandPx": 13,
+        "luminanceSign": -1
+      },
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "10fd54d78d98fa50d11c099df82bec00e6185fa2f5e2778d0394139a025a7852",
+      "renderInputHash": "10fd54d78d98fa50d11c099df82bec00e6185fa2f5e2778d0394139a025a7852",
+      "approvedFrameRange": [
+        174,
+        192
+      ],
+      "registrationEvidence": "Real cut-frame contact sheets and scoped search corridor",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S08": {
+      "primaryHorizonDescription": "瀑布崖顶外缘；水帘局部遮挡",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            646
+          ],
+          [
+            240,
+            584
+          ],
+          [
+            480,
+            548
+          ],
+          [
+            720,
+            515
+          ],
+          [
+            960,
+            505
+          ],
+          [
+            1200,
+            514
+          ],
+          [
+            1440,
+            541
+          ],
+          [
+            1680,
+            577
+          ],
+          [
+            1920,
+            644
+          ]
+        ],
+        "halfBandPx": 29,
+        "luminanceSign": -1
+      },
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "b16e84c9aa2cab8c9811f99026d8121b512a88ad43120ccee68f05f4fd6b659a",
+      "renderInputHash": "b16e84c9aa2cab8c9811f99026d8121b512a88ad43120ccee68f05f4fd6b659a",
+      "approvedFrameRange": [
+        192,
+        210
+      ],
+      "registrationEvidence": "Real cut-frame contact sheets and scoped search corridor",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S09": {
+      "primaryHorizonDescription": "古法炭焙竹筛远沿",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "cbc903ef30b677c8fb71010dfc79237da3382d0dc97b7d5e63a2c683215c96d6",
+      "renderInputHash": "cbc903ef30b677c8fb71010dfc79237da3382d0dc97b7d5e63a2c683215c96d6",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S10": {
+      "primaryHorizonDescription": "宝山塔前的林坡外缘，塔身排除",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "e06eb6bbf61b6e3729c70f73227cb4e86513b54b698d5eea6a7d4f913b563906",
+      "renderInputHash": "e06eb6bbf61b6e3729c70f73227cb4e86513b54b698d5eea6a7d4f913b563906",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S11": {
+      "primaryHorizonDescription": "青瓷茶盏远侧口沿",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "e4f368f3beec3affc527b709779908fa1df88cb2fe377733b50bd67b569a3577",
+      "renderInputHash": "e4f368f3beec3affc527b709779908fa1df88cb2fe377733b50bd67b569a3577",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S12": {
+      "primaryHorizonDescription": "泮池桥近侧石栏桥身外缘，栏柱间断",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "d53af062aa580a5c8ab2772b8a8cc9925139b131236c979eb0197ad05c4c15d2",
+      "renderInputHash": "443b17dab47685bc186fb28b9a66ff3da11dceba1249e6f48fa355293776eabc",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S13": {
+      "primaryHorizonDescription": "瓷盘远沿，油汁和勺柄局部遮挡",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "2c40aec7cc72771cb64a8691183557c9fd0bfb0395ff97bc2ae04155cd04555d",
+      "renderInputHash": "2c40aec7cc72771cb64a8691183557c9fd0bfb0395ff97bc2ae04155cd04555d",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S14": {
+      "primaryHorizonDescription": "鼓楼主体前台基或相接连续前缘",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "e354d43fdfe54e258dba354477b0aac09142c9576850bf465842d4f76243a780",
+      "renderInputHash": "e354d43fdfe54e258dba354477b0aac09142c9576850bf465842d4f76243a780",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S15": {
+      "primaryHorizonDescription": "化橘红展台外槽顶边",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "f6f483aea0d82267c945296ba1309c50bd4d3307ebc30fee8b80ca2e9778cff5",
+      "renderInputHash": "f6f483aea0d82267c945296ba1309c50bd4d3307ebc30fee8b80ca2e9778cff5",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S16": {
+      "primaryHorizonDescription": "拖罗饼承载器物，手与撕开的饼皮排除",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "9ff84bbd36ca2bc74248988e461915e81f2d3381b7fe41f4d539f50017b49b79",
+      "renderInputHash": "9ff84bbd36ca2bc74248988e461915e81f2d3381b7fe41f4d539f50017b49b79",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S17": {
+      "primaryHorizonDescription": "寺院前沿，屋檐与背景林线另计",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "74be1f2fc2c4d0e44eb7ac793ebe21cca0f03b43c162c13c0d149a125e090b59",
+      "renderInputHash": "74be1f2fc2c4d0e44eb7ac793ebe21cca0f03b43c162c13c0d149a125e090b59",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S18": {
+      "primaryHorizonDescription": "水墨桥填色的最外缘",
+      "physicalEdgeSource": "procedural rendered pixels",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            659
+          ],
+          [
+            240,
+            593
+          ],
+          [
+            480,
+            546
+          ],
+          [
+            720,
+            517
+          ],
+          [
+            960,
+            508
+          ],
+          [
+            1200,
+            517
+          ],
+          [
+            1440,
+            546
+          ],
+          [
+            1680,
+            593
+          ],
+          [
+            1920,
+            659
+          ]
+        ],
+        "halfBandPx": 10,
+        "luminanceSign": -1
+      },
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
+      "renderInputHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
+      "approvedFrameRange": [
+        356,
+        370
+      ],
+      "registrationEvidence": "Real cut-frame contact sheets and scoped search corridor",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S19": {
+      "primaryHorizonDescription": "糖水碗反侧瓷边，手、勺和汤液排除",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "065b5df92b38d285dfbab62f1cdef66768da492f0016c27ac10711a2254e8a9d",
+      "renderInputHash": "065b5df92b38d285dfbab62f1cdef66768da492f0016c27ac10711a2254e8a9d",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S20": {
+      "primaryHorizonDescription": "柑村砖拱外肩界线",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "15e9e4a879434714f3d81c7a907c51cc9b1aaacedd83207e9a6e3dcec9e91501",
+      "renderInputHash": "15e9e4a879434714f3d81c7a907c51cc9b1aaacedd83207e9a6e3dcec9e91501",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S21": {
+      "primaryHorizonDescription": "簸箕盛器远缘",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "7823d0369ce90af0d81ba46789ece4251285a5a70ebaa52ab0b003cc992e8732",
+      "renderInputHash": "7823d0369ce90af0d81ba46789ece4251285a5a70ebaa52ab0b003cc992e8732",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S22": {
+      "primaryHorizonDescription": "观龙台护栏顶缘，观众为遮挡",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "2f55820858af294afb10a21dd4703435f471ab0eec85a079b5ef5332c00c9a00",
+      "renderInputHash": "2f55820858af294afb10a21dd4703435f471ab0eec85a079b5ef5332c00c9a00",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S23": {
+      "primaryHorizonDescription": "木偶冠外缘，独立绒球和地毯饰件另计",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "a48540f37696312d93c589508f67dfddd155b71a7b47ceff7a7ce5b1b6c1982d",
+      "renderInputHash": "a48540f37696312d93c589508f67dfddd155b71a7b47ceff7a7ce5b1b6c1982d",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S24": {
+      "primaryHorizonDescription": "鉴江大桥主拱外缘，横向桥面另计",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "89f2506e6bede83c2f98345adff7c11f8f63bef0a4a90044a614c3ec527b6539",
+      "renderInputHash": "89f2506e6bede83c2f98345adff7c11f8f63bef0a4a90044a614c3ec527b6539",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S25": {
+      "primaryHorizonDescription": "铜鼓远侧实体外沿，凸钉局部遮挡",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            664
+          ],
+          [
+            240,
+            596
+          ],
+          [
+            480,
+            551
+          ],
+          [
+            720,
+            514
+          ],
+          [
+            960,
+            504
+          ],
+          [
+            1200,
+            515
+          ],
+          [
+            1440,
+            551
+          ],
+          [
+            1680,
+            593
+          ],
+          [
+            1920,
+            660
+          ]
+        ],
+        "halfBandPx": 20,
+        "luminanceSign": 1
+      },
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "81f528f8a4c0e4db5dedb7f3af8853df3eaec4aec0654ee48ce94a75009dc55a",
+      "renderInputHash": "81f528f8a4c0e4db5dedb7f3af8853df3eaec4aec0654ee48ce94a75009dc55a",
+      "approvedFrameRange": [
+        448,
+        460
+      ],
+      "registrationEvidence": "Real cut-frame contact sheets and scoped search corridor",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S26": {
+      "primaryHorizonDescription": "第一排上方灯笼实发光外缘，桥栏另计",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            81.95456823346092,
+            617.7476635385704
+          ],
+          [
+            113.31333365369437,
+            607.9480493447473
+          ],
+          [
+            144.67209907392794,
+            611.8678950222766
+          ],
+          [
+            176.0308644941615,
+            603.0482422478359
+          ],
+          [
+            207.38962991439507,
+            592.2686666346306
+          ],
+          [
+            238.74839533462853,
+            584.4289752795722
+          ],
+          [
+            270.1071607548621,
+            579.5291681826608
+          ],
+          [
+            301.46592617509566,
+            573.6493996663669
+          ],
+          [
+            332.8246915953292,
+            569.7295539888378
+          ],
+          [
+            364.1834570155627,
+            565.8097083113086
+          ],
+          [
+            426.9009878560298,
+            552.0902484399564
+          ],
+          [
+            458.2597532762633,
+            547.1904413430449
+          ],
+          [
+            489.6185186964969,
+            544.250557084898
+          ],
+          [
+            520.9772841167305,
+            537.3908271492219
+          ],
+          [
+            552.336049536964,
+            534.450942891075
+          ],
+          [
+            583.6948149571975,
+            531.5110586329281
+          ],
+          [
+            615.053580377431,
+            528.5711743747812
+          ],
+          [
+            646.4123457976646,
+            525.6312901166343
+          ],
+          [
+            677.7711112178981,
+            521.7114444391051
+          ],
+          [
+            709.1298766381317,
+            518.7715601809582
+          ],
+          [
+            740.4886420583653,
+            515.8316759228113
+          ],
+          [
+            771.8474074785988,
+            513.8717530840468
+          ],
+          [
+            803.2061728988323,
+            512.8917916646644
+          ],
+          [
+            834.5649383190658,
+            511.91183024528215
+          ],
+          [
+            865.9237037392994,
+            508.97194598713526
+          ],
+          [
+            897.2824691595329,
+            507.991984567753
+          ],
+          [
+            928.6412345797664,
+            505.0521003096061
+          ],
+          [
+            960.0,
+            504.07213889022375
+          ],
+          [
+            991.3587654202336,
+            504.07213889022375
+          ],
+          [
+            1022.7175308404671,
+            506.03206172898837
+          ],
+          [
+            1054.0762962607007,
+            507.991984567753
+          ],
+          [
+            1085.4350616809343,
+            510.93186882589987
+          ],
+          [
+            1116.7938271011676,
+            511.91183024528215
+          ],
+          [
+            1148.1525925214012,
+            513.8717530840468
+          ],
+          [
+            1179.5113579416347,
+            516.8116373421936
+          ],
+          [
+            1210.8701233618683,
+            516.8116373421936
+          ],
+          [
+            1242.2288887821019,
+            519.7515216003405
+          ],
+          [
+            1273.5876542023354,
+            523.6713672778698
+          ],
+          [
+            1304.946419622569,
+            602.0682808284536
+          ],
+          [
+            1336.3051850428023,
+            537.3908271492219
+          ],
+          [
+            1367.6639504630361,
+            535.4309043104573
+          ],
+          [
+            1399.0227158832695,
+            538.3707885686042
+          ],
+          [
+            1430.381481303503,
+            542.2906342461334
+          ],
+          [
+            1461.7402467237366,
+            547.1904413430449
+          ],
+          [
+            1493.0990121439702,
+            553.0702098593387
+          ],
+          [
+            1524.4577775642038,
+            559.9299397950148
+          ],
+          [
+            1555.8165429844373,
+            566.7896697306909
+          ],
+          [
+            1587.175308404671,
+            569.7295539888378
+          ],
+          [
+            1618.5340738249042,
+            574.6293610857492
+          ],
+          [
+            1649.892839245138,
+            583.4490138601899
+          ],
+          [
+            1681.2516046653714,
+            587.3688595377191
+          ],
+          [
+            1712.610370085605,
+            593.2486280540129
+          ],
+          [
+            1743.9691355058385,
+            605.9881265059828
+          ],
+          [
+            1806.6866663463056,
+            610.8879336028942
+          ],
+          [
+            1838.045431766539,
+            614.8077792804235
+          ],
+          [
+            1869.4041971867728,
+            627.5472777323934
+          ]
+        ],
+        "halfBandPx": 16,
+        "luminanceSign": 1
+      },
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "245a190737028aaeff766618e9dfc0562dbe01112f8339529855ecbc78a12f71",
+      "renderInputHash": "245a190737028aaeff766618e9dfc0562dbe01112f8339529855ecbc78a12f71",
+      "approvedFrameRange": [
+        460,
+        470
+      ],
+      "registrationEvidence": "Real cut-frame contact sheets and scoped search corridor",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S27": {
+      "primaryHorizonDescription": "铁路钢轮外沿与天空的交界",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            62.53,
+            638.73
+          ],
+          [
+            92.47,
+            630.67
+          ],
+          [
+            122.42,
+            621.45
+          ],
+          [
+            152.36,
+            613.39
+          ],
+          [
+            182.31,
+            606.48
+          ],
+          [
+            212.26,
+            598.42
+          ],
+          [
+            242.2,
+            591.51
+          ],
+          [
+            272.15,
+            583.45
+          ],
+          [
+            302.09,
+            577.69
+          ],
+          [
+            332.04,
+            571.93
+          ],
+          [
+            361.98,
+            565.02
+          ],
+          [
+            391.93,
+            559.26
+          ],
+          [
+            421.88,
+            553.5
+          ],
+          [
+            451.82,
+            548.89
+          ],
+          [
+            481.77,
+            544.29
+          ],
+          [
+            511.71,
+            555.8
+          ],
+          [
+            541.66,
+            535.07
+          ],
+          [
+            571.61,
+            531.62
+          ],
+          [
+            601.55,
+            527.01
+          ],
+          [
+            631.5,
+            524.71
+          ],
+          [
+            661.44,
+            521.25
+          ],
+          [
+            691.39,
+            518.95
+          ],
+          [
+            721.34,
+            516.64
+          ],
+          [
+            751.28,
+            514.34
+          ],
+          [
+            781.23,
+            512.04
+          ],
+          [
+            811.17,
+            510.88
+          ],
+          [
+            841.12,
+            509.73
+          ],
+          [
+            871.07,
+            508.58
+          ],
+          [
+            901.01,
+            507.43
+          ],
+          [
+            930.96,
+            507.43
+          ],
+          [
+            960.9,
+            507.43
+          ],
+          [
+            990.85,
+            507.43
+          ],
+          [
+            1020.8,
+            507.43
+          ],
+          [
+            1050.74,
+            508.58
+          ],
+          [
+            1080.69,
+            509.73
+          ],
+          [
+            1110.63,
+            510.88
+          ],
+          [
+            1140.58,
+            513.19
+          ],
+          [
+            1170.52,
+            514.34
+          ],
+          [
+            1200.47,
+            516.64
+          ],
+          [
+            1230.42,
+            520.1
+          ],
+          [
+            1260.36,
+            522.4
+          ],
+          [
+            1290.31,
+            524.71
+          ],
+          [
+            1320.25,
+            529.31
+          ],
+          [
+            1350.2,
+            532.77
+          ],
+          [
+            1380.15,
+            537.37
+          ],
+          [
+            1410.09,
+            540.83
+          ],
+          [
+            1440.04,
+            545.44
+          ],
+          [
+            1469.98,
+            550.04
+          ],
+          [
+            1499.93,
+            555.8
+          ],
+          [
+            1529.88,
+            560.41
+          ],
+          [
+            1559.82,
+            567.32
+          ],
+          [
+            1589.77,
+            573.08
+          ],
+          [
+            1619.71,
+            578.84
+          ],
+          [
+            1649.66,
+            584.6
+          ],
+          [
+            1679.61,
+            591.51
+          ],
+          [
+            1709.55,
+            598.42
+          ],
+          [
+            1739.5,
+            606.48
+          ],
+          [
+            1769.44,
+            614.54
+          ],
+          [
+            1799.39,
+            622.61
+          ],
+          [
+            1829.34,
+            631.82
+          ],
+          [
+            1859.28,
+            639.88
+          ]
+        ],
+        "halfBandPx": 11,
+        "luminanceSign": -1
+      },
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "c9bc184b574096c192c5c231a388bf866ea18716f6582d0ea13a452ea0ccab08",
+      "renderInputHash": "c9bc184b574096c192c5c231a388bf866ea18716f6582d0ea13a452ea0ccab08",
+      "approvedFrameRange": [
+        470,
+        480
+      ],
+      "registrationEvidence": "Real cut-frame contact sheets and scoped search corridor",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S28": {
+      "primaryHorizonDescription": "木刻纸与第一色带的外轮廓",
+      "physicalEdgeSource": "procedural rendered pixels",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            659
+          ],
+          [
+            240,
+            593
+          ],
+          [
+            480,
+            546
+          ],
+          [
+            720,
+            517
+          ],
+          [
+            960,
+            508
+          ],
+          [
+            1200,
+            517
+          ],
+          [
+            1440,
+            546
+          ],
+          [
+            1680,
+            593
+          ],
+          [
+            1920,
+            659
+          ]
+        ],
+        "halfBandPx": 10,
+        "luminanceSign": -1
+      },
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
+      "renderInputHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
+      "approvedFrameRange": [
+        480,
+        490
+      ],
+      "registrationEvidence": "Real cut-frame contact sheets and scoped search corridor",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S29": {
+      "primaryHorizonDescription": "南药器物金属穹顶的外轮廓",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "2457ad5041395c492dad900dadbc2acfe43aee7662a457b0c271f5fcd28838a0",
+      "renderInputHash": "2457ad5041395c492dad900dadbc2acfe43aee7662a457b0c271f5fcd28838a0",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S30": {
+      "primaryHorizonDescription": "文光塔前宽幅山坡，塔体排除",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "eb4b35cad2e93d26a0585875b6adc1737aef736028a6e14f1fb1b227fdc181ae",
+      "renderInputHash": "eb4b35cad2e93d26a0585875b6adc1737aef736028a6e14f1fb1b227fdc181ae",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S31": {
+      "primaryHorizonDescription": "最上方连续金色实体渲染光带",
+      "physicalEdgeSource": "procedural rendered pixels",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0,
+            660
+          ],
+          [
+            240,
+            593
+          ],
+          [
+            480,
+            545
+          ],
+          [
+            720,
+            517
+          ],
+          [
+            960,
+            508
+          ],
+          [
+            1200,
+            517
+          ],
+          [
+            1440,
+            545
+          ],
+          [
+            1680,
+            593
+          ],
+          [
+            1920,
+            660
+          ]
+        ],
+        "halfBandPx": 8,
+        "luminanceSign": 1
+      },
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
+      "renderInputHash": "d7af4d41b3da9d4c4434d9c5356280df9a4c93c54b1e61e87fd29dfafab197a6",
+      "approvedFrameRange": [
+        510,
+        518
+      ],
+      "registrationEvidence": "Real cut-frame contact sheets and scoped search corridor",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S32": {
+      "primaryHorizonDescription": "沙洲中湿沙和近水交界",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "aff5b20f3fff92374ff7effc49b3b31046667b3cc13e56dc12d07c19d6b91634",
+      "renderInputHash": "aff5b20f3fff92374ff7effc49b3b31046667b3cc13e56dc12d07c19d6b91634",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S33": {
+      "primaryHorizonDescription": "近景滨水护栏顶边，远处建筑不参与",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "da993375f13b2cd2a375b5dd9f65753ca33db9c361246b65713f759bdb48e9b2",
+      "renderInputHash": "441e1e0c8ef3b2517c26d4dad7c98d5125a79a8ae1bd636c176a5ab592e52d2a",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S34": {
+      "primaryHorizonDescription": "夜景近景石护栏，塔与远岸不作取样",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "f24626d3f1b78868a618a11659a529982790ec6a538a8af2627618c65d91ee16",
+      "renderInputHash": "f24626d3f1b78868a618a11659a529982790ec6a538a8af2627618c65d91ee16",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S35": {
+      "primaryHorizonDescription": "晨晖前峰与云海相接的真实山脊",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "8fd9fa82e85a80edae972c2a42826c0ca7c6a6dcb026cdbce4492c35e68a522f",
+      "renderInputHash": "8fd9fa82e85a80edae972c2a42826c0ca7c6a6dcb026cdbce4492c35e68a522f",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    },
+    "S36": {
+      "primaryHorizonDescription": "片尾滨水护栏实际外缘，后期扫光排除",
+      "physicalEdgeSource": "actual rendered object boundary",
+      "edgeSearchRegion": null,
+      "visibilityCoverage": null,
+      "occlusionRegions": [],
+      "sourceHash": "da993375f13b2cd2a375b5dd9f65753ca33db9c361246b65713f759bdb48e9b2",
+      "renderInputHash": "441e1e0c8ef3b2517c26d4dad7c98d5125a79a8ae1bd636c176a5ab592e52d2a",
+      "approvedFrameRange": null,
+      "registrationEvidence": "Awaiting independent landmark and edge landmarks",
+      "videoHash": "48a78797c8391b0264f6654b7c5e56eafaa3c9d7f843942f52d8c8283b58c71f"
+    }
+  }
+}

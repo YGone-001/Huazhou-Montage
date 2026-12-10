@@ -7,7 +7,6 @@ from __future__ import annotations
 
 import hashlib
 import json
-import math
 import shutil
 import subprocess
 import sys
@@ -23,6 +22,7 @@ ROOT = FILM.parent
 sys.path.insert(0, str(FILM / "scripts"))
 
 import complex_horizon_detector as chd  # noqa: E402
+import register_horizons as rh  # noqa: E402
 import verify_real_edges as vre  # noqa: E402
 
 CFG = json.loads((FILM / "data" / "film.config.json").read_text(encoding="utf-8"))
@@ -93,17 +93,26 @@ def _font(size: int = 15) -> ImageFont.ImageFont:
 
 def solve_registration(rgb: np.ndarray, spec: dict[str, Any]) -> tuple[float, float, float]:
     h, w, _ = rgb.shape
-    cover = max(FW / float(w), FH / float(h))
+    # Allow half a source pixel on both sides for the full-coverage checks below.
+    cover = max(FW / (w - 1.0), FH / (h - 1.0))
     manual = spec.get("manualCenter")
     if manual:
         ax, ay, extra = float(manual[0]), float(manual[1]), float(manual[2])
-        scale = cover * extra
+        scale = max(cover, max(FW / float(w), FH / float(h)) * extra)
     else:
         det = chd.detect_arc_lab(rgb, crest_range=spec["crest"], sag_range=(0.06, 0.26), tilt_max_px=12)
+        if det.get("manualReviewRequired"):
+            raise ValueError(f"{spec.get('shotId', 'Source')}: unreliable physical edge, manual registration required")
         ax, ay = float(det["apex"][0]), float(det["apex"][1])
-        a_src = max(float(det["a"]), 1e-8)
-        s_curv = math.sqrt(TARGET_A / a_src)
-        scale = max(cover, min(cover * spec.get("maxExtra", 1.28), s_curv))
+        ideal = rh.curvature_scale(float(det["a"]), TARGET_A)
+        max_scale = cover * spec.get("maxExtra", 1.28)
+        anchored_cover = max(
+            APEX_X / (ax - 0.5), (FW - APEX_X) / (w - ax - 0.5),
+            APEX_Y / (ay - 0.5), (FH - APEX_Y) / (h - ay - 0.5),
+        )
+        if anchored_cover > max_scale:
+            raise ValueError(f"{spec.get('shotId', 'Source')}: coverage requires an incompatible crop")
+        scale = max(cover, anchored_cover, min(max_scale, ideal))
 
     # Strict cover invariant: guarantee ZERO border replication on all 4 edges
     ax_min = APEX_X / scale + 0.5
@@ -134,11 +143,11 @@ def main() -> None:
     for spec in STAGE2_SPECS:
         cand_p = CAND_DIR / spec["cand"]
         raw_p = RAW_DIR / spec["raw"]
-        shutil.copy2(cand_p, raw_p)
-
-        raw_bytes = raw_p.read_bytes()
+        raw_bytes = cand_p.read_bytes()
+        if raw_p.exists() and raw_p.read_bytes() != raw_bytes:
+            raise FileExistsError(f"Archive a versioned source instead of replacing {raw_p.name}")
         sha = hashlib.sha256(raw_bytes).hexdigest()
-        with Image.open(raw_p) as im:
+        with Image.open(cand_p) as im:
             rgb = np.asarray(im.convert("RGB"), dtype=np.uint8)
         h, w, _ = rgb.shape
         cover = max(FW / float(w), FH / float(h))
@@ -152,6 +161,12 @@ def main() -> None:
         mat = np.array([[scale, 0.0, left], [0.0, scale, top]], dtype=np.float64)
         out_arr = cv2.warpAffine(rgb, mat, (FW, FH), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REPLICATE)
         edge_chk = vre.measure_real_pixel_horizon(out_arr)
+        threshold_met = (
+            edge_chk["realEdgeMaePx"] <= rh.MAX_EDGE_MAE_PX
+            and edge_chk["realEdgeMaxPx"] <= rh.MAX_EDGE_RESIDUAL_PX
+        )
+        if not raw_p.exists():
+            shutil.copy2(cand_p, raw_p)
 
         if spec["flowStart"]:
             start_p = FLOW_DIR / f"{spec['assetId']}_START.png"
@@ -182,8 +197,8 @@ def main() -> None:
                 "sourceHash": sha,
             },
             "culturalStatus": "PENDING_VERIFICATION",
-            "geometryStatus": "PASS" if edge_chk["realEdgeMaePx"] <= 14.0 else "REVIEW",
-            "visualStatus": "PASS",
+            "geometryStatus": "PENDING_VERIFICATION" if threshold_met else "FAIL",
+            "visualStatus": "PENDING_VERIFICATION",
             "notes": f"Stage 2 0-cr Nano Banana 3; extraScale={round(scale/cover, 3)}x; realEdgeMAE={edge_chk['realEdgeMaePx']:.2f}px cov={edge_chk['visibleEdgeCoverage']:.2f}.",
         }
         if spec["assetId"] in reg_by_id:

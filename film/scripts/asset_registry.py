@@ -3,9 +3,11 @@
 
 from __future__ import annotations
 
+import argparse
 import datetime as dt
 import hashlib
 import json
+import re
 import subprocess
 from pathlib import Path
 from typing import Any
@@ -102,19 +104,49 @@ def validate_entry(entry: dict[str, Any]) -> list[str]:
             errors.append(f"[{sid}] {dim} must be > 0, got {val!r}")
     src = entry.get("sourcePath")
     sh = entry.get("sourceHash")
-    if src and sh is not None and (not isinstance(sh, str) or len(sh) != 64):
+    if src and (not isinstance(sh, str) or re.fullmatch(r"[0-9a-f]{64}", sh) is None):
         errors.append(f"[{sid}] invalid SHA-256 hash: {sh!r}")
+    render_hash = entry.get("renderInputHash")
+    if render_hash is not None and (not isinstance(render_hash, str) or re.fullmatch(r"[0-9a-f]{64}", render_hash) is None):
+        errors.append(f"[{sid}] invalid render input SHA-256")
     if mtype == "sequence" and not entry.get("framePattern"):
         errors.append(f"[{sid}] sequence entry missing framePattern")
     vrange = entry.get("validFrameRange")
     if vrange is not None:
         if not (isinstance(vrange, list) and len(vrange) == 2 and 0 <= vrange[0] < vrange[1]):
             errors.append(f"[{sid}] invalid validFrameRange: {vrange!r}")
-        elif entry.get("totalFrames") and vrange[1] > entry["totalFrames"]:
-            errors.append(f"[{sid}] validFrameRange {vrange} exceeds totalFrames {entry['totalFrames']}")
+        elif (total := entry.get("renderTotalFrames", entry.get("totalFrames"))) and vrange[1] > total:
+            errors.append(f"[{sid}] validFrameRange {vrange} exceeds render frame count {total}")
     reg = entry.get("registration")
     if reg and reg.get("sourceHash") and sh and reg["sourceHash"] != sh:
         errors.append(f"[{sid}] registration sourceHash mismatch with sourceHash")
+    return errors
+
+
+def check_registry(doc: dict[str, Any]) -> list[str]:
+    errors = []
+    known = set()
+    for asset in doc["assets"]:
+        errors.extend(validate_entry(asset))
+        sid = asset["shotId"]
+        if sid in known:
+            errors.append(f"[{sid}] duplicate asset ID")
+        known.add(sid)
+        source = asset.get("sourcePath")
+        reg = asset.get("registration")
+        render_hash = asset.get("renderInputHash")
+        for label, path, expected in (
+            ("source", ROOT / source if source else None, asset.get("sourceHash")),
+            ("render input", FILM / "public" / reg["src"] if reg else None, render_hash),
+        ):
+            if path is None or expected is None:
+                continue
+            if not path.is_file():
+                errors.append(f"[{sid}] missing {label}: {path.relative_to(ROOT)}")
+                continue
+            with path.open("rb") as stream:
+                if hashlib.file_digest(stream, "sha256").hexdigest() != expected:
+                    errors.append(f"[{sid}] {label} fingerprint mismatch")
     return errors
 
 
@@ -419,7 +451,23 @@ def build_registry(normalize_derived: bool = True) -> dict[str, Any]:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="Validate the current registry without writing files")
+    if parser.parse_args().check:
+        doc = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
+        errors = check_registry(doc)
+        if errors:
+            raise SystemExit("\n".join(errors))
+        print(f"Validated {len(doc['assets'])} asset entries and declared fingerprints")
+        return
+    existing = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))["assets"] if REGISTRY_PATH.exists() else []
     doc = build_registry(normalize_derived=True)
+    rebuilt = {asset["shotId"]:asset for asset in doc["assets"]}
+    for asset in existing:
+        new = rebuilt.get(asset["shotId"])
+        if new is None or (new.get("sourceHash") == asset.get("sourceHash") and not validate_entry(asset)):
+            rebuilt[asset["shotId"]] = asset
+    doc["assets"] = list(rebuilt.values())
     REGISTRY_PATH.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {REGISTRY_PATH.relative_to(ROOT)} with {len(doc['assets'])} validated entries.")
     for item in doc["assets"]:
