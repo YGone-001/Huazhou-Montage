@@ -1525,6 +1525,251 @@
       "geometryStatus": "REVIEW",
       "visualStatus": "PASS",
       "notes": "Stage 2 0-cr Nano Banana 3; extraScale=1.12x; realEdgeMAE=19.69px cov=1.00."
+    },
+    {
+      "shotId": "PA_S08_MOTION",
+      "title": "龙湾生态 · 银瀑流水动态",
+      "mediaType": "video",
+      "sourcePath": "film/public/videos_derived/PA_S08_longwan_motion_30fps_mci.mp4",
+      "normalizedPath": null,
+      "sourceHash": "b16e84c9aa2cab8c9811f99026d8121b512a88ad43120ccee68f05f4fd6b659a",
+      "actualFormat": "H264/MP4_30FPS_MCI",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "durationSec": 7.866,
+      "totalFrames": 236,
+      "validFrameRange": [
+        24,
+        72
+      ],
+      "registration": {
+        "src": "videos_derived/PA_S08_longwan_motion_30fps_mci.mp4",
+        "w": 1280,
+        "h": 720,
+        "apex": [
+          640.0,
+          338.4
+        ],
+        "scale": 1.5,
+        "apexX": 960.0,
+        "ink": "dark",
+        "sourceHash": "b16e84c9aa2cab8c9811f99026d8121b512a88ad43120ccee68f05f4fd6b659a"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Veo 3.1 Lite 10cr; waterfall cascading along locked rock crest; [24,72) selected (dup=0, bgFlow=0.0017). rawSha256=e84e6ebd8269 mciSha256=b16e84c9aa2c credits=10"
+    },
+    {
+      "shotId": "PA_S09_MOTION",
+      "title": "化橘红古法七爪 · 炭焙微烟动态",
+      "mediaType": "video",
+      "sourcePath": "film/public/videos_derived/PA_S09_pomelo_motion_30fps_mci.mp4",
+      "normalizedPath": null,
+      "sourceHash": "cbc903ef30b677c8fb71010dfc79237da3382d0dc97b7d5e63a2c683215c96d6",
+      "actualFormat": "H264/MP4_30FPS_MCI",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "durationSec": 7.866,
+      "totalFrames": 236,
+      "validFrameRange": [
+        64,
+        120
+      ],
+      "registration": {
+        "src": "videos_derived/PA_S09_pomelo_motion_30fps_mci.mp4",
+        "w": 1280,
+        "h": 720,
+        "apex": [
+          640.0,
+          338.4
+        ],
+        "scale": 1.5,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "cbc903ef30b677c8fb71010dfc79237da3382d0dc97b7d5e63a2c683215c96d6"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Veo 3.1 Lite 10cr; subtle charcoal-roast aroma wisps above crisp basket rim; stab30=PASS Lab MAE=1.69px dy=3.69px. rawSha256=c12af05121f1 mciSha256=cbc903ef30b6 credits=10"
+    },
+    {
+      "shotId": "PA_S13_MOTION",
+      "title": "化州香油鸡 · 浇油动态",
+      "mediaType": "video",
+      "sourcePath": "film/public/videos_derived/PA_S13_action_motion_30fps_mci.mp4",
+      "normalizedPath": null,
+      "sourceHash": "2c40aec7cc72771cb64a8691183557c9fd0bfb0395ff97bc2ae04155cd04555d",
+      "actualFormat": "H264/MP4_30FPS_MCI",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "durationSec": 7.8667,
+      "totalFrames": 236,
+      "validFrameRange": [
+        50,
+        90
+      ],
+      "registration": {
+        "src": "videos_derived/PA_S13_action_motion_30fps_mci.mp4",
+        "w": 1280,
+        "h": 720,
+        "apex": [
+          640.0,
+          338.4
+        ],
+        "scale": 1.5,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "2c40aec7cc72771cb64a8691183557c9fd0bfb0395ff97bc2ae04155cd04555d"
+      },
+      "culturalStatus": "PASS",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Veo 3.1 Lite 10cr; natural golden fragrant-oil pour onto chopped Huazhou chicken; locked platter Lab dy=2.58px. rawSha256=6bb2568e6648 mciSha256=2c40aec7cc72 credits=10"
+    },
+    {
+      "shotId": "PA_S16_MOTION",
+      "title": "化州拖罗饼 · 手掰动态",
+      "mediaType": "video",
+      "sourcePath": "film/public/videos_derived/PA_S16_action_motion_30fps_mci.mp4",
+      "normalizedPath": null,
+      "sourceHash": "9ff84bbd36ca2bc74248988e461915e81f2d3381b7fe41f4d539f50017b49b79",
+      "actualFormat": "H264/MP4_30FPS_MCI",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "durationSec": 7.8667,
+      "totalFrames": 236,
+      "validFrameRange": [
+        64,
+        108
+      ],
+      "registration": {
+        "src": "videos_derived/PA_S16_action_motion_30fps_mci.mp4",
+        "w": 1280,
+        "h": 720,
+        "apex": [
+          640.0,
+          338.4
+        ],
+        "scale": 1.5,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "9ff84bbd36ca2bc74248988e461915e81f2d3381b7fe41f4d539f50017b49b79"
+      },
+      "culturalStatus": "PASS",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Veo 3.1 Lite 10cr; artisan hand gently breaking pre-cut coconut pastry slice [64,108) with stable main pie horizon. rawSha256=dd9317b52d7f mciSha256=9ff84bbd36ca credits=10"
+    },
+    {
+      "shotId": "PA_S19_MOTION",
+      "title": "化州糖水 · 勺浇动态（v2 首帧校准重制）",
+      "mediaType": "video",
+      "sourcePath": "film/public/videos_derived/PA_S19_action_motion_v2_30fps_mci.mp4",
+      "normalizedPath": null,
+      "sourceHash": "065b5df92b38d285dfbab62f1cdef66768da492f0016c27ac10711a2254e8a9d",
+      "actualFormat": "H264/MP4_30FPS_MCI",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "durationSec": 7.8667,
+      "totalFrames": 236,
+      "validFrameRange": [
+        50,
+        95
+      ],
+      "registration": {
+        "src": "videos_derived/PA_S19_action_motion_v2_30fps_mci.mp4",
+        "w": 1280,
+        "h": 720,
+        "apex": [
+          640.0,
+          338.4
+        ],
+        "scale": 1.5,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "065b5df92b38d285dfbab62f1cdef66768da492f0016c27ac10711a2254e8a9d"
+      },
+      "culturalStatus": "PASS",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Veo 3.1 Lite retry v2 (10cr v1 discarded f0_mae=90.86 + 10cr v2 pass f0_mae=3.94); smooth left-hand coconut-milk pour [50,95). rawSha256=777439da1b9d mciSha256=065b5df92b38 credits=20"
+    },
+    {
+      "shotId": "PA_S34_MOTION",
+      "title": "文光塔 · 千秋夜月动态",
+      "mediaType": "video",
+      "sourcePath": "film/public/videos_derived/PA_S34_wenguang_night_motion_30fps_mci.mp4",
+      "normalizedPath": null,
+      "sourceHash": "f24626d3f1b78868a618a11659a529982790ec6a538a8af2627618c65d91ee16",
+      "actualFormat": "H264/MP4_30FPS_MCI",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "durationSec": 7.866,
+      "totalFrames": 236,
+      "validFrameRange": [
+        96,
+        126
+      ],
+      "registration": {
+        "src": "videos_derived/PA_S34_wenguang_night_motion_30fps_mci.mp4",
+        "w": 1280,
+        "h": 720,
+        "apex": [
+          640.0,
+          338.4
+        ],
+        "scale": 1.5,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "f24626d3f1b78868a618a11659a529982790ec6a538a8af2627618c65d91ee16"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Veo 3.1 Lite 10cr; calm river reflections below illuminated Wenguang Pagoda; f0_mae=3.72 dup=0 bgFlow=0.0036. rawSha256=ae7abcf37661 mciSha256=f24626d3f1b7 credits=10"
+    },
+    {
+      "shotId": "PA_S35_MOTION",
+      "title": "破云晨晖山脊 · 云海日出动态",
+      "mediaType": "video",
+      "sourcePath": "film/public/videos_derived/PA_S35_dawn_clouds_motion_30fps_mci.mp4",
+      "normalizedPath": null,
+      "sourceHash": "8fd9fa82e85a80edae972c2a42826c0ca7c6a6dcb026cdbce4492c35e68a522f",
+      "actualFormat": "H264/MP4_30FPS_MCI",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "durationSec": 7.866,
+      "totalFrames": 236,
+      "validFrameRange": [
+        114,
+        214
+      ],
+      "registration": {
+        "src": "videos_derived/PA_S35_dawn_clouds_motion_30fps_mci.mp4",
+        "w": 1280,
+        "h": 720,
+        "apex": [
+          640.0,
+          338.4
+        ],
+        "scale": 1.5,
+        "apexX": 960.0,
+        "ink": "light",
+        "sourceHash": "8fd9fa82e85a80edae972c2a42826c0ca7c6a6dcb026cdbce4492c35e68a522f"
+      },
+      "culturalStatus": "PENDING_VERIFICATION",
+      "geometryStatus": "PASS",
+      "visualStatus": "PASS",
+      "notes": "Veo 3.1 Lite 10cr; luminous golden dawn cloud flow across steady mountain ridge [114,214) covering 76f reveal; Lab dy=6.09px. rawSha256=ef0db44ecdf6 mciSha256=8fd9fa82e85a credits=10"
     }
   ]
 }
