@@ -110,6 +110,7 @@ for act in cfg["acts"]:
             "inscriptionZh": s.get("inscriptionZh"),
             "inscriptionEn": s.get("inscriptionEn"),
             "inscriptionRole": s.get("inscriptionRole", "body"),
+            "inscriptionLiftPx": s.get("inscriptionLiftPx", 0),
         }
         timeline["shots"].append(slot)
         timeline["allShots"].append(slot)

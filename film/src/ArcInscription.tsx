@@ -100,6 +100,7 @@ export const ArcInscription: React.FC<ArcInscriptionProps> = ({
 
   const role: InscriptionRole = slot.inscriptionRole ?? (slot.role === 'open' ? 'opening' : slot.role === 'end' ? 'finale' : 'body');
   const layout = ROLE_LAYOUTS[role];
+  const extraLift = slot.inscriptionLiftPx ?? 0;
 
   const dur = Math.max(slot.to - slot.from, 1);
   let opacity = 1;
@@ -122,8 +123,8 @@ export const ArcInscription: React.FC<ArcInscriptionProps> = ({
   const sagittaPx = config.apex.sagitta * H;
   const coeff = sagittaPx / (W / 2) ** 2 / Math.max(zoom, 0.5);
 
-  const zhPath = buildParallelArcPath(apexX, apexY, coeff, layout.zhOffset);
-  const enPath = buildParallelArcPath(apexX, apexY, coeff, layout.enOffset);
+  const zhPath = buildParallelArcPath(apexX, apexY, coeff, layout.zhOffset + extraLift);
+  const enPath = buildParallelArcPath(apexX, apexY, coeff, layout.enOffset + extraLift);
   const zhPathId = `arc-zh-${uid}`;
   const enPathId = `arc-en-${uid}`;
   const shadowId = `arc-shadow-${uid}`;

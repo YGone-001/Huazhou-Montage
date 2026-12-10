@@ -47,6 +47,7 @@ export type ShotSlot = {
   inscriptionZh?: string;
   inscriptionEn?: string;
   inscriptionRole?: 'opening' | 'body' | 'reveal' | 'finale';
+  inscriptionLiftPx?: number;
 };
 
 export type TextBeat = {

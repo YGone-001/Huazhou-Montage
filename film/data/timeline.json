@@ -40,7 +40,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州清汤牛杂 · 鲜浓金汤",
    "inscriptionEn": "HUAZHOU BEEF OFFAL · CLEAR GOLDEN BROTH",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S03",
@@ -73,7 +74,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "石龙山 · 晨雾云起",
    "inscriptionEn": "SHILONG MOUNTAIN · MORNING MIST",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S04",
@@ -88,7 +90,7 @@
    "proceduralVariant": null,
    "assetId": "S02_MOTION",
    "assetStatus": "PENDING_VERIFICATION",
-   "ink": "dark",
+   "ink": "light",
    "skyHex": "#9EB5C8",
    "subjectHex": "#2B4A2D",
    "arcCarrier": "鉴江清晨青绿草岸与流水线",
@@ -106,7 +108,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "鉴江 · 碧水长岸",
    "inscriptionEn": "JIANJIANG RIVER · EMERALD SHORE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S05",
@@ -139,7 +142,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化橘红 · 晨露金绒",
    "inscriptionEn": "HUAZHOU POMELO · GOLDEN VELVET",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S06",
@@ -172,7 +176,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州学宫 · 棂星蓝图",
    "inscriptionEn": "HUAZHOU CONFUCIAN TEMPLE · BLUEPRINT",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S07",
@@ -185,8 +190,8 @@
    "catalogRef": "10. 广垦（茂名）国家热带农业公园",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S07",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#98C1DB",
    "subjectHex": "#2C6B35",
@@ -205,7 +210,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "热带农业公园 · 翠浪绿坡",
    "inscriptionEn": "TROPICAL AGRO PARK · EMERALD HILLS",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S08",
@@ -218,8 +224,8 @@
    "catalogRef": "34. 龙湾生态旅游区",
    "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S08",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#A3B5BC",
    "subjectHex": "#39484B",
@@ -238,7 +244,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "龙湾生态 · 银瀑石崖",
    "inscriptionEn": "LONGWAN CASCADE · SILVER CLIFF",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S09",
@@ -251,8 +258,8 @@
    "catalogRef": "12. 化橘红中药文化",
    "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S09",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#0E0D0C",
    "subjectHex": "#5D3E24",
@@ -271,7 +278,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化橘红炮制 · 古法七爪",
    "inscriptionEn": "CITRUS CRAFT · ANCIENT ROASTING",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S10",
@@ -284,8 +292,8 @@
    "catalogRef": "31. 宝山公园及宝山塔",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S10",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#A4C6DE",
    "subjectHex": "#2C4F32",
@@ -304,7 +312,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "宝山塔 · 翠峰古塔",
    "inscriptionEn": "BAOSHAN PAGODA · VERDANT PEAK",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 150
   },
   {
    "id": "S11",
@@ -317,8 +326,8 @@
    "catalogRef": "28. 化州橘红品",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S11",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#EAE2D0",
    "subjectHex": "#6B8B7C",
@@ -337,7 +346,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "橘红茶 · 青瓷琥珀",
    "inscriptionEn": "JUHONG TEA · CELADON AMBER",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S12",
@@ -370,7 +380,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州学宫 · 泮池状元桥",
    "inscriptionEn": "CONFUCIAN TEMPLE · SCHOLAR BRIDGE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S13",
@@ -381,14 +392,14 @@
    "frames": 16,
    "title": "化州香油鸡 · 金皮油光",
    "catalogRef": "4. 化州香油鸡",
-   "mediaType": "still",
+   "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": "P04",
+   "assetId": "PA_S13_ACTION",
    "assetStatus": "PASS",
    "ink": "light",
-   "skyHex": "#14110E",
+   "skyHex": "#4C504A",
    "subjectHex": "#BA8838",
-   "arcCarrier": "暗调瓷盘远沿与金黄油润香油鸡",
+   "arcCarrier": "白瓷长盘远沿与浇淋蒜蓉香油鸡",
    "batch": null,
    "compositionCategory": null,
    "backgroundType": null,
@@ -403,7 +414,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州香油鸡 · 金皮油光",
    "inscriptionEn": "FRAGRANT-OIL CHICKEN · GOLDEN GLAZE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 145
   },
   {
    "id": "S14",
@@ -416,8 +428,8 @@
    "catalogRef": "14. 化州鼓楼",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S14",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#B6CBE0",
    "subjectHex": "#52463E",
@@ -436,7 +448,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州鼓楼 · 飞檐青空",
    "inscriptionEn": "HUAZHOU DRUM TOWER · ANCIENT EAVES",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 345
   },
   {
    "id": "S15",
@@ -449,8 +462,8 @@
    "catalogRef": "13. 中国化橘红博览馆",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S15",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#121E2D",
    "subjectHex": "#7A5B3A",
@@ -469,7 +482,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "中国化橘红博览馆 · 南药典藏",
    "inscriptionEn": "JUHONG MUSEUM · HERBAL HERITAGE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S16",
@@ -480,14 +494,14 @@
    "frames": 14,
    "title": "化州拖罗饼 · 酥皮椰丝",
    "catalogRef": "2. 化州拖罗饼",
-   "mediaType": "still",
+   "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": "P02_V2_ENV",
+   "assetId": "PA_S16_ACTION",
    "assetStatus": "PASS",
    "ink": "light",
-   "skyHex": "#261E18",
+   "skyHex": "#3A3128",
    "subjectHex": "#B67C39",
-   "arcCarrier": "暗暖背景拖罗饼金黄酥皮顶缘",
+   "arcCarrier": "油纸木案拖罗饼弧缘与手工拉分酥皮切块",
    "batch": null,
    "compositionCategory": null,
    "backgroundType": null,
@@ -502,7 +516,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州拖罗饼 · 酥皮椰丝",
    "inscriptionEn": "TUOLUO PASTRY · FLAKY COCONUT",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 45
   },
   {
    "id": "S17",
@@ -511,16 +526,16 @@
    "from": 342,
    "to": 356,
    "frames": 14,
-   "title": "南山寺 · 岭南黛瓦",
+   "title": "南山寺 · 飞檐金瓦",
    "catalogRef": "32. 南山寺",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S17",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#BCCAD6",
-   "subjectHex": "#42464B",
-   "arcCarrier": "古刹青灰色筒瓦屋脊连绵拱弧",
+   "subjectHex": "#8F422E",
+   "arcCarrier": "尖岗岭红墙黄瓦重檐殿脊拱弧",
    "batch": "Stage2-BatchA",
    "compositionCategory": null,
    "backgroundType": null,
@@ -529,13 +544,14 @@
    "visualComplexity": null,
    "locality": "化州",
    "culturalName": "南山寺",
-   "captionText": "南山寺 · 岭南黛瓦",
+   "captionText": "南山寺 · 飞檐金瓦",
    "captionVisibility": "always",
    "captionTiming": null,
    "captionStyle": "styleA",
-   "inscriptionZh": "南山寺 · 岭南黛瓦",
-   "inscriptionEn": "NANSHAN TEMPLE · LINGNAN TILES",
-   "inscriptionRole": "body"
+   "inscriptionZh": "南山寺 · 飞檐金瓦",
+   "inscriptionEn": "NANSHAN TEMPLE · GOLDEN EAVES",
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 155
   },
   {
    "id": "S18",
@@ -568,7 +584,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "白梅书院 · 水墨文脉",
    "inscriptionEn": "BAIMEI ACADEMY · INK ARCHIVE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S19",
@@ -579,14 +596,14 @@
    "frames": 14,
    "title": "化州糖水 · 素盏温润",
    "catalogRef": "5. 化州糖水",
-   "mediaType": "still",
+   "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": "P05",
+   "assetId": "PA_S19_ACTION",
    "assetStatus": "PASS",
    "ink": "light",
    "skyHex": "#161B22",
    "subjectHex": "#A66E3E",
-   "arcCarrier": "极暗极简素瓷碗沿与红枣莲子汤光",
+   "arcCarrier": "白瓷圆碗远沿与左勺淋注生椰汁下火王糖水",
    "batch": null,
    "compositionCategory": null,
    "backgroundType": null,
@@ -601,7 +618,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州糖水 · 素盏温润",
    "inscriptionEn": "HUAZHOU SWEET SOUP · WARM PORCELAIN",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 175
   },
   {
    "id": "S20",
@@ -614,8 +632,8 @@
    "catalogRef": "30. 广东南路革命柑村文化旅游景区",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S20",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#17110E",
    "subjectHex": "#7A3B28",
@@ -634,7 +652,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "南路革命柑村 · 红砖记忆",
    "inscriptionEn": "GANCUN HERITAGE · RED BRICK ARCH",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 30
   },
   {
    "id": "S21",
@@ -647,8 +666,8 @@
    "catalogRef": "11. 簸箕炊",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S21",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#100E0C",
    "subjectHex": "#C8B899",
@@ -667,7 +686,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "簸箕炊 · 玉盏芝麻",
    "inscriptionEn": "BOJICHUI · STEAMED RICE SILK",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S22",
@@ -700,7 +720,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "合江龙舟 · 百舸争流",
    "inscriptionEn": "HEJIANG DRAGON BOATS · RIVER RACE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S23",
@@ -713,8 +734,8 @@
    "catalogRef": "21. 化州木偶戏",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S23",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#090808",
    "subjectHex": "#9F3522",
@@ -733,7 +754,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州木偶戏 · 鎏金戏服",
    "inscriptionEn": "HUAZHOU PUPPETRY · GILDED CROWN",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S24",
@@ -746,8 +768,8 @@
    "catalogRef": "鉴江现代跨江大桥",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S24",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#A6C5DF",
    "subjectHex": "#D2DCE3",
@@ -766,7 +788,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "鉴江大桥 · 银索飞虹",
    "inscriptionEn": "JIANJIANG BRIDGE · SILVER ARCH",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 100
   },
   {
    "id": "S25",
@@ -779,8 +802,8 @@
    "catalogRef": "23. 禾楼舞",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S25",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#0A0706",
    "subjectHex": "#9C6934",
@@ -799,7 +822,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "禾楼舞 · 岭南金鼓",
    "inscriptionEn": "HELOU DANCE · RESONANT DRUM",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S26",
@@ -812,8 +836,8 @@
    "catalogRef": "7. 化州年例",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S26",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#0C090D",
    "subjectHex": "#B62B20",
@@ -832,7 +856,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州年例 · 万家灯火",
    "inscriptionEn": "HUAZHOU NIANLI · LANTERN REUNION",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 125
   },
   {
    "id": "S27",
@@ -845,8 +870,8 @@
    "catalogRef": "现代交通枢纽化州站",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S27",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#CBD4DB",
    "subjectHex": "#4E5963",
@@ -865,7 +890,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州站 · 时代轨弧",
    "inscriptionEn": "HUAZHOU STATION · MODERN RAIL",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S28",
@@ -898,7 +924,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "陈鉴故事 · 岭南木刻",
    "inscriptionEn": "LINGNAN FOLKLORE · WOODBLOCK WAVES",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S29",
@@ -911,8 +938,8 @@
    "catalogRef": "12. 化橘红中药文化（现代南药工业）",
    "mediaType": "sequence",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S29",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#0A111A",
    "subjectHex": "#526575",
@@ -931,7 +958,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "南药科技 · 精粹器穹",
    "inscriptionEn": "MODERN HERBAL TECH · PRECISION ARC",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S30",
@@ -944,8 +972,8 @@
    "catalogRef": "15. 文光塔",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S30",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#9BBBD4",
    "subjectHex": "#2E5B37",
@@ -964,7 +992,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "文光塔 · 翠岭文笔",
    "inscriptionEn": "WENGUANG PAGODA · VERDANT SPIRE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 270
   },
   {
    "id": "S31",
@@ -997,7 +1026,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "橘州匠心 · 炽金流纹",
    "inscriptionEn": "JUZHOU CRAFT · GOLDEN FLAME ARC",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S32",
@@ -1010,9 +1040,9 @@
    "catalogRef": "罗江江心沙洲",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
-   "ink": "dark",
+   "assetId": "PA_S32",
+   "assetStatus": "PENDING_VERIFICATION",
+   "ink": "light",
    "skyHex": "#2B7A72",
    "subjectHex": "#C8A677",
    "arcCarrier": "高空俯拍碧水罗江与金黄沙滩冲积浪线弧",
@@ -1030,7 +1060,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "罗江洲头 · 翠水沙弧",
    "inscriptionEn": "LUOJIANG SANDBAR · EMERALD CURVE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S33",
@@ -1063,7 +1094,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "鉴江新城 · 蓝调天际",
    "inscriptionEn": "JIANJIANG SKYLINE · BLUE HOUR",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S34",
@@ -1076,8 +1108,8 @@
    "catalogRef": "15. 文光塔（千秋夜月夜景）",
    "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S34",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#0E1729",
    "subjectHex": "#C7953B",
@@ -1096,7 +1128,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "文光塔 · 千秋夜月",
    "inscriptionEn": "WENGUANG PAGODA · MOONLIT RIVER",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 295
   },
   {
    "id": "S35",
@@ -1107,10 +1140,10 @@
    "frames": 76,
    "title": "这里是 · 化州云海日出",
    "catalogRef": "29. 石龙山森林公园（情绪破云收束）",
-   "mediaType": "procedural",
-   "proceduralVariant": "dawn_reveal",
-   "assetId": "PROC_DAWN_REVEAL",
-   "assetStatus": "PASS",
+   "mediaType": "still",
+   "proceduralVariant": null,
+   "assetId": "PA_S35",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#2C1D24",
    "subjectHex": "#B66F39",
@@ -1129,7 +1162,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "这里是",
    "inscriptionEn": "THIS IS",
-   "inscriptionRole": "reveal"
+   "inscriptionRole": "reveal",
+   "inscriptionLiftPx": 0
   }
  ],
  "allShots": [
@@ -1189,7 +1223,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州清汤牛杂 · 鲜浓金汤",
    "inscriptionEn": "HUAZHOU BEEF OFFAL · CLEAR GOLDEN BROTH",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S03",
@@ -1222,7 +1257,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "石龙山 · 晨雾云起",
    "inscriptionEn": "SHILONG MOUNTAIN · MORNING MIST",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S04",
@@ -1237,7 +1273,7 @@
    "proceduralVariant": null,
    "assetId": "S02_MOTION",
    "assetStatus": "PENDING_VERIFICATION",
-   "ink": "dark",
+   "ink": "light",
    "skyHex": "#9EB5C8",
    "subjectHex": "#2B4A2D",
    "arcCarrier": "鉴江清晨青绿草岸与流水线",
@@ -1255,7 +1291,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "鉴江 · 碧水长岸",
    "inscriptionEn": "JIANJIANG RIVER · EMERALD SHORE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S05",
@@ -1288,7 +1325,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化橘红 · 晨露金绒",
    "inscriptionEn": "HUAZHOU POMELO · GOLDEN VELVET",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S06",
@@ -1321,7 +1359,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州学宫 · 棂星蓝图",
    "inscriptionEn": "HUAZHOU CONFUCIAN TEMPLE · BLUEPRINT",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S07",
@@ -1334,8 +1373,8 @@
    "catalogRef": "10. 广垦（茂名）国家热带农业公园",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S07",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#98C1DB",
    "subjectHex": "#2C6B35",
@@ -1354,7 +1393,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "热带农业公园 · 翠浪绿坡",
    "inscriptionEn": "TROPICAL AGRO PARK · EMERALD HILLS",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S08",
@@ -1367,8 +1407,8 @@
    "catalogRef": "34. 龙湾生态旅游区",
    "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S08",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#A3B5BC",
    "subjectHex": "#39484B",
@@ -1387,7 +1427,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "龙湾生态 · 银瀑石崖",
    "inscriptionEn": "LONGWAN CASCADE · SILVER CLIFF",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S09",
@@ -1400,8 +1441,8 @@
    "catalogRef": "12. 化橘红中药文化",
    "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S09",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#0E0D0C",
    "subjectHex": "#5D3E24",
@@ -1420,7 +1461,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化橘红炮制 · 古法七爪",
    "inscriptionEn": "CITRUS CRAFT · ANCIENT ROASTING",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S10",
@@ -1433,8 +1475,8 @@
    "catalogRef": "31. 宝山公园及宝山塔",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S10",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#A4C6DE",
    "subjectHex": "#2C4F32",
@@ -1453,7 +1495,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "宝山塔 · 翠峰古塔",
    "inscriptionEn": "BAOSHAN PAGODA · VERDANT PEAK",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 150
   },
   {
    "id": "S11",
@@ -1466,8 +1509,8 @@
    "catalogRef": "28. 化州橘红品",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S11",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#EAE2D0",
    "subjectHex": "#6B8B7C",
@@ -1486,7 +1529,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "橘红茶 · 青瓷琥珀",
    "inscriptionEn": "JUHONG TEA · CELADON AMBER",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S12",
@@ -1519,7 +1563,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州学宫 · 泮池状元桥",
    "inscriptionEn": "CONFUCIAN TEMPLE · SCHOLAR BRIDGE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S13",
@@ -1530,14 +1575,14 @@
    "frames": 16,
    "title": "化州香油鸡 · 金皮油光",
    "catalogRef": "4. 化州香油鸡",
-   "mediaType": "still",
+   "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": "P04",
+   "assetId": "PA_S13_ACTION",
    "assetStatus": "PASS",
    "ink": "light",
-   "skyHex": "#14110E",
+   "skyHex": "#4C504A",
    "subjectHex": "#BA8838",
-   "arcCarrier": "暗调瓷盘远沿与金黄油润香油鸡",
+   "arcCarrier": "白瓷长盘远沿与浇淋蒜蓉香油鸡",
    "batch": null,
    "compositionCategory": null,
    "backgroundType": null,
@@ -1552,7 +1597,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州香油鸡 · 金皮油光",
    "inscriptionEn": "FRAGRANT-OIL CHICKEN · GOLDEN GLAZE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 145
   },
   {
    "id": "S14",
@@ -1565,8 +1611,8 @@
    "catalogRef": "14. 化州鼓楼",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S14",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#B6CBE0",
    "subjectHex": "#52463E",
@@ -1585,7 +1631,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州鼓楼 · 飞檐青空",
    "inscriptionEn": "HUAZHOU DRUM TOWER · ANCIENT EAVES",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 345
   },
   {
    "id": "S15",
@@ -1598,8 +1645,8 @@
    "catalogRef": "13. 中国化橘红博览馆",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S15",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#121E2D",
    "subjectHex": "#7A5B3A",
@@ -1618,7 +1665,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "中国化橘红博览馆 · 南药典藏",
    "inscriptionEn": "JUHONG MUSEUM · HERBAL HERITAGE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S16",
@@ -1629,14 +1677,14 @@
    "frames": 14,
    "title": "化州拖罗饼 · 酥皮椰丝",
    "catalogRef": "2. 化州拖罗饼",
-   "mediaType": "still",
+   "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": "P02_V2_ENV",
+   "assetId": "PA_S16_ACTION",
    "assetStatus": "PASS",
    "ink": "light",
-   "skyHex": "#261E18",
+   "skyHex": "#3A3128",
    "subjectHex": "#B67C39",
-   "arcCarrier": "暗暖背景拖罗饼金黄酥皮顶缘",
+   "arcCarrier": "油纸木案拖罗饼弧缘与手工拉分酥皮切块",
    "batch": null,
    "compositionCategory": null,
    "backgroundType": null,
@@ -1651,7 +1699,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州拖罗饼 · 酥皮椰丝",
    "inscriptionEn": "TUOLUO PASTRY · FLAKY COCONUT",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 45
   },
   {
    "id": "S17",
@@ -1660,16 +1709,16 @@
    "from": 342,
    "to": 356,
    "frames": 14,
-   "title": "南山寺 · 岭南黛瓦",
+   "title": "南山寺 · 飞檐金瓦",
    "catalogRef": "32. 南山寺",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S17",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#BCCAD6",
-   "subjectHex": "#42464B",
-   "arcCarrier": "古刹青灰色筒瓦屋脊连绵拱弧",
+   "subjectHex": "#8F422E",
+   "arcCarrier": "尖岗岭红墙黄瓦重檐殿脊拱弧",
    "batch": "Stage2-BatchA",
    "compositionCategory": null,
    "backgroundType": null,
@@ -1678,13 +1727,14 @@
    "visualComplexity": null,
    "locality": "化州",
    "culturalName": "南山寺",
-   "captionText": "南山寺 · 岭南黛瓦",
+   "captionText": "南山寺 · 飞檐金瓦",
    "captionVisibility": "always",
    "captionTiming": null,
    "captionStyle": "styleA",
-   "inscriptionZh": "南山寺 · 岭南黛瓦",
-   "inscriptionEn": "NANSHAN TEMPLE · LINGNAN TILES",
-   "inscriptionRole": "body"
+   "inscriptionZh": "南山寺 · 飞檐金瓦",
+   "inscriptionEn": "NANSHAN TEMPLE · GOLDEN EAVES",
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 155
   },
   {
    "id": "S18",
@@ -1717,7 +1767,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "白梅书院 · 水墨文脉",
    "inscriptionEn": "BAIMEI ACADEMY · INK ARCHIVE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S19",
@@ -1728,14 +1779,14 @@
    "frames": 14,
    "title": "化州糖水 · 素盏温润",
    "catalogRef": "5. 化州糖水",
-   "mediaType": "still",
+   "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": "P05",
+   "assetId": "PA_S19_ACTION",
    "assetStatus": "PASS",
    "ink": "light",
    "skyHex": "#161B22",
    "subjectHex": "#A66E3E",
-   "arcCarrier": "极暗极简素瓷碗沿与红枣莲子汤光",
+   "arcCarrier": "白瓷圆碗远沿与左勺淋注生椰汁下火王糖水",
    "batch": null,
    "compositionCategory": null,
    "backgroundType": null,
@@ -1750,7 +1801,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州糖水 · 素盏温润",
    "inscriptionEn": "HUAZHOU SWEET SOUP · WARM PORCELAIN",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 175
   },
   {
    "id": "S20",
@@ -1763,8 +1815,8 @@
    "catalogRef": "30. 广东南路革命柑村文化旅游景区",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S20",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#17110E",
    "subjectHex": "#7A3B28",
@@ -1783,7 +1835,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "南路革命柑村 · 红砖记忆",
    "inscriptionEn": "GANCUN HERITAGE · RED BRICK ARCH",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 30
   },
   {
    "id": "S21",
@@ -1796,8 +1849,8 @@
    "catalogRef": "11. 簸箕炊",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S21",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#100E0C",
    "subjectHex": "#C8B899",
@@ -1816,7 +1869,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "簸箕炊 · 玉盏芝麻",
    "inscriptionEn": "BOJICHUI · STEAMED RICE SILK",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S22",
@@ -1849,7 +1903,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "合江龙舟 · 百舸争流",
    "inscriptionEn": "HEJIANG DRAGON BOATS · RIVER RACE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S23",
@@ -1862,8 +1917,8 @@
    "catalogRef": "21. 化州木偶戏",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S23",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#090808",
    "subjectHex": "#9F3522",
@@ -1882,7 +1937,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州木偶戏 · 鎏金戏服",
    "inscriptionEn": "HUAZHOU PUPPETRY · GILDED CROWN",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S24",
@@ -1895,8 +1951,8 @@
    "catalogRef": "鉴江现代跨江大桥",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S24",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#A6C5DF",
    "subjectHex": "#D2DCE3",
@@ -1915,7 +1971,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "鉴江大桥 · 银索飞虹",
    "inscriptionEn": "JIANJIANG BRIDGE · SILVER ARCH",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 100
   },
   {
    "id": "S25",
@@ -1928,8 +1985,8 @@
    "catalogRef": "23. 禾楼舞",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S25",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#0A0706",
    "subjectHex": "#9C6934",
@@ -1948,7 +2005,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "禾楼舞 · 岭南金鼓",
    "inscriptionEn": "HELOU DANCE · RESONANT DRUM",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S26",
@@ -1961,8 +2019,8 @@
    "catalogRef": "7. 化州年例",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S26",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#0C090D",
    "subjectHex": "#B62B20",
@@ -1981,7 +2039,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州年例 · 万家灯火",
    "inscriptionEn": "HUAZHOU NIANLI · LANTERN REUNION",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 125
   },
   {
    "id": "S27",
@@ -1994,8 +2053,8 @@
    "catalogRef": "现代交通枢纽化州站",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S27",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#CBD4DB",
    "subjectHex": "#4E5963",
@@ -2014,7 +2073,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "化州站 · 时代轨弧",
    "inscriptionEn": "HUAZHOU STATION · MODERN RAIL",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S28",
@@ -2047,7 +2107,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "陈鉴故事 · 岭南木刻",
    "inscriptionEn": "LINGNAN FOLKLORE · WOODBLOCK WAVES",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S29",
@@ -2060,8 +2121,8 @@
    "catalogRef": "12. 化橘红中药文化（现代南药工业）",
    "mediaType": "sequence",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S29",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#0A111A",
    "subjectHex": "#526575",
@@ -2080,7 +2141,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "南药科技 · 精粹器穹",
    "inscriptionEn": "MODERN HERBAL TECH · PRECISION ARC",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S30",
@@ -2093,8 +2155,8 @@
    "catalogRef": "15. 文光塔",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S30",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "dark",
    "skyHex": "#9BBBD4",
    "subjectHex": "#2E5B37",
@@ -2113,7 +2175,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "文光塔 · 翠岭文笔",
    "inscriptionEn": "WENGUANG PAGODA · VERDANT SPIRE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 270
   },
   {
    "id": "S31",
@@ -2146,7 +2209,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "橘州匠心 · 炽金流纹",
    "inscriptionEn": "JUZHOU CRAFT · GOLDEN FLAME ARC",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S32",
@@ -2159,9 +2223,9 @@
    "catalogRef": "罗江江心沙洲",
    "mediaType": "still",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
-   "ink": "dark",
+   "assetId": "PA_S32",
+   "assetStatus": "PENDING_VERIFICATION",
+   "ink": "light",
    "skyHex": "#2B7A72",
    "subjectHex": "#C8A677",
    "arcCarrier": "高空俯拍碧水罗江与金黄沙滩冲积浪线弧",
@@ -2179,7 +2243,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "罗江洲头 · 翠水沙弧",
    "inscriptionEn": "LUOJIANG SANDBAR · EMERALD CURVE",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S33",
@@ -2212,7 +2277,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "鉴江新城 · 蓝调天际",
    "inscriptionEn": "JIANJIANG SKYLINE · BLUE HOUR",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S34",
@@ -2225,8 +2291,8 @@
    "catalogRef": "15. 文光塔（千秋夜月夜景）",
    "mediaType": "video",
    "proceduralVariant": null,
-   "assetId": null,
-   "assetStatus": "PENDING_INPUT",
+   "assetId": "PA_S34",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#0E1729",
    "subjectHex": "#C7953B",
@@ -2245,7 +2311,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "文光塔 · 千秋夜月",
    "inscriptionEn": "WENGUANG PAGODA · MOONLIT RIVER",
-   "inscriptionRole": "body"
+   "inscriptionRole": "body",
+   "inscriptionLiftPx": 295
   },
   {
    "id": "S35",
@@ -2256,10 +2323,10 @@
    "frames": 76,
    "title": "这里是 · 化州云海日出",
    "catalogRef": "29. 石龙山森林公园（情绪破云收束）",
-   "mediaType": "procedural",
-   "proceduralVariant": "dawn_reveal",
-   "assetId": "PROC_DAWN_REVEAL",
-   "assetStatus": "PASS",
+   "mediaType": "still",
+   "proceduralVariant": null,
+   "assetId": "PA_S35",
+   "assetStatus": "PENDING_VERIFICATION",
    "ink": "light",
    "skyHex": "#2C1D24",
    "subjectHex": "#B66F39",
@@ -2278,7 +2345,8 @@
    "captionStyle": "styleA",
    "inscriptionZh": "这里是",
    "inscriptionEn": "THIS IS",
-   "inscriptionRole": "reveal"
+   "inscriptionRole": "reveal",
+   "inscriptionLiftPx": 0
   },
   {
    "id": "S36",

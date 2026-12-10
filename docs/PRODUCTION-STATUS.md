@@ -1,40 +1,41 @@
 # 生产状态
 
-**当前状态（2026-12-10 方案 A 城市形象正片重构 · 阶段 1 工程交付）：依据新参考片 `reference/mmexport1796873387826.mp4`（《衡阳》）与《赣州》的深度分析，已完成《化州 · 一城万象》从“偏重美食探店/吃席”向“千年橘州城市形象大片（方案 A）”的战略重定位。阶段 1 在 `0` Google Flow 积分消耗下（账户余额维持 `1,010`）完成了新版 36 镜 / 720 帧时间轴、居中弧形双语铭文引擎（`ArcInscription` 11/11 全 1080p 安全通过）、5 个确定性程序化场景及 `DirectorAnimaticV3`（1080p 纯净与诊断双轨）实机渲染。当前 16 镜真实/程序化画面已就位，尚待阶段 2 补齐 20 镜免费静帧与地标实地核验、阶段 3 少而精动态视频点睛与配乐合成。**
+**当前状态（2026-12-10 方案 A 城市形象正片重构 · 阶段 2 全 36 镜素材与预演 V4 交付）：在 `0` Google Flow 积分消耗下（账户实时余额保持 `1,010` 点），已完成 `S07–S35` 共 20 张缺失静帧与地标底图的 `Nano Banana 3` 免费生成、配准入库，并将用户指定的 `3` 张饮食动作首帧（`S13` 香油鸡、`S16` 拖罗饼、`S19` 糖水）正式接入时间轴。全片 `36/36` 镜已全部由实景图片、已有动态视频或确定性程序化场景驱动（`0` 占位符），通过 `20/20` 项 `1080p` `ArcInscription` 排版安全检查，并完成 1080p `HUAZHOU-DIRECTOR-ANIMATIC-V4.mp4` 实机渲染与 36 镜目视审片。正式 24 秒成片 `HorizonFilm` 尚未最终成片，现等待用户授权阶段 3 `Veo 3.1 - Lite` 动态视频生产积分（7 镜基础 `70` 点 / 上限 `110` 点）。**
 
 ## 1. 环境与工程回归基线
 
 - **可移植工程状态**：全仓脚本坚持 `Path(__file__).resolve()` 相对路径；`python film/scripts/build_timeline.py` 精确输出 `36` 镜 / `720` 帧 / `24.000s`（`@ 30 FPS`）。
-- **静态检查与回归测试**：
-  - `npm --prefix film run typecheck`（`tsc --noEmit`）通过（exit `0`）。
-  - `npm --prefix film run test:mixed-media` 通过 **`7/7`** 可控合成测试（`TemporalHorizonLock` + `MotionStabilityAnalyzer`）。
+- **新增配置与脚手架能力**：
+  - [ArcInscription.tsx](../film/src/ArcInscription.tsx) 与 [data.ts](../film/src/data.ts)：支持逐镜 `inscriptionLiftPx` 动态垂向避让高塔尖/屋檐/手部动作主体。
+  - [register_plan_a_stage2.py](../film/scripts/register_plan_a_stage2.py)：执行阶段 2 20 镜物理圆弧拟合与严格四边 cover 裁切配准，自动导出阶段 3 Flow 首帧。
+  - [verify_arc_inscriptions_1080p.py](../film/scripts/verify_arc_inscriptions_1080p.py)：改用单次 `@remotion/bundler` + `@remotion/renderer` 批量渲染校验 `20` 帧（~`78–94s`）。
 - **圆弧几何基线**：严格锁定 `1920×1080` 顶点 `(960, 507.6)`（`47.0% H`）、弓高 `151.2 px`（`14.0% H`）、连续全局缩放 `1.000× → 1.028×`。
 
-## 2. 参考片重新定位证据与方案 A 阶段 1 交付
+## 2. 阶段 2 实测结果与预演 V4 交付
 
-- **新参考片分析证据**：[mmexport1796873387826/REPOSITIONING-ANALYSIS.md](../reports/reference-analysis/mmexport1796873387826/REPOSITIONING-ANALYSIS.md)（实测 `1920×1080`、`30 FPS`、`604 帧`、`20.133s`、`39 镜 / 38 次硬切`、`cut_density = 1.887/s`、中位 `0.333s`、鼓点中位同步差 `58.4 ms`、饮食类占比仅 `12.8%`）。
-- **方案 A 阶段 1 新增工程能力**：
-  - [ArcInscription.tsx](../film/src/ArcInscription.tsx)：基于平行二次贝塞尔 `<textPath>` 实现“紧贴圆弧上方居中弯曲双语铭文”与片尾 `ArcSweepOverlay` 共享圆弧扫光特效。
-  - [ProceduralHorizon.tsx](../film/src/ProceduralHorizon.tsx)：扩展 5 组确定性程序化高美感场景——`xuegong_blueprint`（`S06` 学宫棂星蓝图）、`baimei_ink`（`S18` 白梅水墨）、`lingnan_woodblock`（`S28` 岭南套色木刻）、`citrus_gold_flow`（`S31` 炽金流纹）、`dawn_reveal`（`S35` 破云晨晖预演）。
-  - [PlanAStage.tsx](../film/src/PlanAStage.tsx)：统一驱动 `HorizonFilm` 与 `DirectorAnimaticV3`，无任何代码重复。
-- **`1080p` 弧形铭文安全校验（[verify_arc_inscriptions_1080p.py](../film/scripts/verify_arc_inscriptions_1080p.py)）**：
-  - 对全片四种铭文角色与明暗背景代表帧（`S01, S02, S05, S06, S12, S13, S18, S22, S31, S35, S36`）实测：**`11/11 PASS`**，全部实现 **`pixelsBelowArc = 0`**，最小垂直安全间距实测 **`39.34 px – 59.48 px`**（全部 `≥ 32.0 px`），视觉接触表 [arc_inscription_qa_sheet.jpg](../reports/plan-a/arc_inscription_qa_sheet.jpg) 目视确认清晰无切字。
-- **方案 A 导演预演 V3 渲染证据（30 FPS / 720 帧 / 24.000 秒）**：
-  - 纯净观看版：`film/out/HUAZHOU-DIRECTOR-ANIMATIC-V3.mp4`（`1920×1080`，`16,275,597` 字节，`SHA-256: c05378726f7b879dd22b02aaf0d3160f283c8d169fdab403cfb2cb1477128371`）
-  - 外置顶栏诊断版：`film/out/HUAZHOU-DIRECTOR-ANIMATIC-V3-DIAGNOSTIC.mp4`（`1920×1140`，`14,518,489` 字节，`SHA-256: 7237ece8b0bb9991fc829570be6613a311935d17fecdd504dee3e1068583bf92`）
-  - 实片提取 36 镜接触表已通过人工目视审片（`reports/plan-a/director_animatic_v3_contact_sheet.jpg`）。
+- **`20/20` 项 `1080p` `ArcInscription` 安全区实测（[verify_arc_inscriptions_1080p.py](../film/scripts/verify_arc_inscriptions_1080p.py)）**：
+  - 覆盖 `S01, S02, S05, S06, S10, S12, S13, S14, S16, S17, S18, S19, S22, S24, S26, S30, S31, S34, S35, S36` 共 **`20`** 个代表帧：`allPass = true`、`pixelsBelowArc = 0`，`minClearancePx = 39.34 px – 386.65 px`（全部 `≥ 32.0 px`）。
+  - 通过提高 `S10 (150)`、`S13 (145)`、`S14 (345)`、`S16 (45)`、`S17 (155)`、`S19 (175)`、`S24 (100)`、`S26 (125)`、`S30 (270)`、`S34 (295)` 垂向避让与微调 `S13` 为 `light` 对比度，[arc_inscription_qa_sheet.jpg](../reports/plan-a/arc_inscription_qa_sheet.jpg) 目视确认塔尖、飞檐与手部无文字压线。
+- **阶段 2 配准接触表复核**：
+  - [stage2_20shots_registration_sheet.jpg](../reports/plan-a/stage2_20shots_registration_sheet.jpg) 目视核实全 20 张 `PA_S*` 配准输出无边缘拉伸（zero edge replication）、无塔尖或建筑飞檐裁切。
+- **导演预演 V4 实机渲染（30 FPS / 720 帧 / 24.000 秒）**：
+  - 输出：`film/out/HUAZHOU-DIRECTOR-ANIMATIC-V4.mp4`
+  - FFprobe 实测：`h264`，`1920×1080`，`30/1 FPS`，精确 `720` 帧，`24.000000s`，`30,356,462` 字节，`SHA-256: 4fbe4508a16ea9a4caf23cf2bd9e988736ce9103d1ec82811cc667d61e8ef98f`。
+  - 全 36 镜中点接触表 [director_animatic_v4_contact_sheet.jpg](../reports/plan-a/director_animatic_v4_contact_sheet.jpg) 目视确认 36 镜完整覆盖、全片无占位标签与调试弧线。
 
-## 3. 已归档与复用资产统计
+## 3. 36 镜实时资产盘点（阶段 2 合拢）
 
-- **阶段 1 已真实/程序化接入（`16/36` 镜）**：
-  - 直接复用既有实景与静帧/动态（`11` 个资产映射为 `12` 个槽位）：`S01`（`S09_MOTION`）、`S02`（`P03_MOTION`）、`S03`（`S03`）、`S04`（`S02_MOTION`）、`S05`（`P01_V2_ENV`）、`S12`（`S18`）、`S13`（`P04`）、`S16`（`P02_V2_ENV`）、`S19`（`P05`）、`S22`（`S21_MOTION`）、`S33`（`S34`）以及 `S36` 片尾（`S34` + `ArcSweepOverlay`）。
-  - 本轮新增确定性程序化场景（`5` 镜）：`S06`、`S18`、`S28`、`S31`、`S35`（`PROC_DAWN_REVEAL` 预演）。
-- **归档至《化州烟火专题》的候选文件（未删除、未占用本片点额度）**：
-  - 生活化厨房/街市动作首帧 `S10_v7_action.jpg`、`S15_v2_action.jpg`、`S17_v4_action.jpg`、`S25_v5_living_banquet.jpg` 及其 `1080p` 导出均保留于 `film/public/shots_candidates/` 与 `film/out/flow-inputs/`，用于后续另立《化州烟火专题》影片项目时直接调用。
-  - `P06`（跳花棚，缺少文物级面具比对）与 `P07`（桌面餐席）本轮均不强行纳入方案 A 正片。
+- **全片 `36/36` 槽位均已接入真实或程序化画面**：
+  - 既有动态视频复用（`4` 镜）：`S01`（`S09_MOTION`）、`S02`（`P03_MOTION`）、`S04`（`S02_MOTION`）、`S22`（`S21_MOTION`）。
+  - 本轮接入饮食动作首帧（`3` 镜）：`S13`（`PA_S13_ACTION` ← `S15_v2_action.jpg`）、`S16`（`PA_S16_ACTION` ← `S10_v7_action.jpg`）、`S19`（`PA_S19_ACTION` ← `S17_v4_action.jpg`）。
+  - 阶段 2 新生产高留白静帧与底图（`20` 镜）：`PA_S07`–`PA_S35`（`2720×1530` JPEG，`0` 积分）。
+  - 既有静帧复用（`5` 镜位）：`S03`、`S05`（`P01_V2_ENV`）、`S12`（`S18`）、`S33`（`S34`）、`S36`（`S34` + `ArcSweepOverlay`）。
+  - 确定性程序化场景（`4` 镜）：`S06`、`S18`、`S28`、`S31`。
+- **历史保留与独立归档**：`P01.png`–`P07.png`、`P02_v2_env.jpg`、`S25_v5_living_banquet.jpg` 及历史预演/试片均完整保留；`P06`（跳花棚，缺少文物级面具实证）与 `P07`（年例桌景，合规定格待核）未纳入方案 A 正片。
 
-## 4. 待推进事项（阶段 2 → 阶段 3）
+## 4. 待推进事项（阶段 3）
 
-1. **阶段 2（`0` 点数，`Nano Banana 3` 分两批补齐 `20` 镜静帧与底图）**：重点检索化州实地参考图后，按高留白标准生成热带农业公园、龙湾瀑布、炭焙七爪橘红、宝山塔、橘红茶、化州鼓楼（宽幅重拍）、化橘红博览馆、南山寺、柑村红砖拱、黑底簸箕炊、木偶戏金冠、鉴江大桥、禾楼金鼓、年例红灯阵、化州站、南药科技、文光塔（宽幅白昼与夜景）及罗江洲头。
-2. **既有地标真实性复验**：补充 `S03/S04/S12/S22/S33` 的实地写真核对，关闭 `PENDING_VERIFICATION`。
-3. **阶段 3（视频与声音终结）**：待 36 镜底图全员验收后，一次性申请 `50–80` 点数（当前余额 `1,010` 点）生成关键动态镜头并制作切点同步原创配乐与终版 `HorizonFilm` 1080p 渲染。
+1. **Google Flow `Veo 3.1 - Lite` 动态视频生产（待授权）**：
+   - 待产 `7` 镜首帧已全部导出至 `film/out/flow-inputs/`：用户指定饮食动作 3 镜（`S15_v2_START.png` → `S13`、`S10_v7_START.png` → `S16`、`S17_v4_START.png` → `S19`）+ 城市水景/烟火/夜景/云海 4 镜（`PA_S08_START.png`、`PA_S09_START.png`、`PA_S34_START.png`、`PA_S35_START.png`）。
+   - 预估积分：`7 × 10 = 70` 点基础消耗（含最多 4 次重试上限 `110` 点，当前账户可用 `1,010` 点）。
+2. **动态入片与最终音画合成**：对 7 条 Flow 动态镜头执行 `TemporalHorizonLock` + `MotionStabilityAnalyzer` + `24→30 FPS MCI` 转换，随后完成地标实地真伪核对（关闭 `PENDING_VERIFICATION`）、原创配乐/拟音与最终 1080p `HorizonFilm` 成片渲染。

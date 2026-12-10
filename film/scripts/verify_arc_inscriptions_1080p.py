@@ -80,7 +80,10 @@ def main() -> None:
     tl = json.loads((FILM / "data" / "timeline.json").read_text(encoding="utf-8"))
     by_id = {s["id"]: s for s in tl["allShots"]}
 
-    sample_ids = ["S01", "S02", "S05", "S06", "S12", "S13", "S18", "S22", "S31", "S35", "S36"]
+    sample_ids = [
+        "S01", "S02", "S05", "S06", "S10", "S12", "S13", "S14", "S16", "S17",
+        "S18", "S19", "S22", "S24", "S26", "S30", "S31", "S34", "S35", "S36",
+    ]
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     pairs_dir = OUT_DIR / "inscription_pairs"
     pairs_dir.mkdir(parents=True, exist_ok=True)
