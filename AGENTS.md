@@ -6,9 +6,8 @@
 
 - **主力开发 Agent**：`Antigravity Neon High`（统筹工程架构、分镜与时间轴锁定、混合媒介渲染管线、视觉/几何/音频客观 QA 及官方文档归档）。
 - **多工具协同生产方式**：
-  - **ChatGPT Image**：生成高质感静态摄影或艺术关键帧（附 `film/reference/arc-guide.png` 仅用于共享圆弧坐标约束与实景参考）。
-  - **Nano Banana / Google Flow 图片模式（Browser-Assisted，Antigravity 官方浏览器）**：优先在已登录官方浏览器中执行地标生成、局部修图与背景氛围优化，产出原图及可溯源版本（`v2`/`v3`/`v2_env`），不覆盖既有已验收原图。
-  - **Google Flow 视频模式（Browser-Assisted，Antigravity 官方浏览器）**：基于本地导出且完成配准的 `1920×1080` 首帧，制作需要真实运动表现力的动态镜头（`S02`、`S09`、`S12/P03`、`S21` 等），每批消耗积分必须先核实当前页面余额并取得明确授权。
+  - **ChatGPT Image**：负责静帧、构图修整、局部修图与动作首帧。`film/reference/arc-guide.png` 提供共享圆弧坐标，真实地标及民俗另附可信实物参考。保留可溯源候选版本（`v2`、`v3`、`v2_env`）。Nano Banana 仅见于历史素材记录。
+  - **Google Flow 视频模式（已登录的官方内置浏览器）**：基于本地导出且完成配准的 `1920×1080` 首帧制作动态镜头。每批须先核实当前页面报价及余额，列出候选数和重试上限，并取得明确授权。
   - **Codex / 专项模块协同**：对独立且具备明确验收接口的大型专项模块（如复杂动态排版、水墨 Shader、多批次调度或专业配乐编排），须先完成能力缺口审计与专项计划，经用户确认后再启动大规模开发。
 
 核心原则：**最终真实渲染画面与实际观看效果，优先于代码规模、技术复杂度和自动化比例。** 编译通过、产出 MP4 或单脚本数值通过仅属于技术检查，不能替代目视审片与地域文化真实性验收。
@@ -38,7 +37,7 @@
 ## 3. 正式 36 镜头生产工作流
 
 1. **分镜与时间轴锁定**：以 `film/data/film.config.json`、`film/data/shotlist.json`（精确 36 镜：`S01` 48f + A 组 `2×32f` + B 组 `152f` + C 组 `148f` + D 组 `88f` + E 组 `44f` + F 组 `76f` + `S36` 片尾 `100f` = 720f / 24.000s @ 30 FPS）和 `film/scripts/build_timeline.py` 为唯一时间轴真值。
-2. **分批参考与生产任务单**：每批先落实真实参考照片与物理圆弧载体，按工具分发 `ChatGPT Image` / `Nano Banana` / `Google Flow` 任务单。
+2. **分批参考与生产任务单**：每批先落实真实参考照片与物理圆弧载体，静帧及首帧交由 `ChatGPT Image`，视频交由 `Google Flow`。连续性收官以已交接的 `REGEN_REQUIRED` 为重制范围，每个换源镜头都复验实际入片首尾及所涉及的全部切点。
 3. **动态帧率与时序锁定**：`P03` 等 24 FPS 动态素材须经 `TemporalHorizonLock`、`MotionStabilityAnalyzer` 与 `minterpolate` 30 FPS 对照验证无重影/畸变后再入片。
 4. **预演与正式合成双轨验证**：未齐备全部正式素材前，使用 `director-animatic.tsx` 同时提供 **纯净观看版**（`DirectorAnimaticV3`，不含任何调试文字/占位标签）与 **外置顶栏诊断版**（`DirectorAnimaticV3Diagnostic`）核对节奏与高留白统一感；仅当全量 36 镜通过几何、视觉、文化、排版安全与许可五重门禁，方可执行 `HorizonFilm` 1080p 最终渲染与发行质检。
 

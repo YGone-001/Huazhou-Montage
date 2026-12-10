@@ -56,12 +56,14 @@
 | `PA_S24` | **`S24`**（鉴江大桥银索飞虹） | `film/public/shots_raw/PA_S24_jianjiang_bridge.jpg` | 2584385 | `89f2506e6bede83c2f98345adff7c11f8f63bef0a4a90044a614c3ec527b6539` | 完整钢拱 / 地标实景 `PENDING_VERIFICATION` |
 | `PA_S25` | **`S25`**（禾楼舞岭南金鼓） | `film/public/shots_raw/PA_S25_helou_drum.jpg` | 2542388 | `81f528f8a4c0e4db5dedb7f3af8853df3eaec4aec0654ee48ce94a75009dc55a` | 配准 `PASS` / 非遗实景 `PENDING_VERIFICATION` |
 | `PA_S26` | **`S26`**（化州年例万家灯火） | `film/public/shots_raw/PA_S26_nianli_lanterns.jpg` | 2686382 | `dddbbd90208799b2b3832139893d20a83321afc21ad5557e01c3239d88c5d7ff` | 万家红灯拱桥夜色 / 文化 `PENDING_VERIFICATION` |
-| `PA_S27` | **`S27`**（化州站时代轨弧） | `film/public/shots_raw/PA_S27_huazhou_station.jpg` | 2251760 | `3f2c5b92b8d774b40803bf6a73c23776837971957d4deb496a0822192672be87` | 配准 `PASS` / 地标实景 `PENDING_VERIFICATION` |
+| `PA_S27` | **`S27`**（分镜题材为化州站时代轨弧） | `film/public/shots_raw/PA_S27_huazhou_station.jpg` | 2251760 | `3f2c5b92b8d774b40803bf6a73c23776837971957d4deb496a0822192672be87` | V5 实渲为归属未证的多孔桥，C26/C27 目视失配，地标 `PENDING_VERIFICATION` |
 | `PA_S29` | **`S29`**（南药科技精粹器穹） | `film/public/shots_raw/PA_S29_herbal_tech.jpg` | 1913880 | `2457ad5041395c492dad900dadbc2acfe43aee7662a457b0c271f5fcd28838a0` | 配准 `PASS` / 产业实景 `PENDING_VERIFICATION` |
 | `PA_S30` | **`S30`**（文光塔翠岭文笔） | `film/public/shots_raw/PA_S30_wenguang_day.jpg` | 2629567 | `eb4b35cad2e93d26a0585875b6adc1737aef736028a6e14f1fb1b227fdc181ae` | 零裁塔尖 / 地标实景 `PENDING_VERIFICATION` |
 | `PA_S32` | **`S32`**（罗江洲头翠水沙弧） | `film/public/shots_raw/PA_S32_luojiang_sandbar.jpg` | 3025423 | `aff5b20f3fff92374ff7effc49b3b31046667b3cc13e56dc12d07c19d6b91634` | 配准 `PASS` / 水域实景 `PENDING_VERIFICATION` |
 | `PA_S34` | `S34` 源图（已升级 `PA_S34_MOTION`） | `film/public/shots_raw/PA_S34_wenguang_night.jpg` | 2503290 | `207e6db9aec6880c423e215706a2d579e866e5dbad619b3e61fb601cf0b1b1d2` | 阶段 3 夜景动态母版首帧 |
 | `PA_S35` | `S35` 源图（已升级 `PA_S35_MOTION`） | `film/public/shots_raw/PA_S35_dawn_clouds.jpg` | 1916812 | `91be15f716b64cdf976133848cf984a601654319a106785d38b213dd98e0337f` | 阶段 3 晨晖云海动态首帧 |
+
+`S27` 的地域证据可用于核对铁路题材。茂名市发展改革局资料确认河茂铁路途经化州，现场站牌照片记录了化州站及拍摄地点。茂名日报记述了化州铁路桥的历史，现有多孔桥与当地实桥的形制对应仍待查证。站牌照片作者 Lhzss8，许可 CC BY-SA 4.0，本轮仅作查证。[河茂铁路项目资料](https://gdxk.southcn.com/mm/zdgcxmzl/content/post_748421.html) · [化州站站牌实拍](https://commons.wikimedia.org/wiki/File:化州站站牌.jpg) · [茂名日报《家乡的桥》](https://www.mm111.net/mpaper/2022-12/01/content_991280776.html)
 
 ## 3. 动态（11 镜）与方案 A 程序化（4 镜）媒介清单
 
@@ -87,6 +89,7 @@
 
 - `film/public/videos_raw/PA_S19_action_motion.mp4`（`5ce87d82...d3ee`）：`S19` v1 失败候选（`f0_mae = 90.86` 偏离 `S17_v4_START.png`），保留本地审计，未进入 `Animatic V5`。
 - `film/public/shots_candidates/S25_v5_living_banquet.jpg`（`f456f7d5...7f8e`）：独立留存未来《化州烟火专题》。
+- `film/public/shots_candidates/S27_v2_railway_wheel.png`（`c9bc184b574096c192c5c231a388bf866ea18716f6582d0ea13a452ea0ccab08`）：ChatGPT Image 原创铁路车轮微距，作为河茂铁路的视觉意象。仅用于 V6 审片候选，C26 连续性仍 `FAIL`，C27 待完成专项验收。
 
 ## 5. 工程代码、字体与许可证
 
