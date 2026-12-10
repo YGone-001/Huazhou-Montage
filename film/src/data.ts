@@ -14,6 +14,12 @@ export type Registration = {
   ink: 'light' | 'dark';
 };
 
+export type CaptionTiming = {
+  fadeInFrames?: number;
+  fadeOutFrames?: number;
+  mergeWithNext?: boolean;
+};
+
 export type ShotSlot = {
   id: string;
   role?: 'open' | 'montage' | 'end';
@@ -32,6 +38,15 @@ export type ShotSlot = {
   subjectHex?: string;
   arcCarrier?: string;
   batch?: string;
+  locality?: string;
+  culturalName?: string;
+  captionText?: string;
+  captionVisibility?: 'always' | 'merged' | 'candidate_animatic_only' | 'hidden';
+  captionTiming?: CaptionTiming;
+  captionStyle?: 'styleA' | 'styleB' | string;
+  inscriptionZh?: string;
+  inscriptionEn?: string;
+  inscriptionRole?: 'opening' | 'body' | 'reveal' | 'finale';
 };
 
 export type TextBeat = {

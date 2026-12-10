@@ -50,6 +50,7 @@ if open_shot:
         "to": f,
         "frames": f,
         "title": open_shot.get("title"),
+        "catalogRef": open_shot.get("catalogRef"),
         "mediaType": open_shot.get("mediaType", "procedural"),
         "proceduralVariant": open_shot.get("proceduralVariant"),
         "assetId": open_shot.get("assetId"),
@@ -58,6 +59,13 @@ if open_shot:
         "skyHex": open_shot.get("skyHex"),
         "subjectHex": open_shot.get("subjectHex"),
         "arcCarrier": open_shot.get("arcCarrier"),
+        "batch": open_shot.get("batch"),
+        "locality": open_shot.get("locality"),
+        "culturalName": open_shot.get("culturalName"),
+        "captionText": open_shot.get("captionText"),
+        "inscriptionZh": open_shot.get("inscriptionZh"),
+        "inscriptionEn": open_shot.get("inscriptionEn"),
+        "inscriptionRole": open_shot.get("inscriptionRole", "opening"),
     })
 else:
     timeline["allShots"].append({"id": "S01", "role": "open", "act": "OPEN", "from": 0, "to": f, "frames": f, "mediaType": "procedural"})
@@ -93,6 +101,15 @@ for act in cfg["acts"]:
             "spatialScale": s.get("spatialScale"),
             "motionDesign": s.get("motionDesign"),
             "visualComplexity": s.get("visualComplexity"),
+            "locality": s.get("locality"),
+            "culturalName": s.get("culturalName"),
+            "captionText": s.get("captionText"),
+            "captionVisibility": s.get("captionVisibility", "always"),
+            "captionTiming": s.get("captionTiming"),
+            "captionStyle": s.get("captionStyle", "styleA"),
+            "inscriptionZh": s.get("inscriptionZh"),
+            "inscriptionEn": s.get("inscriptionEn"),
+            "inscriptionRole": s.get("inscriptionRole", "body"),
         }
         timeline["shots"].append(slot)
         timeline["allShots"].append(slot)
@@ -138,14 +155,22 @@ timeline["allShots"].append({
     "to": end_to,
     "frames": end_to - f,
     "title": end_shot.get("title", "片尾") if end_shot else "片尾",
+    "catalogRef": end_shot.get("catalogRef") if end_shot else None,
     "mediaType": end_shot.get("mediaType", "procedural") if end_shot else "procedural",
-    "proceduralVariant": end_shot.get("proceduralVariant", "end_card") if end_shot else "end_card",
+    "proceduralVariant": end_shot.get("proceduralVariant") if end_shot else "end_card",
     "assetId": end_shot.get("assetId") if end_shot else "PROC_END_CARD",
     "assetStatus": end_shot.get("assetStatus", "DRAFT") if end_shot else "DRAFT",
-    "ink": "light",
+    "ink": end_shot.get("ink", "light") if end_shot else "light",
     "skyHex": end_shot.get("skyHex") if end_shot else "#132029",
     "subjectHex": end_shot.get("subjectHex") if end_shot else "#3F1B1B",
     "arcCarrier": end_shot.get("arcCarrier") if end_shot else "程序化星球晨弧闭环",
+    "batch": end_shot.get("batch") if end_shot else None,
+    "locality": end_shot.get("locality") if end_shot else None,
+    "culturalName": end_shot.get("culturalName") if end_shot else None,
+    "captionText": end_shot.get("captionText") if end_shot else None,
+    "inscriptionZh": end_shot.get("inscriptionZh") if end_shot else None,
+    "inscriptionEn": end_shot.get("inscriptionEn") if end_shot else None,
+    "inscriptionRole": end_shot.get("inscriptionRole", "finale") if end_shot else "finale",
 })
 
 timeline["durationInFrames"] = end_to

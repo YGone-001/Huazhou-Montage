@@ -20,9 +20,9 @@
 - **原始素材保护与可追溯版本管理**：`film/public/shots_raw/` 中既有原图与历史验收证据（`P01.png`–`P07.png`、`P03_motion.mp4`、`HUAZHOU-DIRECTOR-ANIMATIC.mp4`）严禁被覆盖、重命名或删除。新生成与氛围精修候选统一在 `film/public/shots_candidates/` 编号留存（`_v2`、`_v3`、`_v2_env`），经目视与配准验收后再以独立文件纳入 `shots_raw/` 及 `asset-registry.json`；扩展名与字节格式不一致（如 `JPEG-in-.png`）须通过 [asset_registry.py](film/scripts/asset_registry.py) 在 `film/public/assets_normalized/` 无损派生归一化，配准裁剪产物写入 `film/public/shots_registered/`、`pilot_shots/` 或 `shots/`。
 - **指纹绑定与复杂背景强制配准复验**：人工轮廓测点（`edgeSamples`）与 `registration_overrides` 必须绑定原始文件 SHA-256。复杂背景下须采用 Lab 约束搜索与每镜头物理边缘提示 [complex_horizon_detector.py](film/scripts/complex_horizon_detector.py)，输出真实边缘覆盖率与视觉对照接触表，不得只抓最上方强对比边缘，不得靠减少采样点或更改阈值掩盖不合格；一旦替换或更新任何源图，旧测点与旧验收结论自动作废。
 - **映画视觉基线与文字安全边界（[VISUAL-DIRECTION.md](docs/VISUAL-DIRECTION.md)）**：
-  - 共享圆弧（`X=50% W, Y=47% H, Sagitta=14% H`）是贯穿硬切的**视觉锚点，而不是纯色背景分割线**；允许在弧上方呈现真实自然风景、天空云雾、远景景深、传统工坊或历史建筑空间，按镜头题材（`A–E` 五类）选取自然物理载体（河岸、山脊、桥栏、竹篮、饼缘、盘沿等）。
-  - **后期文字只能出现在实际渲染圆弧上方**：所有后期中英文标题与片尾排版及阴影在 1080p 下须满足 `pixelsBelowArc = 0` 且距圆弧保留至少 `32 px` 安全垂直间距（`TypographySafetyQA` 实测校验）；场景内实景物体（如 `P07` 单个“王老古”纸箱、古建原有匾额）不视为后期叠加字幕。
-  - **纯净观看版本禁止调试信息**：所有面向审片与发布的版本（`DirectorAnimaticV2`、`VisualDirectionPilot`、`HorizonFilm`）严禁出现 `PLACEHOLDER`、`PASS`/`FAIL`/`DRAFT`、镜头 ID、文件名、四角状态角标、底部 HUD 或白色虚线圆弧线；诊断信息与配准辅助线仅能出现在独立诊断版或画面外部边距条中。
+  - **方案 A 城市正片定位**：本片聚焦“两江交汇千年古郡 · 中国化橘红南药之都 · 向新而行的粤西门户”的高级城市形象；全片严格控制地方饮食比重（`≤ 15%`，暗背景高质感静物与微距热气呈现），圆弧上方保持干净留白（纯黑暗场、晴空渐变、晨雾云海或素宣纸），此前试制的生活化后厨/排档/吃席候选稿留存本地 `shots_candidates/` 归档用于未来独立专题片，不混入本片。
+  - **后期文字只能出现在实际渲染圆弧上方**：正文与片尾统一采用居中平行于共享圆弧的双语弯曲铭文（`ArcInscription`），在 1080p 下须满足 `pixelsBelowArc = 0` 且距圆弧保留至少 `32 px` 安全垂直间距（`verify_arc_inscriptions_1080p.py` 实测校验）。
+  - **纯净观看版本禁止调试信息**：所有面向审片与发布的版本（`DirectorAnimaticV3`、`HorizonFilm`）严禁出现 `PLACEHOLDER`、`PASS`/`FAIL`/`DRAFT`、镜头 ID、文件名、四角状态角标、底部 HUD 或白色/绿色虚线圆弧线；诊断信息与配准辅助线仅能出现在独立诊断版或画面外部边距条中。
 - **可复核证据**：所有几何误差、切帧连续性、亮度与音频曲线均须来自真实解码帧与脚本实测输出，严禁伪造测点、调低阈值、用占位预演冒充正式成片或将“渲染成功”等同于“美术/文化验收通过”。
 - **化州地域真实性及既有创意例外规则**：
   - 正式选题以 [HUAZHOU-CULTURAL-CATALOG.md](docs/HUAZHOU-CULTURAL-CATALOG.md) 的 35 项化州文化元素为主库，搭配鉴江、罗江、两江交汇与化州城市夜景。真实地点与非遗项目须以可信实物或实地参考核对，严禁拿外地建筑、外地菜式或臆造地标冒充化州风物。
@@ -37,10 +37,10 @@
 
 ## 3. 正式 36 镜头生产工作流
 
-1. **分镜与时间轴锁定**：以 `film/data/film.config.json`、`film/data/shotlist.json`（精确 36 镜：`S01` 序章 48f + A 组 8×30f + B 组 8×18f + C 组 8×12f + D 组 6×8f + E 组 4×6f + `S36` 片尾 120f = 720f / 24.000s @ 30 FPS）和 `film/scripts/build_timeline.py` 为唯一时间轴真值。
+1. **分镜与时间轴锁定**：以 `film/data/film.config.json`、`film/data/shotlist.json`（精确 36 镜：`S01` 48f + A 组 `2×32f` + B 组 `152f` + C 组 `148f` + D 组 `88f` + E 组 `44f` + F 组 `76f` + `S36` 片尾 `100f` = 720f / 24.000s @ 30 FPS）和 `film/scripts/build_timeline.py` 为唯一时间轴真值。
 2. **分批参考与生产任务单**：每批先落实真实参考照片与物理圆弧载体，按工具分发 `ChatGPT Image` / `Nano Banana` / `Google Flow` 任务单。
 3. **动态帧率与时序锁定**：`P03` 等 24 FPS 动态素材须经 `TemporalHorizonLock`、`MotionStabilityAnalyzer` 与 `minterpolate` 30 FPS 对照验证无重影/畸变后再入片。
-4. **预演与正式合成双轨验证**：未齐备全部正式素材前，使用 `director-animatic.tsx` 同时提供 **纯净观看版**（`DirectorAnimaticV2`，不含任何调试文字/占位标签）与 **外置顶栏诊断版**（`DirectorAnimaticV2Diagnostic`）核对节奏；仅当全量 36 镜通过几何、视觉、文化、排版安全与许可五重门禁，方可执行 `HorizonFilm` 1080p 最终渲染与发行质检。
+4. **预演与正式合成双轨验证**：未齐备全部正式素材前，使用 `director-animatic.tsx` 同时提供 **纯净观看版**（`DirectorAnimaticV3`，不含任何调试文字/占位标签）与 **外置顶栏诊断版**（`DirectorAnimaticV3Diagnostic`）核对节奏与高留白统一感；仅当全量 36 镜通过几何、视觉、文化、排版安全与许可五重门禁，方可执行 `HorizonFilm` 1080p 最终渲染与发行质检。
 
 ## 4. 本地研究资料
 

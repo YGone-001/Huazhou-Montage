@@ -19,6 +19,10 @@
   - 版权声明：`Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)`
   - 许可协议：SIL Open Font License, Version 1.1
   - 完整文本：见 [film/public/fonts/Newsreader-OFL.txt](film/public/fonts/Newsreader-OFL.txt)
+- **LXGW WenKai / 霞鹜文楷**（`film/public/fonts/LXGWWenKai-Regular.ttf`，v1.530 官方发布）
+  - 来源：`https://github.com/lxgw/LxgwWenKai/releases/tag/v1.530`
+  - 许可协议：SIL Open Font License, Version 1.1
+  - 完整文本：见 [film/public/fonts/LXGWWenKai-OFL.txt](film/public/fonts/LXGWWenKai-OFL.txt)
 - **说明**：字体说明见 [film/public/fonts/README.md](film/public/fonts/README.md)。
 
 ## 3. Node.js / npm 运行时依赖（`film/package.json`）
