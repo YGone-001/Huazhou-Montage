@@ -427,7 +427,8 @@
       "workingAssetState": "WORKING_MASTER_SELECTED",
       "sourceCandidatePath": null,
       "referenceSources": [
-        "https://www.mm111.net/2026/12/04/991604440.html"
+        "https://www.mm111.net/2026/12/04/991604440.html",
+        "https://m.itouchtv.cn/article/7dece57939fa710d986e9d61f8856f86"
       ],
       "reviewNote": "校对石龙山林相、地形和切点，复验铭文",
       "selectedStillHash": "a959100b9baabed61a6e29e08f76286deab80ad4888b751d296fa28f179d6f2f",
@@ -1745,167 +1746,233 @@
       "finalMediaType": "still",
       "sourceMediaType": "still",
       "originalAssetId": "PA_S11",
-      "sourcePath": "film/public/shots_raw/PA_S11_juhong_tea.jpg",
-      "sourceHash": "e4f368f3beec3affc527b709779908fa1df88cb2fe377733b50bd67b569a3577",
-      "renderInputPath": "film/public/shots_raw/PA_S11_juhong_tea.jpg",
-      "renderInputHash": "e4f368f3beec3affc527b709779908fa1df88cb2fe377733b50bd67b569a3577",
+      "sourcePath": "film/public/working_master/S11_photo_v5_celadon_infusion_refined.png",
+      "sourceHash": "4b68f356bee04d85810ff270ccb26f1fc2d8f4c677c1df67a5b64232f2a54197",
+      "renderInputPath": "film/public/working_master/S11_photo_v5_celadon_infusion_refined.png",
+      "renderInputHash": "4b68f356bee04d85810ff270ccb26f1fc2d8f4c677c1df67a5b64232f2a54197",
       "selectedCompositionFrame": 207,
       "originalAssetStatus": "PENDING_VERIFICATION",
       "originalCulturalStatus": "PENDING_VERIFICATION",
-      "sourceFormat": "JPEG",
+      "sourceFormat": "PNG",
       "selectedSourceFrame": null,
-      "selectedStillPath": "film/public/shots_raw/PA_S11_juhong_tea.jpg",
+      "selectedStillPath": "film/public/working_master/S11_photo_v5_celadon_infusion_refined.png",
       "registeredStillPath": "film/public/visual_master/registered/S11.png",
       "actualImageDimensions": [
-        2720,
-        1530
+        1672,
+        941
       ],
       "registeredDimensions": [
         1920,
         1080
       ],
       "registrationTransform": {
-        "scale": 0.818824,
-        "leftPx": -169.43669615999988,
-        "topPx": -58.90338440000011,
-        "originalScale": 0.818824,
+        "scale": 1.22,
+        "leftPx": -29.41999999999996,
+        "topPx": -0.7400000000000091,
+        "originalScale": 1.22,
         "sourcePivot": [
-          1379.34,
-          691.8500000000001
+          811.0,
+          416.672131147541
         ]
       },
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "primaryHorizonDescription": "茶盏瓷口远侧外沿",
+      "compositionStatus": "PASS",
+      "culturalAuthenticityStatus": "PASS",
+      "primaryHorizonDescription": "青瓷远侧外沿",
       "edgeSearchRegion": {
         "centerline": [
           [
-            480,
-            571
+            -29.41999999999996,
+            665.38
           ],
           [
-            960,
-            507
+            140.16000000000003,
+            603.16
           ],
           [
-            1440,
-            570
+            309.74,
+            562.9
+          ],
+          [
+            479.32000000000005,
+            537.28
+          ],
+          [
+            650.12,
+            520.1999999999999
+          ],
+          [
+            819.7,
+            511.65999999999997
+          ],
+          [
+            989.28,
+            508.0
+          ],
+          [
+            1158.8600000000001,
+            511.65999999999997
+          ],
+          [
+            1329.6599999999999,
+            523.86
+          ],
+          [
+            1499.2399999999998,
+            544.6
+          ],
+          [
+            1668.8200000000002,
+            575.1
+          ],
+          [
+            1838.4,
+            609.26
+          ],
+          [
+            2009.1999999999998,
+            681.24
           ]
         ],
-        "halfBandPx": 25,
-        "luminanceSign": -1
+        "halfBandPx": 14,
+        "luminanceSign": 1,
+        "occlusionRegions": [
+          [
+            1807,
+            1919
+          ]
+        ]
       },
-      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "edgeSearchSourceSha256": null,
+      "edgeRegionAssessment": "PASS",
+      "edgeSearchSourceSha256": "4b68f356bee04d85810ff270ccb26f1fc2d8f4c677c1df67a5b64232f2a54197",
       "futureMotionRequirement": null,
       "flowRequired": null,
       "existingVideoReuseStatus": null,
-      "imageProductionMethod": "REUSED_STILL",
-      "actualImageGenerationTool": null,
-      "inscriptionOverrides": {},
+      "imageProductionMethod": "NATIVE_IMAGE_EDIT",
+      "actualImageGenerationTool": "ChatGPT Image (Codex built-in image_gen)",
+      "inscriptionOverrides": {
+        "ink": "light",
+        "inscriptionLiftPx": 0
+      },
       "triage": "D",
       "historicalComparisonOnly": false,
       "workingAssetState": "WORKING_MASTER_SELECTED",
-      "sourceCandidatePath": null,
+      "sourceCandidatePath": "film/public/shots_candidates/S11_photo_v5_celadon_infusion_refined.png",
       "referenceSources": [
-        "https://www.hzhjh.com.cn/h-col-227.html"
+        "https://www.hzhjh.com.cn/h-col-227.html",
+        "https://www.juhong.com/article/2601",
+        "https://www.hzhjh.com.cn/sys-nd/394.html"
       ],
-      "reviewNote": "核查果皮冲泡形制，调整真实器物边缘与景深",
-      "selectedStillHash": "e4f368f3beec3affc527b709779908fa1df88cb2fe377733b50bd67b569a3577",
-      "registeredStillHash": "ca617cdf943e8a6acb4533ec88ebe9ed0e49f6e3b214c87fa800a8555385644a",
+      "reviewNote": "采用低近角青瓷和有辨识度的橘红片，茶汤清亮，茶碗远缘整宽更清楚。C11 两侧弓高仍待复核。",
+      "selectedStillHash": "4b68f356bee04d85810ff270ccb26f1fc2d8f4c677c1df67a5b64232f2a54197",
+      "registeredStillHash": "808ada918e2ac808c9535c5a608c3d160db235848e9182a2fc08346bdb2ae179",
       "hasPictureContent": true,
-      "typographyStatus": "MANUAL_REVIEW_REQUIRED",
+      "typographyStatus": "PASS",
       "typographyEvidence": {
         "hasTextPixels": true,
-        "pixelCount": 3482,
+        "pixelCount": 8668,
         "bbox": [
-          852,
-          403,
-          1064,
-          461
+          849,
+          401,
+          1067,
+          467
         ],
         "pixelsBelowArc": 0,
-        "minClearancePx": 47.8,
+        "minClearancePx": 42.23,
         "clearancePass32px": true,
-        "contrastRatio": 2.25,
-        "physicalClearancePx": null,
-        "titledFrameHash": "1b48eb6e7973ef627bfef17bf497085056fc2d58cded2a12275e7ad4d9f8b572",
-        "visualAssessment": "MANUAL_REVIEW_REQUIRED",
+        "contrastRatio": 1.6,
+        "physicalClearancePx": 45.75,
+        "titledFrameHash": "341b152d52cafc444a695288b34dd8a16e8e35d824a319558612bc77c92846ad",
+        "visualAssessment": "PASS",
         "boundaries": {
           "in": {
             "hasTextPixels": true,
-            "pixelCount": 2507,
+            "pixelCount": 7306,
             "bbox": [
-              852,
-              403,
-              1064,
-              461
+              850,
+              402,
+              1066,
+              465
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 48.23,
+            "minClearancePx": 43.66,
             "clearancePass32px": true,
-            "contrastRatio": 1.65,
-            "physicalClearancePx": null,
-            "titledFrameHash": "4606fbf5fb9f66e1e1b27ec78e0369685376bdb0058ed9a7b02df86fbe8813bf"
+            "contrastRatio": 1.62,
+            "physicalClearancePx": 46.833333333333314,
+            "titledFrameHash": "a3eed892f11201391ce844a7d837a924d5e083a43411a810097d8da32a52e3a5"
           },
           "out": {
             "hasTextPixels": true,
-            "pixelCount": 3480,
+            "pixelCount": 8667,
             "bbox": [
-              852,
-              403,
-              1064,
-              461
+              849,
+              401,
+              1067,
+              467
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 47.8,
+            "minClearancePx": 42.25,
             "clearancePass32px": true,
-            "contrastRatio": 2.25,
-            "physicalClearancePx": null,
-            "titledFrameHash": "3ddcd5ebd6f5bca0cb046c7f32388445e58fc7c3eff0beebaa56966905f60b4e"
+            "contrastRatio": 1.6,
+            "physicalClearancePx": 45.75,
+            "titledFrameHash": "7ee3329932bdc3ea5400b0ae563dfce358c2c82c476af4f15f62f8769bd03772"
           }
         }
       },
-      "staticGeometryStatus": "MANUAL_REVIEW_REQUIRED",
+      "staticGeometryStatus": "PASS",
       "physicalEdgeEvidence": {
         "in": {
           "frame": 198,
           "zoom": 1.0077274275979557,
-          "frameHash": "f72186e6df78175297a43cddd5fca4f5a8b0fbaa0d76ea597626075919f2b485",
+          "frameHash": "e19e38d880ba60084324d89b1a94917f8ea42b7749398091462362b3125f49a5",
           "measurement": {
-            "fit": null,
-            "coverage": 0.35135135135135137,
-            "targetMAE": null,
-            "maximumResidual": null
+            "fit": {
+              "apexX": 977.0271563600871,
+              "apexY": 510.2603035677007,
+              "curvature": 0.00012846623600300055,
+              "sagitta": 118.3944831003653
+            },
+            "coverage": 0.972972972972973,
+            "targetMAE": 7.3432059361842095,
+            "maximumResidual": 21.004313515999
           }
         },
         "mid": {
           "frame": 207,
           "zoom": 1.0081567291311755,
-          "frameHash": "9c3b8078cf74af0d4c1cad149f6864240bed8882429fdc7f7db4c8865733a98d",
+          "frameHash": "7c09fdb4f07f775603503d1bb9eb5058a45d3f3b543a4e9b386ad87899432876",
           "measurement": {
-            "fit": null,
-            "coverage": 0.35135135135135137,
-            "targetMAE": null,
-            "maximumResidual": null
+            "fit": {
+              "apexX": 977.3748583108812,
+              "apexY": 510.171821107259,
+              "curvature": 0.00012860215066097416,
+              "sagitta": 118.51974204915379
+            },
+            "coverage": 0.972972972972973,
+            "targetMAE": 7.327659004012688,
+            "maximumResidual": 20.958151905750015
           }
         },
         "out": {
           "frame": 215,
           "zoom": 1.0085383304940374,
-          "frameHash": "94ad9a646b53953a299c92ac1d1d365f4e79acff9e66a1cd715d7caa15442d4f",
+          "frameHash": "109b2aa1d710701c483f02381277369da336cbf265b7f280654b8a285572e57b",
           "measurement": {
-            "fit": null,
-            "coverage": 0.35135135135135137,
-            "targetMAE": null,
-            "maximumResidual": null
+            "fit": {
+              "apexX": 977.1903422954489,
+              "apexY": 510.21341438454965,
+              "curvature": 0.00012854539508951282,
+              "sagitta": 118.46743611449502
+            },
+            "coverage": 0.972972972972973,
+            "targetMAE": 7.3138506201450895,
+            "maximumResidual": 20.917152355019766
           }
         }
       },
-      "shotQualification": "CANDIDATE",
+      "shotQualification": "SHOT_QUALIFIED",
       "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
-      "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
+      "nextCutStatus": "FAIL"
     },
     {
       "shotId": "S02",
@@ -2115,7 +2182,7 @@
         }
       },
       "shotQualification": "SHOT_QUALIFIED",
-      "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
+      "previousCutStatus": "FAIL",
       "nextCutStatus": "PASS"
     },
     {
@@ -2366,7 +2433,7 @@
       },
       "shotQualification": "SHOT_QUALIFIED",
       "previousCutStatus": "PASS",
-      "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
+      "nextCutStatus": "PASS"
     },
     {
       "shotId": "S29",
@@ -2377,16 +2444,16 @@
       "finalMediaType": "still",
       "sourceMediaType": "still",
       "originalAssetId": "PA_S29",
-      "sourcePath": "film/public/working_master_local/S29_photo_v4_daqiao_drying_rack.png",
-      "sourceHash": "15f42f416de3068cec716d1b1a2f149326fdfc0b6d0e2957b23fdbdb8c385401",
-      "renderInputPath": "film/public/working_master_local/S29_photo_v4_daqiao_drying_rack.png",
-      "renderInputHash": "15f42f416de3068cec716d1b1a2f149326fdfc0b6d0e2957b23fdbdb8c385401",
+      "sourcePath": "film/public/working_master/S29_photo_v6_receiving_bamboo_tray.png",
+      "sourceHash": "8cf6d557afbdd36e711cbb07e5293f055f70e8341194f32900e11558d45d1f53",
+      "renderInputPath": "film/public/working_master/S29_photo_v6_receiving_bamboo_tray.png",
+      "renderInputHash": "8cf6d557afbdd36e711cbb07e5293f055f70e8341194f32900e11558d45d1f53",
       "selectedCompositionFrame": 272,
       "originalAssetStatus": "PENDING_VERIFICATION",
       "originalCulturalStatus": "PENDING_VERIFICATION",
       "sourceFormat": "PNG",
       "selectedSourceFrame": null,
-      "selectedStillPath": "film/public/working_master_local/S29_photo_v4_daqiao_drying_rack.png",
+      "selectedStillPath": "film/public/working_master/S29_photo_v6_receiving_bamboo_tray.png",
       "registeredStillPath": "film/public/visual_master/registered/S29.png",
       "actualImageDimensions": [
         1672,
@@ -2397,119 +2464,208 @@
         1080
       ],
       "registrationTransform": {
-        "scale": 1.1484141232794733,
-        "leftPx": 0.0,
-        "topPx": -0.25463794135248463,
-        "originalScale": 1.1484141232794733,
+        "scale": 1.4675,
+        "leftPx": -249.53663043478264,
+        "topPx": -5.684341886080802e-14,
+        "originalScale": 1.4675,
         "sourcePivot": [
-          835.9353830119854,
-          442.2225638353309
+          824.2157617954226,
+          345.89437819420783
         ]
       },
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "primaryHorizonDescription": "晾晒架的前景镀锌支撑拱",
-      "edgeSearchRegion": null,
-      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "edgeSearchSourceSha256": null,
+      "compositionStatus": "PASS",
+      "culturalAuthenticityStatus": "PASS",
+      "primaryHorizonDescription": "红系扎带的圆形竹笪远侧实体边",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            -249.53663043478264,
+            738.1525
+          ],
+          [
+            -45.55413043478262,
+            650.1025
+          ],
+          [
+            158.4283695652174,
+            594.3375
+          ],
+          [
+            362.41086956521735,
+            556.1825
+          ],
+          [
+            567.8608695652174,
+            531.235
+          ],
+          [
+            771.8433695652172,
+            513.625
+          ],
+          [
+            975.8258695652173,
+            507.75499999999994
+          ],
+          [
+            1179.8083695652174,
+            504.8200000000001
+          ],
+          [
+            1385.2583695652174,
+            523.8975
+          ],
+          [
+            1589.2408695652175,
+            553.2475000000001
+          ],
+          [
+            1793.2233695652171,
+            603.1425
+          ]
+        ],
+        "halfBandPx": 14,
+        "luminanceSign": 0,
+        "occlusionRegions": [
+          [
+            1893,
+            1907
+          ]
+        ]
+      },
+      "edgeRegionAssessment": "PASS",
+      "edgeSearchSourceSha256": "8cf6d557afbdd36e711cbb07e5293f055f70e8341194f32900e11558d45d1f53",
       "futureMotionRequirement": "展示整果压直、传统日晒及农户制作，器具按实物复核。",
       "flowRequired": null,
       "existingVideoReuseStatus": null,
       "imageProductionMethod": "NATIVE_IMAGE_EDIT",
       "actualImageGenerationTool": "ChatGPT Image (Codex built-in image_gen)",
       "inscriptionOverrides": {
-        "inscriptionLiftPx": 0
+        "ink": "light",
+        "inscriptionLiftPx": 0,
+        "inscriptionEn": "DRIED CUCUMBER"
       },
       "triage": "C",
       "historicalComparisonOnly": false,
       "workingAssetState": "WORKING_MASTER_SELECTED",
-      "sourceCandidatePath": "film/public/shots_candidates/S29_photo_v4_daqiao_drying_rack.png",
+      "sourceCandidatePath": "film/public/shots_candidates/S29_photo_v6_receiving_bamboo_tray.png",
       "referenceSources": [
         "https://www.sohu.com/a/570074653_100116740",
         "https://www.ndls.org.cn/standard/detail/eb2c94dc32038b52b04b343179977514",
-        "https://static.nfnews.com/content/202507/16/c11512628.html"
+        "https://static.nfnews.com/content/202507/16/c11512628.html",
+        "https://www.thepaper.cn/newsDetail_forward_34382125",
+        "https://www.bzchaxun.com/view/7102054042000000.html"
       ],
-      "reviewNote": "网架、黄瓜压晒、整根形态均有当地生产证据。近拱两端超出可测纵向区域。",
-      "selectedStillHash": "15f42f416de3068cec716d1b1a2f149326fdfc0b6d0e2957b23fdbdb8c385401",
-      "registeredStillHash": "8397b3d0194849134a29a22ccde09768db8cdcdf057ac7ad861baec22820d184",
+      "reviewNote": "依据笪桥非遗公开资料的圆竹笪、成品厚薄和色泽，采用压后分拣近景，后方有晒架和滚棒。裁切保留整片瓜干，操作者手部从右边局部入画。 竹笪红绑带处用 Lab 明综合色差沿同一实体边取样，铭文与裸帧比较通过。",
+      "selectedStillHash": "8cf6d557afbdd36e711cbb07e5293f055f70e8341194f32900e11558d45d1f53",
+      "registeredStillHash": "c9cdcf304ff9587f2827a6f52c84dff53415a1c645f625548de125b0265ce836",
       "hasPictureContent": true,
-      "typographyStatus": "MANUAL_REVIEW_REQUIRED",
+      "typographyStatus": "PASS",
       "typographyEvidence": {
         "hasTextPixels": true,
-        "pixelCount": 10238,
+        "pixelCount": 9189,
         "bbox": [
-          807,
-          400,
-          1111,
-          472
+          860,
+          401,
+          1053,
+          466
         ],
         "pixelsBelowArc": 0,
-        "minClearancePx": 37.78,
+        "minClearancePx": 41.78,
         "clearancePass32px": true,
-        "contrastRatio": 1.72,
-        "physicalClearancePx": null,
-        "titledFrameHash": "59a117801a1d9448820dd30e7c26f316409b0d719eaafe7c6c7ade82e7839401",
-        "visualAssessment": "MANUAL_REVIEW_REQUIRED",
+        "contrastRatio": 1.41,
+        "physicalClearancePx": 39.0,
+        "titledFrameHash": "3c6166abf1d9c19faad2aab91caa323fbeda24a7dfe6942c6a03176381937d96",
+        "visualAssessment": "PASS",
         "boundaries": {
           "in": {
             "hasTextPixels": true,
-            "pixelCount": 8321,
+            "pixelCount": 7708,
             "bbox": [
-              808,
-              401,
-              1109,
-              471
+              862,
+              402,
+              1052,
+              465
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 38.86,
+            "minClearancePx": 42.82,
             "clearancePass32px": true,
-            "contrastRatio": 1.71,
-            "physicalClearancePx": null,
-            "titledFrameHash": "1d96cf062c05ba00006a79f776cbe640e990b85c1e2dfa67561f4119e8859036"
+            "contrastRatio": 1.48,
+            "physicalClearancePx": 40.0,
+            "titledFrameHash": "eabd94ba400af3d28a1c1f9672ec5d93bc6b3823f4c5b2c031868e680fbc6d7e"
           },
           "out": {
             "hasTextPixels": true,
-            "pixelCount": 10233,
+            "pixelCount": 9189,
             "bbox": [
-              807,
-              400,
-              1111,
-              472
+              860,
+              401,
+              1053,
+              466
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 37.82,
+            "minClearancePx": 41.78,
             "clearancePass32px": true,
-            "contrastRatio": 1.73,
-            "physicalClearancePx": null,
-            "titledFrameHash": "2c72a11ab0009151abe84e864d0b8005781eea784f1eaa205fa058e62db4ce1b"
+            "contrastRatio": 1.41,
+            "physicalClearancePx": 39.0,
+            "titledFrameHash": "fd9a8a0c2a81732e8b780c4f8643cda17a7495af880109ab36b7b864d4c02503"
           }
         }
       },
-      "staticGeometryStatus": "MANUAL_REVIEW_REQUIRED",
+      "staticGeometryStatus": "PASS",
       "physicalEdgeEvidence": {
         "in": {
           "frame": 264,
           "zoom": 1.0108756388415674,
-          "frameHash": "06825a942e0e8b79c5f9068a17e837f116600ec6c7c6a48c0e9ef143d6ae4a52",
-          "measurement": null
+          "frameHash": "07f299dcec6998bf30410b57c194dba6bcd5870fd90d37679a5efbc858737e61",
+          "measurement": {
+            "fit": {
+              "apexX": 968.4005343399183,
+              "apexY": 504.0753002905782,
+              "curvature": 0.00013674508857116063,
+              "sagitta": 126.02427362718163
+            },
+            "coverage": 0.9459459459459459,
+            "targetMAE": 9.456029918472412,
+            "maximumResidual": 19.666705539751547
+          }
         },
         "mid": {
           "frame": 272,
           "zoom": 1.0112572402044293,
-          "frameHash": "95df73b13fe1fdfa350705bee3c237d83995dbb90cce197de4478e1e54762153",
-          "measurement": null
+          "frameHash": "7f97111514204785e51c5f29ee053758691cdb16706f04a06b75c043275bca28",
+          "measurement": {
+            "fit": {
+              "apexX": 968.8248924907624,
+              "apexY": 504.1135643581382,
+              "curvature": 0.00013645262824099974,
+              "sagitta": 125.75474218690536
+            },
+            "coverage": 0.9459459459459459,
+            "targetMAE": 9.441238084969958,
+            "maximumResidual": 19.625926200455524
+          }
         },
         "out": {
           "frame": 279,
           "zoom": 1.0115911413969336,
-          "frameHash": "dc188bdb2450107e8d682b6737a0f5635052bab317d1bb3d289278cd71563a5f",
-          "measurement": null
+          "frameHash": "78d0e1139d5f3e8be217ac5548d275e2e6cc7a5d415e2b645339352b9d38d206",
+          "measurement": {
+            "fit": {
+              "apexX": 969.0063805290927,
+              "apexY": 504.0746658939592,
+              "curvature": 0.00013648937064959164,
+              "sagitta": 125.78860399066366
+            },
+            "coverage": 0.9459459459459459,
+            "targetMAE": 9.428304385189113,
+            "maximumResidual": 19.59026951654073
+          }
         }
       },
-      "shotQualification": "CANDIDATE",
-      "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
-      "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
+      "shotQualification": "SHOT_QUALIFIED",
+      "previousCutStatus": "PASS",
+      "nextCutStatus": "PASS"
     },
     {
       "shotId": "S21",
@@ -2540,13 +2696,13 @@
         1080
       ],
       "registrationTransform": {
-        "scale": 0.903529,
-        "leftPx": -271.02212134,
-        "topPx": -75.57375776000009,
-        "originalScale": 0.903529,
+        "scale": 1.0,
+        "leftPx": -406.8870853508852,
+        "topPx": -141.52333656141644,
+        "originalScale": 1.0,
         "sourcePivot": [
-          1362.46,
-          645.44
+          1366.8870853508852,
+          649.1233365614164
         ]
       },
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
@@ -2556,31 +2712,31 @@
       "edgeSearchRegion": {
         "centerline": [
           [
-            0,
-            642
+            -106.9275695633454,
+            652.6667312283281
           ],
           [
-            480,
-            535
+            424.3226725428847,
+            534.2421980921476
           ],
           [
-            960,
-            496
+            955.5729146491149,
+            491.07811592101643
           ],
           [
-            1440,
-            533
+            1486.8231567553448,
+            532.028655416705
           ],
           [
-            1920,
-            647
+            2018.0733988615752,
+            658.2005879169346
           ]
         ],
         "halfBandPx": 25,
         "luminanceSign": 1
       },
       "edgeRegionAssessment": "PASS",
-      "edgeSearchSourceSha256": null,
+      "edgeSearchSourceSha256": "7823d0369ce90af0d81ba46789ece4251285a5a70ebaa52ab0b003cc992e8732",
       "futureMotionRequirement": null,
       "flowRequired": null,
       "existingVideoReuseStatus": null,
@@ -2595,9 +2751,9 @@
         "https://www.nanyueguyidao.cn/ViewMessage.aspx?ColumnId=35&MessageId=13713",
         "https://k.sina.com.cn/article_3649418972_d985b6dc01901nzoq.html"
       ],
-      "reviewNote": "竹篾簸箕、切成格状的白米糕、芝麻和香油与化州本地工艺记载一致。",
+      "reviewNote": "竹篾簸箕、切成格状的白米糕、芝麻和香油与化州本地工艺记载一致。 保留原簸箕炊图，等比近移重配准以衔接田艾籺实体竹沿。",
       "selectedStillHash": "7823d0369ce90af0d81ba46789ece4251285a5a70ebaa52ab0b003cc992e8732",
-      "registeredStillHash": "3183481cdcc4f0fa35169321b8c2a871bff49b206ad95991e2c293ddc4a5bce9",
+      "registeredStillHash": "e8bfd91899f4efc9820e0eb2733e9f1d6a950e03924d1b29cb52c86caedf733b",
       "hasPictureContent": true,
       "typographyStatus": "PASS",
       "typographyEvidence": {
@@ -2612,9 +2768,9 @@
         "pixelsBelowArc": 0,
         "minClearancePx": 47.71,
         "clearancePass32px": true,
-        "contrastRatio": 8.91,
-        "physicalClearancePx": 52.0,
-        "titledFrameHash": "f5976195870cb813df2cd99575271dea49c9cf4d66dd14cf85f6ca9955f9111b",
+        "contrastRatio": 8.45,
+        "physicalClearancePx": 49.0,
+        "titledFrameHash": "708a781f5224f42eb7ee3402b945be2e8b671a0c558ee97be6ca132a8bd20caa",
         "visualAssessment": "PASS",
         "boundaries": {
           "in": {
@@ -2629,9 +2785,9 @@
             "pixelsBelowArc": 0,
             "minClearancePx": 47.71,
             "clearancePass32px": true,
-            "contrastRatio": 6.25,
-            "physicalClearancePx": 52.0,
-            "titledFrameHash": "52a7f70e4864588480f83885fdab1d3b7f1bb5e1ce425aafdf0115a3f50fcf2d"
+            "contrastRatio": 5.95,
+            "physicalClearancePx": 49.0,
+            "titledFrameHash": "5a7d3ef3cbb370ed6284d52f5672bd74a8bee085f996bbd11c79876ba1fa2b3f"
           },
           "out": {
             "hasTextPixels": true,
@@ -2645,9 +2801,9 @@
             "pixelsBelowArc": 0,
             "minClearancePx": 47.71,
             "clearancePass32px": true,
-            "contrastRatio": 8.91,
-            "physicalClearancePx": 52.0,
-            "titledFrameHash": "edb804886c285a153aaf9c7085fd3a99c0e00ad342feed8e1cce5370f81255e2"
+            "contrastRatio": 8.45,
+            "physicalClearancePx": 49.0,
+            "titledFrameHash": "63ef517511061c81bbec2180f701d2bb5cdccea547f4a98d4e60d485061636c4"
           }
         }
       },
@@ -2656,55 +2812,55 @@
         "in": {
           "frame": 280,
           "zoom": 1.0116388415672912,
-          "frameHash": "2e31391798e07a1aa041f184067479212979d31c224637d1b092b4fa90ced005",
+          "frameHash": "1007729a9c23a6944ecf92a8ed9700169f1cf5b3c132d9deb09e4b00e9677ecb",
           "measurement": {
             "fit": {
-              "apexX": 964.1185940739415,
-              "apexY": 514.1913868815543,
-              "curvature": 0.0001481642498164965,
-              "sagitta": 136.5481726308832
+              "apexX": 959.9643814085539,
+              "apexY": 511.6094021866943,
+              "curvature": 0.0001323053473412735,
+              "sagitta": 121.93260810971765
             },
             "coverage": 1.0,
-            "targetMAE": 3.5954015932434307,
-            "maximumResidual": 7.905395465384174
+            "targetMAE": 6.024281178078226,
+            "maximumResidual": 17.66296730388399
           }
         },
         "mid": {
           "frame": 288,
           "zoom": 1.0120204429301534,
-          "frameHash": "f58887fdf27409baa9decd2ccdbbdf0972d1668ade49548ce3e9ba81ec2968fb",
+          "frameHash": "26d8e81bf795130c2d380df3136f70b45f026553b501a99e4e80aec4653bd4b2",
           "measurement": {
             "fit": {
-              "apexX": 964.1185940739415,
-              "apexY": 514.1913868815543,
-              "curvature": 0.0001481642498164965,
-              "sagitta": 136.5481726308832
+              "apexX": 960.3212615334415,
+              "apexY": 511.50629609859726,
+              "curvature": 0.00013245031844646087,
+              "sagitta": 122.06621348025834
             },
             "coverage": 1.0,
-            "targetMAE": 3.622230609617659,
-            "maximumResidual": 7.905959034165164
+            "targetMAE": 6.010161495376342,
+            "maximumResidual": 17.617318232624484
           }
         },
         "out": {
           "frame": 295,
           "zoom": 1.0123543441226577,
-          "frameHash": "402715f6bc93b7973001cee16c0a0d03312216ef7a7212d294277f109d999e12",
+          "frameHash": "7d517b6ec3bbe2a881c61eb07a76f0a9d4e78024546ccad328baa0919f4eb9ba",
           "measurement": {
             "fit": {
-              "apexX": 963.8993891588424,
-              "apexY": 514.16811206888,
-              "curvature": 0.0001481369174931544,
-              "sagitta": 136.5229831616911
+              "apexX": 959.9643814085539,
+              "apexY": 511.6094021866943,
+              "curvature": 0.0001323053473412735,
+              "sagitta": 121.93260810971765
             },
             "coverage": 1.0,
-            "targetMAE": 3.6490844997781626,
-            "maximumResidual": 7.906451808323766
+            "targetMAE": 5.997815504970045,
+            "maximumResidual": 17.57740352577696
           }
         }
       },
       "shotQualification": "SHOT_QUALIFIED",
-      "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
-      "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
+      "previousCutStatus": "PASS",
+      "nextCutStatus": "PASS"
     },
     {
       "shotId": "S31",
@@ -2715,16 +2871,16 @@
       "finalMediaType": "procedural",
       "sourceMediaType": "still",
       "originalAssetId": "PROC_CITRUS_GOLD_FLOW",
-      "sourcePath": "film/public/working_master_local/S31_photo_v4_mugwort_handwork.png",
-      "sourceHash": "12f72479d479b802619f5b1935313810a972306e345106c76c9a5445d38d02e9",
-      "renderInputPath": "film/public/working_master_local/S31_photo_v4_mugwort_handwork.png",
-      "renderInputHash": "12f72479d479b802619f5b1935313810a972306e345106c76c9a5445d38d02e9",
+      "sourcePath": "film/public/working_master/S31_photo_v6_pinching_woven_tray.png",
+      "sourceHash": "b00ec64782515181dba9d4a46dc41c04d13ef9811f49a71f37858fe39f5445db",
+      "renderInputPath": "film/public/working_master/S31_photo_v6_pinching_woven_tray.png",
+      "renderInputHash": "b00ec64782515181dba9d4a46dc41c04d13ef9811f49a71f37858fe39f5445db",
       "selectedCompositionFrame": 304,
       "originalAssetStatus": "PENDING_VERIFICATION",
       "originalCulturalStatus": "PASS",
       "sourceFormat": "PNG",
       "selectedSourceFrame": null,
-      "selectedStillPath": "film/public/working_master_local/S31_photo_v4_mugwort_handwork.png",
+      "selectedStillPath": "film/public/working_master/S31_photo_v6_pinching_woven_tray.png",
       "registeredStillPath": "film/public/visual_master/registered/S31.png",
       "actualImageDimensions": [
         1672,
@@ -2735,187 +2891,206 @@
         1080
       ],
       "registrationTransform": {
-        "scale": 1.1490125673249552,
-        "leftPx": 0.0,
-        "topPx": -0.019022849086411497,
-        "originalScale": 1.1490125673249552,
+        "scale": 1.255,
+        "leftPx": -46.059999999999945,
+        "topPx": -3.5699999999999363,
+        "originalScale": 1.255,
         "sourcePivot": [
-          835.5,
-          441.78718082334547
+          801.6414342629482,
+          407.3067729083665
         ]
       },
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "primaryHorizonDescription": "竹匾远侧外沿",
+      "compositionStatus": "PASS",
+      "culturalAuthenticityStatus": "PASS",
+      "primaryHorizonDescription": "竹编托盘远侧实体竹缘",
       "edgeSearchRegion": {
         "centerline": [
           [
-            0.0,
-            468.7781046194953
+            -46.059999999999945,
+            664.09
           ],
           [
-            240.0,
-            404.4334008492978
+            128.38500000000005,
+            605.105
           ],
           [
-            480.0,
-            363.06894842559944
+            302.83000000000004,
+            562.4350000000001
           ],
           [
-            720.0,
-            335.4926468098005
+            477.275,
+            539.845
           ],
           [
-            960.0,
-            327.44955883852583
+            652.975,
+            526.04
           ],
           [
-            1200.0,
-            332.0456091078256
+            827.42,
+            517.255
           ],
           [
-            1440.0,
-            358.4728981562996
+            1001.865,
+            516
           ],
           [
-            1680.0,
-            403.28438828197284
+            1176.31,
+            519.765
           ],
           [
-            1920.0,
-            471.0761297541452
+            1352.01,
+            532.315
+          ],
+          [
+            1526.455,
+            553.65
+          ],
+          [
+            1700.8999999999999,
+            583.77
+          ],
+          [
+            1875.3449999999998,
+            630.205
+          ],
+          [
+            2051.045,
+            690.445
           ]
         ],
-        "halfBandPx": 26,
-        "luminanceSign": 0,
+        "halfBandPx": 14,
+        "luminanceSign": 1,
         "occlusionRegions": []
       },
-      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "edgeSearchSourceSha256": "12f72479d479b802619f5b1935313810a972306e345106c76c9a5445d38d02e9",
+      "edgeRegionAssessment": "PASS",
+      "edgeSearchSourceSha256": "b00ec64782515181dba9d4a46dc41c04d13ef9811f49a71f37858fe39f5445db",
       "futureMotionRequirement": null,
       "flowRequired": null,
       "existingVideoReuseStatus": null,
       "imageProductionMethod": "NATIVE_IMAGE_EDIT",
       "actualImageGenerationTool": "ChatGPT Image (Codex built-in image_gen)",
-      "inscriptionOverrides": {},
+      "inscriptionOverrides": {
+        "ink": "light",
+        "inscriptionLiftPx": 0
+      },
       "triage": "A",
       "historicalComparisonOnly": false,
       "workingAssetState": "WORKING_MASTER_SELECTED",
-      "sourceCandidatePath": "film/public/shots_candidates/S31_photo_v4_mugwort_handwork.png",
+      "sourceCandidatePath": "film/public/shots_candidates/S31_photo_v6_pinching_woven_tray.png",
       "referenceSources": [
         "https://gdxk.southcn.com/mm/wyzp/content/post_369778.html"
       ],
-      "reviewNote": "墨绿手捏月牙形和叶垫有工艺依据；成品形态过整齐，竹匾上沿明显偏高。",
-      "selectedStillHash": "12f72479d479b802619f5b1935313810a972306e345106c76c9a5445d38d02e9",
-      "registeredStillHash": "3c56ac04393e7a6d1e8b7861fc83bcbc9bda449d3acf0464b616805fe7e7d732",
+      "reviewNote": "采用东湖市场报道可核的墨绿月牙、蕉叶、椰子丝和手捏包合工序，低机位为右边拖罗饼保留自然实体过渡。",
+      "selectedStillHash": "b00ec64782515181dba9d4a46dc41c04d13ef9811f49a71f37858fe39f5445db",
+      "registeredStillHash": "2673c30b7ed67707e880627f6acc60999e58d6a505e3bbfd04c74f318ca3c5bd",
       "hasPictureContent": true,
-      "typographyStatus": "MANUAL_REVIEW_REQUIRED",
+      "typographyStatus": "PASS",
       "typographyEvidence": {
         "hasTextPixels": true,
-        "pixelCount": 11979,
+        "pixelCount": 8328,
         "bbox": [
-          809,
-          400,
-          1110,
-          470
+          810,
+          403,
+          1106,
+          465
         ],
         "pixelsBelowArc": 0,
-        "minClearancePx": 40.3,
+        "minClearancePx": 45.32,
         "clearancePass32px": true,
-        "contrastRatio": 1.16,
-        "physicalClearancePx": null,
-        "titledFrameHash": "f21ddc8a4ef6c5e86ef763b65bb25e5f71b00afc4197086f7a3aefd2840e1baa",
-        "visualAssessment": "MANUAL_REVIEW_REQUIRED",
+        "contrastRatio": 3.74,
+        "physicalClearancePx": 53.0,
+        "titledFrameHash": "f87ebc5e0e1c74bd966790f1fb5a93c78fb9ec8968e116ed651b5c36caa5322b",
+        "visualAssessment": "PASS",
         "boundaries": {
           "in": {
             "hasTextPixels": true,
-            "pixelCount": 10138,
+            "pixelCount": 6303,
             "bbox": [
               810,
-              401,
-              1108,
-              468
+              403,
+              1106,
+              464
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 42.09,
+            "minClearancePx": 46.82,
             "clearancePass32px": true,
-            "contrastRatio": 1.2,
-            "physicalClearancePx": null,
-            "titledFrameHash": "b5c458fa4ef6ebaa341b27b6bf7f0424d7fbea2319c66fe14bdb700ed996e69b"
+            "contrastRatio": 2.91,
+            "physicalClearancePx": 54.875,
+            "titledFrameHash": "9ed8e37da17dcaf33a133472494796252661f36cfa5160404f0ec0b3c15dfa92"
           },
           "out": {
             "hasTextPixels": true,
-            "pixelCount": 11979,
+            "pixelCount": 8327,
             "bbox": [
-              809,
-              400,
-              1110,
-              470
+              810,
+              403,
+              1106,
+              465
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 40.29,
+            "minClearancePx": 45.32,
             "clearancePass32px": true,
-            "contrastRatio": 1.16,
-            "physicalClearancePx": null,
-            "titledFrameHash": "f55f83d84cfd343efe96afd734c5a5ac3dd7659ae6131e304701f3c8e815a3c4"
+            "contrastRatio": 3.74,
+            "physicalClearancePx": 53.0,
+            "titledFrameHash": "c9c3e79ca83859e2bf7089ad435c067f9e921eeaa8a10236ec6dba059d64a5c8"
           }
         }
       },
-      "staticGeometryStatus": "MANUAL_REVIEW_REQUIRED",
+      "staticGeometryStatus": "PASS",
       "physicalEdgeEvidence": {
         "in": {
           "frame": 296,
           "zoom": 1.0124020442930153,
-          "frameHash": "fb7f6371b348d7b349dfb74c5242de3e60e835f686565fc38740b780d4d6b58f",
+          "frameHash": "f127461a8cb7cbf11dac1578afc158b7e69037b41a88648431d494748ea491e2",
           "measurement": {
             "fit": {
-              "apexX": 937.3863773958817,
-              "apexY": 324.4550311858666,
-              "curvature": 0.0001400473848789144,
-              "sagitta": 129.06766990440752
+              "apexX": 959.85376779499,
+              "apexY": 515.4629282943555,
+              "curvature": 0.00012090789214246112,
+              "sagitta": 111.42871339849216
             },
-            "coverage": 0.8648648648648649,
-            "targetMAE": 189.12323830938277,
-            "maximumResidual": 202.60812748199498
+            "coverage": 1.0,
+            "targetMAE": 8.297375338588232,
+            "maximumResidual": 19.571703574072785
           }
         },
         "mid": {
           "frame": 304,
           "zoom": 1.0127836456558774,
-          "frameHash": "77da0672adb0e5991efaa8bcdfe19973667144675de8a089829cda53c2014c68",
+          "frameHash": "b94c5dbd9df1a6751921433b6644cd2189292014c50a17a4104b16ca45dd57ed",
           "measurement": {
             "fit": {
-              "apexX": 935.4586852823043,
-              "apexY": 324.8096167994679,
-              "curvature": 0.00013906666312892815,
-              "sagitta": 128.1638367396202
+              "apexX": 959.85376779499,
+              "apexY": 515.4629282943555,
+              "curvature": 0.00012090789214246112,
+              "sagitta": 111.42871339849216
             },
-            "coverage": 0.8648648648648649,
-            "targetMAE": 189.16988104789874,
-            "maximumResidual": 202.57647450647937
+            "coverage": 1.0,
+            "targetMAE": 8.283718319263897,
+            "maximumResidual": 19.526123289330258
           }
         },
         "out": {
           "frame": 311,
           "zoom": 1.0131175468483815,
-          "frameHash": "6f9d07a68f586b829fc7bfe287d804f9d1c11070ccdea0a1e4dfa8b9073f85a6",
+          "frameHash": "6664d1eab05433146831c4b6e03b55e3ef5f971a1c864d8ab2295aef99fe803f",
           "measurement": {
             "fit": {
-              "apexX": 934.2172305012183,
-              "apexY": 324.74417135603113,
-              "curvature": 0.00013941201331027687,
-              "sagitta": 128.48211146675118
+              "apexX": 959.85376779499,
+              "apexY": 515.4629282943555,
+              "curvature": 0.00012090789214246112,
+              "sagitta": 111.42871339849216
             },
-            "coverage": 0.8648648648648649,
-            "targetMAE": 189.21851574323188,
-            "maximumResidual": 203.11507650916428
+            "coverage": 1.0,
+            "targetMAE": 8.271982693976975,
+            "maximumResidual": 19.486268706911005
           }
         }
       },
-      "shotQualification": "CANDIDATE",
-      "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
-      "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
+      "shotQualification": "SHOT_QUALIFIED",
+      "previousCutStatus": "PASS",
+      "nextCutStatus": "PASS"
     },
     {
       "shotId": "S16",
@@ -3159,7 +3334,7 @@
         }
       },
       "shotQualification": "SHOT_QUALIFIED",
-      "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
+      "previousCutStatus": "PASS",
       "nextCutStatus": "PASS"
     },
     {
@@ -3482,9 +3657,12 @@
       "workingAssetState": "WORKING_MASTER_SELECTED",
       "sourceCandidatePath": "film/public/shots_candidates/S28_photo_v4_field_dance.png",
       "referenceSources": [
-        "https://www.ihchina.cn/project_details/13100.html"
+        "https://www.ihchina.cn/project_details/13100.html",
+        "https://culture.southcn.com/node_650be29145/0575e49f57.shtml",
+        "https://www.ihchina.cn/ccr_detail/1502.html",
+        "https://static.nfnews.com/content/202410/23/c10189175.html"
       ],
-      "reviewNote": "两身服饰和道具可见，面具局部细节仍待核对；舞者截断草缘，草坡整体过低。",
+      "reviewNote": "两身服饰和道具可见，面具局部细节仍待核对；舞者截断草缘，草坡整体过低。 国家档案已经核到科本和樟木面具，现用画面两名角色与实物面具的对应仍需逐一查证。",
       "selectedStillHash": "9400c06305214cab7bc179c381c3f9b606a1bb5f7bbe665d74dfa2cc2de537f3",
       "registeredStillHash": "844685e048a67b97db828c65b219fee64e5e07e2f6c489adb2873bdaa5a38fb3",
       "hasPictureContent": true,
@@ -6312,6 +6490,6 @@
     "GATE_STATIC_TYPOGRAPHY": false,
     "GATE_NO_PLACEHOLDERS": true
   },
-  "qualifiedDesignHash": "4fff983f4a3dbbeaaf873df831e301cff27737dbc87d308ba1d7c99c5ad77cb2",
+  "qualifiedDesignHash": "e8b87ee0c38d656322455f9f7d121247956ced42a81527497d523c2f4409fbf2",
   "qualifiedTimelineHash": "1637994f931e90c71d660507a11ed19cf2de2033b1478e30dcf51c44e86313ad"
 }

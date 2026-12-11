@@ -144,7 +144,8 @@
       "directorReviewNote": "校对石龙山林相、地形和切点，复验铭文",
       "historicalComparisonOnly": false,
       "referenceSources": [
-        "https://www.mm111.net/2026/12/04/991604440.html"
+        "https://www.mm111.net/2026/12/04/991604440.html",
+        "https://m.itouchtv.cn/article/7dece57939fa710d986e9d61f8856f86"
       ],
       "workingAssetState": "WORKING_MASTER_SELECTED"
     },
@@ -417,34 +418,100 @@
     },
     "S11": {
       "triage": "D",
-      "primaryHorizonDescription": "茶盏瓷口远侧外沿",
+      "primaryHorizonDescription": "青瓷远侧外沿",
       "reviewNote": "碗口两侧转入近缘，宽度不足处留空。",
       "edgeSearchRegion": {
         "centerline": [
           [
-            480,
-            571
+            -29.41999999999996,
+            665.38
           ],
           [
-            960,
-            507
+            140.16000000000003,
+            603.16
           ],
           [
-            1440,
-            570
+            309.74,
+            562.9
+          ],
+          [
+            479.32000000000005,
+            537.28
+          ],
+          [
+            650.12,
+            520.1999999999999
+          ],
+          [
+            819.7,
+            511.65999999999997
+          ],
+          [
+            989.28,
+            508.0
+          ],
+          [
+            1158.8600000000001,
+            511.65999999999997
+          ],
+          [
+            1329.6599999999999,
+            523.86
+          ],
+          [
+            1499.2399999999998,
+            544.6
+          ],
+          [
+            1668.8200000000002,
+            575.1
+          ],
+          [
+            1838.4,
+            609.26
+          ],
+          [
+            2009.1999999999998,
+            681.24
           ]
         ],
-        "halfBandPx": 25,
-        "luminanceSign": -1
+        "halfBandPx": 14,
+        "luminanceSign": 1,
+        "occlusionRegions": [
+          [
+            1807,
+            1919
+          ]
+        ]
       },
-      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "directorReviewNote": "核查果皮冲泡形制，调整真实器物边缘与景深",
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "PASS",
+      "directorReviewNote": "采用低近角青瓷和有辨识度的橘红片，茶汤清亮，茶碗远缘整宽更清楚。C11 两侧弓高仍待复核。",
       "historicalComparisonOnly": false,
       "referenceSources": [
-        "https://www.hzhjh.com.cn/h-col-227.html"
+        "https://www.hzhjh.com.cn/h-col-227.html",
+        "https://www.juhong.com/article/2601",
+        "https://www.hzhjh.com.cn/sys-nd/394.html"
       ],
-      "workingAssetState": "WORKING_MASTER_SELECTED"
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "imageCandidate": {
+        "path": "film/public/working_master/S11_photo_v5_celadon_infusion_refined.png",
+        "sha256": "4b68f356bee04d85810ff270ccb26f1fc2d8f4c677c1df67a5b64232f2a54197",
+        "registrationTransform": {
+          "scale": 1.22,
+          "leftPx": -29.41999999999996,
+          "topPx": -0.7400000000000091
+        },
+        "originalCandidate": "film/public/shots_candidates/S11_photo_v5_celadon_infusion_refined.png",
+        "tool": "ChatGPT Image (Codex built-in image_gen)"
+      },
+      "edgeSearchSourceSha256": "4b68f356bee04d85810ff270ccb26f1fc2d8f4c677c1df67a5b64232f2a54197",
+      "inscriptionOverrides": {
+        "ink": "light",
+        "inscriptionLiftPx": 0
+      },
+      "culturalAuthenticityStatus": "PASS",
+      "inscriptionVisualStatus": "PASS"
     },
     "S12": {
       "triage": "I",
@@ -1029,24 +1096,24 @@
       "edgeSearchRegion": {
         "centerline": [
           [
-            0,
-            642
+            -106.9275695633454,
+            652.6667312283281
           ],
           [
-            480,
-            535
+            424.3226725428847,
+            534.2421980921476
           ],
           [
-            960,
-            496
+            955.5729146491149,
+            491.07811592101643
           ],
           [
-            1440,
-            533
+            1486.8231567553448,
+            532.028655416705
           ],
           [
-            1920,
-            647
+            2018.0733988615752,
+            658.2005879169346
           ]
         ],
         "halfBandPx": 25,
@@ -1055,14 +1122,24 @@
       "edgeRegionAssessment": "PASS",
       "compositionStatus": "PASS",
       "inscriptionVisualStatus": "PASS",
-      "directorReviewNote": "竹篾簸箕、切成格状的白米糕、芝麻和香油与化州本地工艺记载一致。",
+      "directorReviewNote": "竹篾簸箕、切成格状的白米糕、芝麻和香油与化州本地工艺记载一致。 保留原簸箕炊图，等比近移重配准以衔接田艾籺实体竹沿。",
       "historicalComparisonOnly": false,
       "referenceSources": [
         "https://www.nanyueguyidao.cn/ViewMessage.aspx?ColumnId=35&MessageId=13713",
         "https://k.sina.com.cn/article_3649418972_d985b6dc01901nzoq.html"
       ],
       "workingAssetState": "WORKING_MASTER_SELECTED",
-      "culturalAuthenticityStatus": "PASS"
+      "culturalAuthenticityStatus": "PASS",
+      "localRegistration": {
+        "sourceHash": "7823d0369ce90af0d81ba46789ece4251285a5a70ebaa52ab0b003cc992e8732",
+        "renderInputHash": "7823d0369ce90af0d81ba46789ece4251285a5a70ebaa52ab0b003cc992e8732",
+        "transform": {
+          "scale": 1.0,
+          "leftPx": -406.8870853508852,
+          "topPx": -141.5233365614164
+        }
+      },
+      "edgeSearchSourceSha256": "7823d0369ce90af0d81ba46789ece4251285a5a70ebaa52ab0b003cc992e8732"
     },
     "S22": {
       "triage": "B",
@@ -1381,11 +1458,14 @@
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
-      "directorReviewNote": "两身服饰和道具可见，面具局部细节仍待核对；舞者截断草缘，草坡整体过低。",
+      "directorReviewNote": "两身服饰和道具可见，面具局部细节仍待核对；舞者截断草缘，草坡整体过低。 国家档案已经核到科本和樟木面具，现用画面两名角色与实物面具的对应仍需逐一查证。",
       "historicalComparisonOnly": false,
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
       "referenceSources": [
-        "https://www.ihchina.cn/project_details/13100.html"
+        "https://www.ihchina.cn/project_details/13100.html",
+        "https://culture.southcn.com/node_650be29145/0575e49f57.shtml",
+        "https://www.ihchina.cn/ccr_detail/1502.html",
+        "https://static.nfnews.com/content/202410/23/c10189175.html"
       ],
       "workingAssetState": "WORKING_MASTER_SELECTED",
       "edgeSearchRegion": {
@@ -1460,35 +1540,96 @@
     },
     "S29": {
       "triage": "C",
-      "primaryHorizonDescription": "晾晒架的前景镀锌支撑拱",
+      "primaryHorizonDescription": "红系扎带的圆形竹笪远侧实体边",
       "reviewNote": "只跟轮廓，剔除下方的镜面反射。",
-      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "PASS",
       "inscriptionOverrides": {
-        "inscriptionLiftPx": 0
+        "ink": "light",
+        "inscriptionLiftPx": 0,
+        "inscriptionEn": "DRIED CUCUMBER"
       },
-      "directorReviewNote": "网架、黄瓜压晒、整根形态均有当地生产证据。近拱两端超出可测纵向区域。",
+      "directorReviewNote": "依据笪桥非遗公开资料的圆竹笪、成品厚薄和色泽，采用压后分拣近景，后方有晒架和滚棒。裁切保留整片瓜干，操作者手部从右边局部入画。 竹笪红绑带处用 Lab 明综合色差沿同一实体边取样，铭文与裸帧比较通过。",
       "historicalComparisonOnly": false,
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PASS",
+      "inscriptionVisualStatus": "PASS",
       "referenceSources": [
         "https://www.sohu.com/a/570074653_100116740",
         "https://www.ndls.org.cn/standard/detail/eb2c94dc32038b52b04b343179977514",
-        "https://static.nfnews.com/content/202507/16/c11512628.html"
+        "https://static.nfnews.com/content/202507/16/c11512628.html",
+        "https://www.thepaper.cn/newsDetail_forward_34382125",
+        "https://www.bzchaxun.com/view/7102054042000000.html"
       ],
       "workingAssetState": "WORKING_MASTER_SELECTED",
       "futureMotionRequirement": "展示整果压直、传统日晒及农户制作，器具按实物复核。",
       "imageCandidate": {
-        "path": "film/public/working_master_local/S29_photo_v4_daqiao_drying_rack.png",
-        "sha256": "15f42f416de3068cec716d1b1a2f149326fdfc0b6d0e2957b23fdbdb8c385401",
+        "path": "film/public/working_master/S29_photo_v6_receiving_bamboo_tray.png",
+        "sha256": "8cf6d557afbdd36e711cbb07e5293f055f70e8341194f32900e11558d45d1f53",
         "registrationTransform": {
-          "scale": 1.1484141232794733,
-          "leftPx": 0.0,
-          "topPx": -0.25463794135248463
+          "scale": 1.4675,
+          "leftPx": -249.53663043478264,
+          "topPx": 0
         },
-        "tool": "ChatGPT Image (Codex built-in image_gen)",
-        "originalCandidate": "film/public/shots_candidates/S29_photo_v4_daqiao_drying_rack.png"
-      }
+        "originalCandidate": "film/public/shots_candidates/S29_photo_v6_receiving_bamboo_tray.png",
+        "tool": "ChatGPT Image (Codex built-in image_gen)"
+      },
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            -249.53663043478264,
+            738.1525
+          ],
+          [
+            -45.55413043478262,
+            650.1025
+          ],
+          [
+            158.4283695652174,
+            594.3375
+          ],
+          [
+            362.41086956521735,
+            556.1825
+          ],
+          [
+            567.8608695652174,
+            531.235
+          ],
+          [
+            771.8433695652172,
+            513.625
+          ],
+          [
+            975.8258695652173,
+            507.75499999999994
+          ],
+          [
+            1179.8083695652174,
+            504.8200000000001
+          ],
+          [
+            1385.2583695652174,
+            523.8975
+          ],
+          [
+            1589.2408695652175,
+            553.2475000000001
+          ],
+          [
+            1793.2233695652171,
+            603.1425
+          ]
+        ],
+        "halfBandPx": 14,
+        "luminanceSign": 0,
+        "occlusionRegions": [
+          [
+            1893,
+            1907
+          ]
+        ]
+      },
+      "edgeSearchSourceSha256": "8cf6d557afbdd36e711cbb07e5293f055f70e8341194f32900e11558d45d1f53"
     },
     "S30": {
       "triage": "I",
@@ -1521,14 +1662,14 @@
     },
     "S31": {
       "triage": "A",
-      "primaryHorizonDescription": "竹匾远侧外沿",
+      "primaryHorizonDescription": "竹编托盘远侧实体竹缘",
       "reviewNote": "区分上缘和其余多条流纹。",
-      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
-      "directorReviewNote": "墨绿手捏月牙形和叶垫有工艺依据；成品形态过整齐，竹匾上沿明显偏高。",
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "PASS",
+      "inscriptionVisualStatus": "PASS",
+      "directorReviewNote": "采用东湖市场报道可核的墨绿月牙、蕉叶、椰子丝和手捏包合工序，低机位为右边拖罗饼保留自然实体过渡。",
       "historicalComparisonOnly": false,
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "culturalAuthenticityStatus": "PASS",
       "referenceSources": [
         "https://gdxk.southcn.com/mm/wyzp/content/post_369778.html"
       ],
@@ -1536,62 +1677,77 @@
       "edgeSearchRegion": {
         "centerline": [
           [
-            0.0,
-            468.7781046194953
+            -46.059999999999945,
+            664.09
           ],
           [
-            240.0,
-            404.4334008492978
+            128.38500000000005,
+            605.105
           ],
           [
-            480.0,
-            363.06894842559944
+            302.83000000000004,
+            562.4350000000001
           ],
           [
-            720.0,
-            335.4926468098005
+            477.275,
+            539.845
           ],
           [
-            960.0,
-            327.44955883852583
+            652.975,
+            526.04
           ],
           [
-            1200.0,
-            332.0456091078256
+            827.42,
+            517.255
           ],
           [
-            1440.0,
-            358.4728981562996
+            1001.865,
+            516
           ],
           [
-            1680.0,
-            403.28438828197284
+            1176.31,
+            519.765
           ],
           [
-            1920.0,
-            471.0761297541452
+            1352.01,
+            532.315
+          ],
+          [
+            1526.455,
+            553.65
+          ],
+          [
+            1700.8999999999999,
+            583.77
+          ],
+          [
+            1875.3449999999998,
+            630.205
+          ],
+          [
+            2051.045,
+            690.445
           ]
         ],
-        "halfBandPx": 26,
-        "luminanceSign": 0,
+        "halfBandPx": 14,
+        "luminanceSign": 1,
         "occlusionRegions": []
       },
-      "edgeSearchSourceSha256": "12f72479d479b802619f5b1935313810a972306e345106c76c9a5445d38d02e9",
+      "edgeSearchSourceSha256": "b00ec64782515181dba9d4a46dc41c04d13ef9811f49a71f37858fe39f5445db",
       "imageCandidate": {
-        "path": "film/public/working_master_local/S31_photo_v4_mugwort_handwork.png",
-        "sha256": "12f72479d479b802619f5b1935313810a972306e345106c76c9a5445d38d02e9",
+        "path": "film/public/working_master/S31_photo_v6_pinching_woven_tray.png",
+        "sha256": "b00ec64782515181dba9d4a46dc41c04d13ef9811f49a71f37858fe39f5445db",
         "registrationTransform": {
-          "scale": 1.1490125673249552,
-          "leftPx": 0.0,
-          "topPx": -0.019022849086411497,
-          "originalScale": 1.1484141232794733,
-          "sourcePivot": [
-            835.5,
-            441.7871808233455
-          ]
+          "scale": 1.255,
+          "leftPx": -46.059999999999945,
+          "topPx": -3.5699999999999363
         },
-        "tool": "ChatGPT Image (Codex built-in image_gen)",
-        "originalCandidate": "film/public/shots_candidates/S31_photo_v4_mugwort_handwork.png"
+        "originalCandidate": "film/public/shots_candidates/S31_photo_v6_pinching_woven_tray.png",
+        "tool": "ChatGPT Image (Codex built-in image_gen)"
+      },
+      "inscriptionOverrides": {
+        "ink": "light",
+        "inscriptionLiftPx": 0
       }
     },
     "S32": {
@@ -1915,12 +2071,12 @@
       "status": "MANUAL_REVIEW_REQUIRED",
       "note": "展陈器皿切茶碗，实物呼应；玻璃反光和茶口可见范围要复核。",
       "previousFrameSha256": "7a9d84bb699b8d8bec06b380987692682e3486464b6765fbd81702af4fc6907b",
-      "nextFrameSha256": "f72186e6df78175297a43cddd5fca4f5a8b0fbaa0d76ea597626075919f2b485"
+      "nextFrameSha256": "e19e38d880ba60084324d89b1a94917f8ea42b7749398091462362b3125f49a5"
     },
     "S11>S02": {
       "status": "MANUAL_REVIEW_REQUIRED",
       "note": "浅色茶饮转暗背景热汤，方向保持但明显由亮切暗，茶器远沿跨度待核。",
-      "previousFrameSha256": "94ad9a646b53953a299c92ac1d1d365f4e79acff9e66a1cd715d7caa15442d4f",
+      "previousFrameSha256": "109b2aa1d710701c483f02381277369da336cbf265b7f280654b8a285572e57b",
       "nextFrameSha256": "9c01eb41075e6f9801ac5d163b507d531f36513c957a6e343dbbd265a00a6996"
     },
     "S02>S13": {
@@ -1930,27 +2086,27 @@
       "nextFrameSha256": "8ce0b6a0d7a06c731387583a3f97859ecddd0d32d310374d83d6bfb2342ca260"
     },
     "S13>S29": {
-      "status": "MANUAL_REVIEW_REQUIRED",
-      "note": "白瓷盘切晒场，核日晒架真正可见的拱线与白瓷盘；曝光和主体高度留待复核。",
+      "status": "PASS",
+      "note": "白瓷盘切入笪桥压后分拣竹笪，前后器皿同位，画面由暖厨房接遮荫的农家手作区。",
       "previousFrameSha256": "f204a8cc3b4cdbf84fb112dba5f51f0f9c21d4a17bf3161b2d3e2757b5638f81",
-      "nextFrameSha256": "06825a942e0e8b79c5f9068a17e837f116600ec6c7c6a48c0e9ef143d6ae4a52"
+      "nextFrameSha256": "07f299dcec6998bf30410b57c194dba6bcd5870fd90d37679a5efbc858737e61"
     },
     "S29>S21": {
-      "status": "MANUAL_REVIEW_REQUIRED",
-      "note": "晾晒架切簸箕，实物工艺在同章连续，近缘待建立。",
-      "previousFrameSha256": "dc188bdb2450107e8d682b6737a0f5635052bab317d1bb3d289278cd71563a5f",
-      "nextFrameSha256": "2e31391798e07a1aa041f184067479212979d31c224637d1b092b4fa90ced005"
+      "status": "PASS",
+      "note": "笪桥浅竹笪远缘与蒸米浆的竹簸箕衔接，实际边缘及受光位置相近。",
+      "previousFrameSha256": "78d0e1139d5f3e8be217ac5548d275e2e6cc7a5d415e2b645339352b9d38d206",
+      "nextFrameSha256": "1007729a9c23a6944ecf92a8ed9700169f1cf5b3c132d9deb09e4b00e9677ecb"
     },
     "S21>S31": {
-      "status": "MANUAL_REVIEW_REQUIRED",
-      "note": "黑场簸箕切工坊手捏田艾籺，物理竹缘高度和照明有差，需要量测真实边。",
-      "previousFrameSha256": "402715f6bc93b7973001cee16c0a0d03312216ef7a7212d294277f109d999e12",
-      "nextFrameSha256": "fb7f6371b348d7b349dfb74c5242de3e60e835f686565fc38740b780d4d6b58f"
+      "status": "PASS",
+      "note": "竹簸箕切至田艾籺，竹材上沿连续，白色米糕切墨绿糯面，工艺手作可读。",
+      "previousFrameSha256": "7d517b6ec3bbe2a881c61eb07a76f0a9d4e78024546ccad328baa0919f4eb9ba",
+      "nextFrameSha256": "f127461a8cb7cbf11dac1578afc158b7e69037b41a88648431d494748ea491e2"
     },
     "S31>S16": {
-      "status": "MANUAL_REVIEW_REQUIRED",
-      "note": "捏籺切掰饼，手部延续；实际竹匾和木托盘上缘需统一。",
-      "previousFrameSha256": "6f9d07a68f586b829fc7bfe287d804f9d1c11070ccdea0a1e4dfa8b9073f85a6",
+      "status": "PASS",
+      "note": "捏籺切掰饼，手部从画面右下延续，实际竹匾切到圆木托盘，铭文均在上缘之上。",
+      "previousFrameSha256": "6664d1eab05433146831c4b6e03b55e3ef5f971a1c864d8ab2295aef99fe803f",
       "nextFrameSha256": "abf892e2c319a27a69548d19b158d26cabd4b1d241514a359a82f8e80cd9ba0b"
     },
     "S16>S19": {
