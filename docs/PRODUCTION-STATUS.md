@@ -4,7 +4,11 @@
 
 2026-12-11，正式顺序更新为山水化州、南药之乡、舌尖化州、非遗烟火、古城文脉、今日化州。帧数依次为 144、72、144、114、102、144，合计 720。S 编号与历史素材保留，N 编号标记当前播放位。分镜见 [FORMAL-STORYBOARD.md](FORMAL-STORYBOARD.md)。
 
-本地静态重建仍为 `PENDING_VERIFICATION`。本地重排版解码 36/36 张审查画面，其中 17 张为历史对照，另 19 张保持候选。按实际入点、末点复验 35 处切点，0 通过、2 失败、33 待复核。七项门禁均开放。详见 `reports/static-visual-master/` 中按新帧位生产的单镜、硬切及参考照片证据。完整静态审片须等七项门禁通过，`IMAGE_LOCK` 由用户导演确认。当前新增 Google Flow 调用和积分均为 0。
+当前工作版已有 36 张独立 1080p 底图，历史对照已退出工作播序。东方红村金月湖与笪桥黄瓜干已替换原题材。经一轮资料核对，王家拳、村BA、罗安堡、化州站与鉴江一号也已接入原播放位。工作暂用图、单镜达标和导演锁定分别登记。
+
+按实际首中末帧和 35 处实际边界复验，素材覆盖及无占位门禁已通过。摄影、实体几何、相邻切点、地域形制及铭文的全片门禁仍须关闭。工作图和输入指纹见 [静态母版登记](../film/data/static-visual-master.json)，逐镜和切点证据在本地 `reports/static-visual-master/`。完整静态审片未编码，`IMAGE_LOCK = PENDING_DIRECTOR_APPROVAL`，新增 Google Flow 调用与积分均为 0。
+
+本轮采用 12 张此前候选和 17 张本轮新图。5 镜通过单镜综合验收。35 处硬切有 2 通过、1 失败、32 待复核。牛杂至香油鸡的 C12 为 2.89 px，拖罗饼至糖水的 C17 为 1.97 px。年例整箱、主要菜盘和同桌互动在首尾帧完整保留。年例单镜实体几何、构图与铭文通过，地域及商业标识发行核对继续开放。
 
 ## 历史记录 · 上一轮静态母版验收
 
@@ -27,6 +31,8 @@ python film/scripts/static_visual_master.py make-stills
 python film/scripts/static_visual_master.py make-boundary-titles
 python film/scripts/static_visual_master.py audit
 ```
+
+单镜修改可给两个 still 子命令传入 `--shot Sxx`，再按该镜首尾及相邻切点复核。肉眼切点判定与两帧 SHA-256 绑定，源变化后自动回到待复核。
 
 `render` 子命令要求七项静态门禁同时通过，审片文件交付后由导演确认 `IMAGE_LOCK`。Google Flow 仍需批次实时报价和独立授权。
 

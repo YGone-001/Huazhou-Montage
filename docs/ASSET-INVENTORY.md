@@ -2,7 +2,11 @@
 
 ## 独立静态母版
 
-静态试配来源与处理见 [static-visual-master.json](../film/data/static-visual-master.json)，正式混合媒介来源继续登记在 [asset-registry.json](../film/data/asset-registry.json)。配准图、切帧证据和本轮未经正式验收的原生图片候选留本地。S13 保留手持勺淋油构图，S16 保留双手掰饼和椰丝，S19 保留注汤空间，S35 将尖峰改为宽的树冠山脊。四个候选均有原始 PNG、输入与输出 SHA-256、提示词及实测。历史动态源保留。S25 在原图上等比重取景。
+实际工作底图、播放位、S 编号、等比配准参数、源图指纹与单镜及两侧切点状态见 [static-visual-master.json](../film/data/static-visual-master.json)。正式混合媒介来源独立登记在 [asset-registry.json](../film/data/asset-registry.json)。
+
+单镜通过且已采用的公开原创图放在 `film/public/working_master/`。暂用图放在本地 `film/public/working_master_local/`，年例商业标识限于本地审阅。生成原稿、失败候选、报告及第三方实物资料均按原路径保留。发布档仅含获准的工作图，完整工作母版恢复需要本地备份。
+
+跨设备恢复时先同步仓库，再从备份复制 [静态设计清单](../film/data/static-visual-design.json) 每个 `imageCandidate.path` 所需文件。若尚有 `originalCandidate`，可从该原稿按原字节复制到工作路径，用 PowerShell `Get-FileHash -Algorithm SHA256` 对照 `sha256`。本地逐项清单 `reports/static-visual-master/working-master-local-restore.json` 另含 S03、S33 的本地配准输入及 S04 的定格派生视频。原始参考清单位于 `reports/static-visual-master/convergence-native-image-ledger.json`。复核后执行生产状态页的静态生成命令。未拿到本地图时应暂停该镜并追溯原稿。
 
 ## 六章摄影重建
 

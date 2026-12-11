@@ -28,7 +28,7 @@ DESIGN = DATA / "static-visual-design.json"
 SIZE = (qa.WIDTH, qa.HEIGHT)
 PASS = "PASS"
 REVIEW = "MANUAL_REVIEW_REQUIRED"
-PENDING = "PENDING_VERIFICATION"
+DIRECTOR_PENDING = "PENDING_DIRECTOR_APPROVAL"
 
 
 def write_json(path, data):
@@ -125,13 +125,14 @@ def build(timeline, config, design):
             raise ValueError(f"{sid} selected frame is outside the edit")
         registered = MASTER / "registered" / f"{sid}.png"
         selected = MASTER / "source" / f"{sid}.png"
-        source = ROOT / asset["sourcePath"]
-        source_type = asset["mediaType"]
-        source_hash = hash_file(source)
-        if source_hash != asset["sourceHash"]:
-            raise ValueError(f"{sid} source fingerprint mismatch")
-        render_input = PUBLIC / asset["registration"]["src"] if asset.get("registration") else source
         alternate = notes.get("imageCandidate")
+        if not alternate:
+            source = ROOT / asset["sourcePath"]
+            source_type = asset["mediaType"]
+            source_hash = hash_file(source)
+            if source_hash != asset["sourceHash"]:
+                raise ValueError(f"{sid} source fingerprint mismatch")
+            render_input = PUBLIC / asset["registration"]["src"] if asset.get("registration") else source
         transform = None
         if alternate:
             render_input = source = ROOT / alternate["path"]
@@ -141,6 +142,7 @@ def build(timeline, config, design):
             if source_hash != alternate["sha256"]:
                 raise ValueError(f"{sid} generated candidate fingerprint mismatch")
             pixels = decode(source)
+            selected = source
             source_type = "still"
             transform = alternate["registrationTransform"]
             production = "NATIVE_IMAGE_EDIT"
@@ -158,6 +160,9 @@ def build(timeline, config, design):
             selected = render_input
             production = "REUSED_STILL"
         render_input_hash = hash_file(render_input)
+        edge_source_hash = notes.get("edgeSearchSourceSha256")
+        if edge_source_hash and edge_source_hash != source_hash:
+            raise ValueError(f"{sid} edge search source fingerprint mismatch")
         override = notes.get("localRegistration")
         if override:
             if (source_hash, render_input_hash) != (override["sourceHash"], override["renderInputHash"]):
@@ -191,15 +196,19 @@ def build(timeline, config, design):
             "culturalAuthenticityStatus": notes.get("culturalAuthenticityStatus", asset["culturalStatus"]),
             "primaryHorizonDescription": notes["primaryHorizonDescription"],
             "edgeSearchRegion": notes.get("edgeSearchRegion"), "edgeRegionAssessment": notes.get("edgeRegionAssessment", REVIEW),
+            "edgeSearchSourceSha256": edge_source_hash,
             "futureMotionRequirement": notes.get("futureMotionRequirement"), "flowRequired": notes.get("flowRequired"),
             "existingVideoReuseStatus": notes.get("existingVideoReuseStatus"),
             "imageProductionMethod": production, "actualImageGenerationTool": alternate.get("tool") if alternate else None,
             "inscriptionOverrides": notes.get("inscriptionOverrides", {}),
             "triage": notes["triage"],
             "historicalComparisonOnly": notes.get("historicalComparisonOnly", False),
+            "workingAssetState": notes.get("workingAssetState"),
+            "sourceCandidatePath": alternate.get("originalCandidate") if alternate else None,
+            "referenceSources": notes.get("referenceSources", []),
             "reviewNote": notes.get("directorReviewNote", notes["reviewNote"]),
         })
-    registry = {"schemaVersion": 1, "imageLock": "PENDING_VERIFICATION", "shots": rows}
+    registry = {"schemaVersion": 1, "imageLock": DIRECTOR_PENDING, "shots": rows}
     if jobs:
         render_jobs(registry, jobs, "procedural-still-jobs.json")
     for row in rows:
@@ -213,10 +222,12 @@ def build(timeline, config, design):
     return registry
 
 
-def still_images(registry, timeline, *, boundary_titles=False):
+def still_images(registry, timeline, *, boundary_titles=False, shot_ids=()):
     jobs = []
     for shot, master in zip(timeline["allShots"], registry["shots"], strict=True):
         sid = master["shotId"]
+        if shot_ids and sid not in shot_ids:
+            continue
         if boundary_titles:
             for label, frame in (("in", shot["from"]), ("out", shot["to"] - 1)):
                 jobs.append({"frame": frame, "output": str(OUT / "frames" / f"{sid}-{label}-inscribed.png"),
@@ -227,6 +238,8 @@ def still_images(registry, timeline, *, boundary_titles=False):
         jobs.append({"frame": master["selectedCompositionFrame"],
                      "output": str(OUT / "frames" / f"{sid}-inscribed.png"), "inscribed": True})
     (OUT / "frames").mkdir(exist_ok=True)
+    if not jobs:
+        raise ValueError("No still jobs match the requested shots")
     render_jobs(registry, jobs, "static-boundary-title-jobs.json" if boundary_titles else "static-still-jobs.json")
 
 
@@ -297,8 +310,8 @@ def make_chapter_contact(path, timeline, config, clean_items, rows):
         items = []
         for slot in slots:
             row = by_id[slot["id"]]
-            suffix = " · 历史对照" if row["historicalComparisonOnly"] else " · 候选"
-            items.append((f"{slot['editPosition']} / {slot['id']}{suffix}", pictures[slot["id"]]))
+            label = working_label(row)
+            items.append((f"{label} · {slot['title']}", pictures[slot["id"]]))
         make_contact(path.parent / f"CHAPTER-{index:02}-STILLS.jpg", f"{caption} · 静态画面", items, 2, thumb_width=960)
     cols, width, height, bar = 7, 200, 113, 28
     canvas = Image.new("RGB", (cols * width, 40 + sum(bar + ((len(slots) + cols - 1) // cols) * (height + 20)
@@ -372,6 +385,15 @@ def write_flow_queue(rows, timeline):
     (OUT / "FLOW-PRODUCTION-QUEUE.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+def working_label(row):
+    identifier = f"{row['editPosition']} / {row['shotId']}"
+    if row["historicalComparisonOnly"]:
+        return f"{identifier} · 缺工作底图"
+    if row.get("shotQualification") == "SHOT_QUALIFIED":
+        return f"{identifier} · 单镜通过"
+    return f"{identifier} · 工作暂用"
+
+
 def audit(registry,timeline,config):
     rows = registry["shots"]
     design = qa.read_json(DESIGN)
@@ -430,11 +452,16 @@ def audit(registry,timeline,config):
         status = "FAIL" if "FAIL" in statuses else PASS if all(s == PASS for s in statuses) else REVIEW
         master["staticGeometryStatus"]=status if master["edgeRegionAssessment"]==PASS else REVIEW
         master["physicalEdgeEvidence"]=results
-        review_label = f"{shot['editPosition']} / {sid}"
+        criteria = ("staticGeometryStatus", "compositionStatus", "culturalAuthenticityStatus", "typographyStatus")
+        master["shotQualification"] = ("SHOT_QUALIFIED" if not master["historicalComparisonOnly"]
+                                       and all(master[field] == PASS for field in criteria) else "CANDIDATE")
+        review_label = working_label(master)
+        clean_tile = Image.fromarray(cv2.cvtColor(clean,cv2.COLOR_BGR2RGB))
+        titled_tile = Image.fromarray(cv2.cvtColor(titled,cv2.COLOR_BGR2RGB))
         if master["historicalComparisonOnly"]:
-            review_label += " · 历史对照"
-        clean_items.append((review_label,Image.fromarray(cv2.cvtColor(clean,cv2.COLOR_BGR2RGB))))
-        titled_items.append((review_label,Image.fromarray(cv2.cvtColor(titled,cv2.COLOR_BGR2RGB))))
+            clean_tile = titled_tile = Image.new("RGB", (480, 270), "#2a3541")
+        clean_items.append((review_label,clean_tile))
+        titled_items.append((review_label,titled_tile))
         marked.append((f"{review_label}  {master['staticGeometryStatus']}",paint(clean,m,cam,config)))
     cuts=[]
     pairs=[]
@@ -443,6 +470,9 @@ def audit(registry,timeline,config):
         first,lc,lm=frame_data[l,"out"]
         second,rc,rm=frame_data[r,"in"]
         visual_review = visual_reviews.get(f"{l}>{r}", {})
+        if (visual_review.get("previousFrameSha256"), visual_review.get("nextFrameSha256")) != (
+                a["physicalEdgeEvidence"]["out"]["frameHash"], b["physicalEdgeEvidence"]["in"]["frameHash"]):
+            visual_review = {}
         explicit = visual_review.get("status", REVIEW)
         preliminary = qa.compare(lm,rm,([],[]),explicit,require_drift=False)
         final=preliminary if a["edgeRegionAssessment"]==b["edgeRegionAssessment"]==PASS else (
@@ -486,9 +516,14 @@ def audit(registry,timeline,config):
         artwork.append((f"{sid} 本轮候选",Image.open(ROOT/m["registeredStillPath"]).convert("RGB")))
     if artwork:
         make_contact(OUT/"STATIC-IMAGE-BEFORE-AFTER.jpg","原画面与本轮图像编辑",artwork,2)
+    missing = Image.new("RGB", (480, 270), "#2a3541")
+    make_contact(OUT/"SHOT-QUALIFIED-ONLY.jpg","36 个播放位 · 单镜验收通过的素材",
+                 [item if row["shotQualification"] == "SHOT_QUALIFIED"
+                  else (f"{row['editPosition']} / {row['shotId']} · 缺合格底图", missing)
+                  for row, item in zip(rows, clean_items, strict=True)], 4)
     gates=gate_result(rows,cuts,timeline)
     registry["gates"]=gates
-    registry["imageLock"]=PENDING
+    registry["imageLock"]=DIRECTOR_PENDING
     registry["qualifiedDesignHash"] = hash_file(DESIGN)
     registry["qualifiedTimelineHash"] = hash_file(DATA / "timeline.json")
     write_registry(registry)
@@ -529,7 +564,7 @@ def render_review(registry, timeline):
     if (metadata["width"], metadata["height"], metadata["fps"], metadata["totalFrames"]) != (*SIZE, 30, 720):
         raise ValueError("The encoded static review does not match the locked output specification")
     verify_review_cuts(output, cuts, registry["shots"])
-    registry["imageLock"] = "PENDING_DIRECTOR_APPROVAL"
+    registry["imageLock"] = DIRECTOR_PENDING
     registry["reviewVideoHash"] = hash_file(output)
     write_json(REGISTRY, registry)
 
@@ -563,15 +598,21 @@ def verify_review_cuts(video, cuts, shots):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("operation",choices=("prepare","make-stills","make-boundary-titles","audit","render"))
+    parser.add_argument("--shot", action="append", default=[], help="Render only this shot; repeat for multiple shots.")
     args=parser.parse_args()
+    if args.shot and args.operation not in {"make-stills", "make-boundary-titles"}:
+        parser.error("--shot applies to still rendering operations")
     timeline=qa.read_json(DATA/"timeline.json")
     config=qa.read_json(DATA/"film.config.json")
+    unknown_shots = set(args.shot) - {shot["id"] for shot in timeline["allShots"]}
+    if unknown_shots:
+        parser.error(f"Unknown shot IDs: {', '.join(sorted(unknown_shots))}")
     if args.operation=="prepare":
         build(timeline,config,qa.read_json(DESIGN))
     else:
         registry=qa.read_json(REGISTRY)
         if args.operation in {"make-stills", "make-boundary-titles"}:
-            still_images(registry,timeline,boundary_titles=args.operation == "make-boundary-titles")
+            still_images(registry,timeline,boundary_titles=args.operation == "make-boundary-titles",shot_ids=args.shot)
         elif args.operation=="audit":
             audit(registry,timeline,config)
         else:

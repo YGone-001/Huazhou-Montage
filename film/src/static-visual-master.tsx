@@ -40,7 +40,7 @@ export const StaticVisualMaster: React.FC<MasterProps> = ({
 
   return (
     <AbsoluteFill style={{overflow: 'hidden', backgroundColor: '#0c1016'}}>
-      {slot.mediaType === 'procedural' ? (
+      {registeredView && slot.mediaType === 'procedural' ? (
         <ProceduralHorizon frame={frame - slot.from} apexY={apexY} zoom={zoom}
           variant={slot.proceduralVariant as ProceduralVariant} />
       ) : (

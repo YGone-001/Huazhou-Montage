@@ -2,80 +2,111 @@
   "shots": {
     "S01": {
       "triage": "C",
-      "primaryHorizonDescription": "滨水步道外护栏顶边",
+      "primaryHorizonDescription": "近侧实物绿色河岸上缘",
       "reviewNote": "滨水步道护栏顶边；下移 15 px、14 px 窄带实测 MAE 7.6 / 最大 18.1。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            632
-          ],
-          [
-            480,
-            542
-          ],
-          [
-            960,
-            501
-          ],
-          [
-            1440,
-            542
-          ],
-          [
-            1920,
-            633
-          ]
-        ],
-        "halfBandPx": 14,
-        "luminanceSign": 0,
-        "minContrast": 4.0
-      },
-      "edgeRegionAssessment": "PASS",
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "futureMotionRequirement": "河面微波及晨光渐起，护栏和城市建筑稳定。",
       "flowRequired": null,
       "existingVideoReuseStatus": "CHECK_REUSE",
-      "directorReviewNote": "用实拍校对两江交汇方向、桥位、城市尺度及护栏",
-      "historicalComparisonOnly": false
+      "directorReviewNote": "以化州三江六岸现场照片核对河道、桥和高楼方向。重构近侧草岸无形制证据支撑全幅共享弧，机位仍须逐项核。",
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://static.nfnews.com/content/202409/23/c9992769.html",
+        "https://www.sohu.com/a/581548066_121106875"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S01_photo_v4_referenced_confluence.png",
+        "sha256": "f732c404d9b0b7c7bc50576a7717ffb24e30ab1c5203e6e201809ef2d49c519c",
+        "registrationTransform": {
+          "scale": 1.1484141232794733,
+          "leftPx": 0.0,
+          "topPx": -0.25463794135248463
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S01_photo_v4_referenced_confluence.png"
+      }
     },
     "S02": {
       "triage": "B",
-      "primaryHorizonDescription": "汤锅远侧钢边的上轮廓",
+      "primaryHorizonDescription": "钢锅远侧上唇",
       "reviewNote": "食材与蒸汽在锅唇下方，避开内侧高光。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            704
-          ],
-          [
-            480,
-            556
-          ],
-          [
-            960,
-            508
-          ],
-          [
-            1440,
-            555
-          ],
-          [
-            1920,
-            701
-          ]
-        ],
-        "halfBandPx": 25,
-        "luminanceSign": 1
-      },
       "edgeRegionAssessment": "PASS",
       "compositionStatus": "PASS",
       "futureMotionRequirement": "清汤牛杂小幅沸腾，食物、钢锅唇及器具保持形制。",
       "flowRequired": null,
       "existingVideoReuseStatus": "CHECK_REUSE",
-      "directorReviewNote": "重拍或重生，剪刀和轻沸清汤，保持锅沿可见",
-      "historicalComparisonOnly": false
+      "directorReviewNote": "剪刀移到画面右下，远沿全宽可见，保留清汤、牛肚和萝卜的真实质感。",
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://www.thepaper.cn/newsDetail_forward_20291194"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            -3.6882206701502582,
+            680.5859745443458
+          ],
+          [
+            247.43052479595562,
+            590.4176637845233
+          ],
+          [
+            498.5492702620615,
+            541.1256539024869
+          ],
+          [
+            749.6680157281673,
+            515.8785268897366
+          ],
+          [
+            1000.7867611942733,
+            509.86730617241506
+          ],
+          [
+            1251.9055066603792,
+            519.4852593201296
+          ],
+          [
+            1503.024252126485,
+            551.9458511936656
+          ],
+          [
+            1754.1429975925907,
+            610.8558142234164
+          ],
+          [
+            2005.2617430586968,
+            701.024124983239
+          ]
+        ],
+        "halfBandPx": 26,
+        "luminanceSign": 1,
+        "occlusionRegions": []
+      },
+      "edgeSearchSourceSha256": "a028b45d1e51d21c7462899b15fb7c1f198b6ea64574dccea195f5ade0de3139",
+      "culturalAuthenticityStatus": "PASS",
+      "inscriptionVisualStatus": "PASS",
+      "imageCandidate": {
+        "path": "film/public/working_master/S02_photo_v5_clear_rim.png",
+        "sha256": "a028b45d1e51d21c7462899b15fb7c1f198b6ea64574dccea195f5ade0de3139",
+        "registrationTransform": {
+          "scale": 1.202244143464301,
+          "leftPx": -3.6882206701502582,
+          "topPx": -3.490943086841412,
+          "originalScale": 1.202244143464301,
+          "sourcePivot": [
+            801.5744771218058,
+            425.11410503869723
+          ]
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S02_photo_v5_clear_rim.png"
+      }
     },
     "S03": {
       "triage": "C",
@@ -111,7 +142,11 @@
       "edgeRegionAssessment": "PASS",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "directorReviewNote": "校对石龙山林相、地形和切点，复验铭文",
-      "historicalComparisonOnly": false
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://www.mm111.net/2026/12/04/991604440.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED"
     },
     "S04": {
       "triage": "B",
@@ -149,156 +184,236 @@
       "flowRequired": null,
       "existingVideoReuseStatus": "CHECK_REUSE",
       "directorReviewNote": "查证化州段地点与两岸格局，复验实际裁切",
-      "historicalComparisonOnly": false
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://static.nfnews.com/content/202603/31/c12296256.html?enterColumnId=14"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED"
     },
     "S05": {
       "triage": "A",
-      "primaryHorizonDescription": "竹篮最外侧远缘",
+      "primaryHorizonDescription": "近侧果园地表轮廓",
       "reviewNote": "化橘红鲜果完整，局部叶片跨过篮边。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            670
-          ],
-          [
-            480,
-            549
-          ],
-          [
-            960,
-            512
-          ],
-          [
-            1440,
-            546
-          ],
-          [
-            1920,
-            671
-          ]
-        ],
-        "halfBandPx": 25,
-        "luminanceSign": 1
-      },
-      "edgeRegionAssessment": "PASS",
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "directorReviewNote": "静物需补种植环境与果农动作，辨识果皮绒毛",
-      "historicalComparisonOnly": true,
+      "directorReviewNote": "增加平定果农剪取和果实形态。枝条与远处行垄交叠，未辨认出连续同一实体边。",
+      "historicalComparisonOnly": false,
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "referenceSources": [
+        "https://cctm.gzucm.edu.cn/info/1080/18281.htm",
+        "https://www.sohu.com/a/778776526_100116740"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S05_photo_v4_picking_pomelo.png",
+        "sha256": "7f040c0b3459c3ddf03a67beab979d68989168ad0c721391b00c13366622cd67",
+        "registrationTransform": {
+          "scale": 1.1484141232794733,
+          "leftPx": 0.0,
+          "topPx": -0.25463794135248463
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S05_photo_v4_picking_pomelo.png"
+      }
     },
     "S06": {
       "triage": "A",
-      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
+      "primaryHorizonDescription": "学宫石栏真实顶部",
       "reviewNote": "使用实际程序图，隔离第二条平行蓝线。",
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "directorReviewNote": "替换蓝图，核对化州学宫实物细节",
-      "historicalComparisonOnly": true,
+      "directorReviewNote": "采用近景展示白石栏柱、斑驳凿痕及红墙，和 N26 院落广角区分。中心栏柱会截断顶部，实体边和个别石材细节仍须核对。",
+      "historicalComparisonOnly": false,
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "referenceSources": [
+        "https://www.thepaper.cn/newsDetail_forward_17928295"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S06_photo_v5_close_weathered_baluster.png",
+        "sha256": "707e1b78b7f2049ef7233369a1ba1463e940365067400fcbae282c156ac87a41",
+        "registrationTransform": {
+          "scale": 1.1484141232794733,
+          "leftPx": 0.0,
+          "topPx": -0.25463794135248463
+        },
+        "originalCandidate": "film/public/shots_candidates/S06_photo_v5_close_weathered_baluster.png",
+        "tool": "ChatGPT Image (Codex built-in image_gen)"
+      },
+      "edgeSearchRegion": null,
+      "edgeSearchSourceSha256": null,
+      "inscriptionOverrides": {
+        "ink": "light",
+        "inscriptionLiftPx": 0
+      }
     },
     "S07": {
       "triage": "D",
-      "primaryHorizonDescription": "果园单一坡肩与薄雾交界",
+      "primaryHorizonDescription": "近景果园坡肩",
       "reviewNote": "连续坡肩已改善，C06 弓高需联合确认。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            646
-          ],
-          [
-            480,
-            540
-          ],
-          [
-            960,
-            506
-          ],
-          [
-            1440,
-            537
-          ],
-          [
-            1920,
-            638
-          ]
-        ],
-        "halfBandPx": 25,
-        "luminanceSign": -1
-      },
-      "edgeRegionAssessment": "PASS",
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "inscriptionVisualStatus": "PASS",
-      "directorReviewNote": "核对石湾园区实际果园排布与植被",
-      "historicalComparisonOnly": false
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "有实际园区的水面、循环步道、浅色建筑关系，生成机位的建筑精确分布未核；远坡和近果树缠绕，没有可信全幅同一边。",
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://www.thepaper.cn/newsDetail_forward_17928295"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S07_photo_v4_park_aerial.png",
+        "sha256": "7098c3cea65754c656b6ef82244ba8849ee3e3cea82a4c8fdfe381be6cb78163",
+        "registrationTransform": {
+          "scale": 1.1490125673249552,
+          "leftPx": 0.0,
+          "topPx": -0.019022849086411497,
+          "originalScale": 1.1484141232794733,
+          "sourcePivot": [
+            835.5,
+            441.7871808233455
+          ]
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S07_photo_v4_park_aerial.png"
+      }
     },
     "S08": {
       "triage": "B",
-      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
+      "primaryHorizonDescription": "金月湖近侧步道木栏上缘",
       "reviewNote": "瀑布岩顶连续边；上移 10 px、18 px 窄带实测 MAE 6.2 / 最大 17.6。",
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "futureMotionRequirement": "瀑布及水雾持续流动，岩顶宽幅外缘保持。",
+      "futureMotionRequirement": "从金月湖实景重构步道、木栏与村居，保留真实设施分布，平缓水纹。",
       "flowRequired": null,
       "existingVideoReuseStatus": "CHECK_REUSE",
-      "directorReviewNote": "旧瀑布无证，重点排查罗定同名景点",
-      "historicalComparisonOnly": true,
+      "directorReviewNote": "原型湖、栏杆、亭廊和村居可对应，生成机位的亭廊相对位置仍待核。近栏是斜线，当前无完整共享弧。",
+      "historicalComparisonOnly": false,
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "referenceSources": [
+        "https://www.mm111.net/2024/08/30/991438619.html",
+        "https://www.wenming.cn/wmzthc/20240812/41facda91bf944a1a85189760d754eb3/c.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S08_photo_v4_dongfanghong_jinyue_lake.png",
+        "sha256": "c3c902a31e294a541b32d764c4d6aeadce4f27dfae3cf17dcff15ea5dd6fdfc8",
+        "registrationTransform": {
+          "scale": 1.1484141232794733,
+          "leftPx": 0.0,
+          "topPx": -0.25463794135248463
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S08_photo_v4_dongfanghong_jinyue_lake.png"
+      }
     },
     "S09": {
       "triage": "B",
-      "primaryHorizonDescription": "炭焙竹筛最外缘",
+      "primaryHorizonDescription": "竹筛外沿",
       "reviewNote": "蒸汽、麻绳与内侧亮纹分别处理。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            672
-          ],
-          [
-            480,
-            549
-          ],
-          [
-            960,
-            509
-          ],
-          [
-            1440,
-            548
-          ],
-          [
-            1920,
-            671
-          ]
-        ],
-        "halfBandPx": 25,
-        "luminanceSign": 1
-      },
       "edgeRegionAssessment": "PASS",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "futureMotionRequirement": "橘红炭焙烟轻拂，竹筛轮廓不动。",
       "flowRequired": null,
       "existingVideoReuseStatus": "CHECK_REUSE",
       "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
-      "directorReviewNote": "补本地传统七爪开皮工序，避免以成品陈列代替",
-      "historicalComparisonOnly": true,
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+      "directorReviewNote": "有真实炮制动作潜力；果皮瓣数和成熟阶段仍需核对，竹沿偏高。",
+      "historicalComparisonOnly": false,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "referenceSources": [
+        "https://epaper.nfnews.com/nfdaily/html/202601/27/content_10161570.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            -123.83188254167021,
+            664.2892214057765
+          ],
+          [
+            143.0016003835828,
+            594.0278614493964
+          ],
+          [
+            409.8350833088358,
+            546.7611283878315
+          ],
+          [
+            676.6685662340889,
+            517.3791051333452
+          ],
+          [
+            943.5020491593418,
+            509.7142295017401
+          ],
+          [
+            1210.335532084595,
+            519.9340636772135
+          ],
+          [
+            1477.169015009848,
+            549.3160869316998
+          ],
+          [
+            1744.002497935101,
+            587.6404650897254
+          ],
+          [
+            2010.8359808603539,
+            657.9018250461056
+          ]
+        ],
+        "halfBandPx": 26,
+        "luminanceSign": 0,
+        "occlusionRegions": []
+      },
+      "edgeSearchSourceSha256": "e8c33a73cf51c06f98ea892ebbc45d00a237f8890069070ab98224963c7152a4",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S09_photo_v4_peel_work.png",
+        "sha256": "e8c33a73cf51c06f98ea892ebbc45d00a237f8890069070ab98224963c7152a4",
+        "registrationTransform": {
+          "scale": 1.2774792719341856,
+          "leftPx": -123.83188254167021,
+          "topPx": 0.0,
+          "originalScale": 1.1490125673249552,
+          "sourcePivot": [
+            848.4144567768047,
+            397.3449989771349
+          ]
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S09_photo_v4_peel_work.png"
+      }
     },
     "S10": {
       "triage": "G",
-      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
+      "primaryHorizonDescription": "公园入口台阶的真实近缘",
       "reviewNote": "现名宝山塔缺乏可信实物图证。当前 AI 塔景保留审查，构图更换待明确。",
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "directorReviewNote": "以公园实物重建；去除无证塔楼并复核现行地名",
-      "historicalComparisonOnly": true,
-      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
+      "directorReviewNote": "红褐三开间门楼与实际台阶可核。生成牌匾和相邻环境以及连续弧都待复核。",
+      "historicalComparisonOnly": false,
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "referenceSources": [
+        "https://www.juhong.com/article/6098",
+        "https://www.huazhou.gov.cn/syzl/gggs23/content/post_1632810.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S10_photo_v4_baoshan_entrance.png",
+        "sha256": "2de966d2a6bb70755713f69757f10c6ed805b51b748d59463d095d6c576f1d83",
+        "registrationTransform": {
+          "scale": 1.1484141232794733,
+          "leftPx": 0.0,
+          "topPx": -0.25463794135248463
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S10_photo_v4_baoshan_entrance.png"
+      }
     },
     "S11": {
       "triage": "D",
@@ -325,98 +440,49 @@
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "directorReviewNote": "核查果皮冲泡形制，调整真实器物边缘与景深",
-      "historicalComparisonOnly": false
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://www.hzhjh.com.cn/h-col-227.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED"
     },
     "S12": {
       "triage": "I",
-      "primaryHorizonDescription": "石桥面最外侧栏顶",
+      "primaryHorizonDescription": "泮池栏板与桥面",
       "reviewNote": "栏柱、屋脊与后方建筑分开；学宫实物及构图需复核。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            661
-          ],
-          [
-            480,
-            541
-          ],
-          [
-            960,
-            482
-          ],
-          [
-            1440,
-            535
-          ],
-          [
-            1920,
-            641
-          ]
-        ],
-        "halfBandPx": 25,
-        "luminanceSign": 1
-      },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "directorReviewNote": "核对大成殿、院落与泮池空间和位置",
-      "historicalComparisonOnly": false
+      "directorReviewNote": "主殿形制比旧通用重檐图接近实物，主前景被右侧通道切开，不能沿不相连的边取点。",
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://www.thepaper.cn/newsDetail_forward_17928295"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S12_photo_v4_xuegong_court.png",
+        "sha256": "6e165e6f9b90d8c169097e8f59fd5fba3fbf35ca5197681cede34e8d5e3d2859",
+        "registrationTransform": {
+          "scale": 1.1490125673249552,
+          "leftPx": 0.0,
+          "topPx": -0.019022849086411497,
+          "originalScale": 1.1484141232794733,
+          "sourcePivot": [
+            835.5,
+            441.7871808233455
+          ]
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S12_photo_v4_xuegong_court.png"
+      }
     },
     "S13": {
       "triage": "D",
-      "primaryHorizonDescription": "香油鸡白瓷盘远沿",
+      "primaryHorizonDescription": "白瓷盘远侧实体上唇",
       "reviewNote": "宽瓷盘和左移勺位保留实质淋油空间，窄油流穿过盘沿的区域单列遮挡。仍须两侧实际切帧复核。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            637
-          ],
-          [
-            240,
-            578
-          ],
-          [
-            480,
-            539
-          ],
-          [
-            720,
-            516
-          ],
-          [
-            960,
-            507
-          ],
-          [
-            1200,
-            514
-          ],
-          [
-            1440,
-            535
-          ],
-          [
-            1680,
-            573
-          ],
-          [
-            1920,
-            639
-          ]
-        ],
-        "halfBandPx": 21,
-        "luminanceSign": 1,
-        "occlusionRegions": [
-          [
-            786,
-            841
-          ]
-        ]
-      },
       "edgeRegionAssessment": "PASS",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "PASS",
       "futureMotionRequirement": "手持勺持续淋香油，白瓷盘稳定，保持淋油落点与鸡肉形制。",
       "flowRequired": null,
       "existingVideoReuseStatus": "CHECK_REUSE_OR_NEW",
@@ -424,606 +490,537 @@
         "inscriptionLiftPx": 0
       },
       "imageCandidate": {
-        "path": "film/public/shots_candidates/S13_static_v2_wide_chicken_platter.png",
-        "sha256": "0810318ba1c394e58e26f65f5ecbd4f3b3eea8eb31c257d1ac8ae9e8376a7934",
-        "tool": "Native ChatGPT Image edit",
+        "path": "film/public/working_master/S13_photo_v9_oblique_drizzle.png",
+        "sha256": "4042fb30b798043123a62a547dbc516b9af076c7a65dcf885fa6f60f09a9ca46",
         "registrationTransform": {
-          "scale": 1.175,
-          "leftPx": -32.875,
-          "topPx": -4.7000000000000455
-        }
+          "scale": 1.23,
+          "leftPx": -22.61,
+          "topPx": 0
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S13_photo_v9_oblique_drizzle.png"
       },
-      "inscriptionVisualStatus": "FAIL",
-      "directorReviewNote": "重拍或重生，香料花生油淋汁的动作预备",
-      "historicalComparisonOnly": false
-    },
-    "S14": {
-      "triage": "I",
-      "primaryHorizonDescription": "鼓楼石台基前缘",
-      "reviewNote": "台基与建筑层线接近水平，形制及主弧待复核。",
+      "inscriptionVisualStatus": "PASS",
+      "directorReviewNote": "低机位近景保留白切鸡皮肤与切骨、花生香料油与持勺动作，近侧前景自然出画；盘沿、铭文及牛杂至香油鸡硬切通过。黄瓜干入点实体边仍待核。",
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://www.mm111.net/mpaper/2026-01/09/content_991540389.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
       "edgeSearchRegion": {
         "centerline": [
           [
-            480,
-            550
+            -22.61,
+            677.73
           ],
           [
-            960,
-            550
+            105.31,
+            624.84
           ],
           [
-            1440,
-            550
+            233.23000000000002,
+            592.86
+          ],
+          [
+            362.38,
+            562.11
+          ],
+          [
+            490.29999999999995,
+            542.43
+          ],
+          [
+            619.4499999999999,
+            527.67
+          ],
+          [
+            747.37,
+            517.83
+          ],
+          [
+            876.52,
+            512.91
+          ],
+          [
+            1004.4399999999999,
+            511.68
+          ],
+          [
+            1132.3600000000001,
+            515.37
+          ],
+          [
+            1261.51,
+            523.98
+          ],
+          [
+            1389.43,
+            537.51
+          ],
+          [
+            1518.5800000000002,
+            555.96
+          ],
+          [
+            1646.5,
+            584.25
+          ],
+          [
+            1775.65,
+            616.23
+          ],
+          [
+            1903.5700000000002,
+            656.8199999999999
           ]
         ],
-        "halfBandPx": 25,
-        "luminanceSign": 0
+        "halfBandPx": 14,
+        "luminanceSign": 1,
+        "occlusionRegions": [
+          [
+            0,
+            0
+          ],
+          [
+            1908,
+            1919
+          ]
+        ]
       },
-      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "edgeSearchSourceSha256": "4042fb30b798043123a62a547dbc516b9af076c7a65dcf885fa6f60f09a9ca46",
+      "culturalAuthenticityStatus": "PASS"
+    },
+    "S14": {
+      "triage": "I",
+      "primaryHorizonDescription": "近景草坪实际路缘",
+      "reviewNote": "台基与建筑层线接近水平，形制及主弧待复核。",
+      "edgeRegionAssessment": "PASS",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
       "inscriptionOverrides": {
         "inscriptionLiftPx": 100
       },
-      "directorReviewNote": "核对本地清风楼称谓、屋顶、窗和基座形制",
-      "historicalComparisonOnly": false
-    },
-    "S15": {
-      "triage": "C",
-      "primaryHorizonDescription": "南药陈列台外侧台唇",
-      "reviewNote": "区分木器反光、陈列品及内外两重边缘。",
+      "directorReviewNote": "双层绿瓦和红墙与现场形制接近，近景交通岛和路缘属新视点重构，待核机位；草坪弧整体偏低。",
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://static.nfnews.com/content/202407/04/c9049164.html?enterColumnId=0",
+        "https://k.sina.com.cn/article_7502403198_1bf2d967e01901hdig.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
       "edgeSearchRegion": {
         "centerline": [
           [
-            0,
-            624
+            0.0,
+            749.1371710467843
           ],
           [
-            480,
-            551
+            240.0,
+            723.8588945656354
           ],
           [
-            960,
-            535
+            480.0,
+            698.5806180844863
           ],
           [
-            1440,
-            544
+            720.0,
+            683.643454709262
           ],
           [
-            1920,
-            620
+            960.0,
+            679.0474044399621
+          ],
+          [
+            1200.0,
+            683.643454709262
+          ],
+          [
+            1440.0,
+            692.8355552478615
+          ],
+          [
+            1680.0,
+            719.2628442963355
+          ],
+          [
+            1920.0,
+            754.8822338834091
           ]
         ],
-        "halfBandPx": 25,
-        "luminanceSign": 0
+        "halfBandPx": 26,
+        "luminanceSign": 0,
+        "occlusionRegions": []
       },
+      "edgeSearchSourceSha256": "5cf6b0c06add5d45fa39c7181009cf7e775ae9ee54b45155895127eb22dbc55c",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S14_photo_v4_drum_tower.png",
+        "sha256": "5cf6b0c06add5d45fa39c7181009cf7e775ae9ee54b45155895127eb22dbc55c",
+        "registrationTransform": {
+          "scale": 1.1490125673249552,
+          "leftPx": 0.0,
+          "topPx": -0.019022849086411497,
+          "originalScale": 1.1484141232794733,
+          "sourcePivot": [
+            835.5,
+            441.7871808233455
+          ]
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S14_photo_v4_drum_tower.png"
+      }
+    },
+    "S15": {
+      "triage": "C",
+      "primaryHorizonDescription": "标本玻璃罐外沿",
+      "reviewNote": "区分木器反光、陈列品及内外两重边缘。",
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "inscriptionOverrides": {
         "inscriptionLiftPx": 0
       },
-      "directorReviewNote": "比对石湾博览馆展陈和平面布局",
-      "historicalComparisonOnly": true,
+      "directorReviewNote": "用现场展柜替代旧对称药柜，玻璃盖提手占中心，反光和透明边缘待复核。",
+      "historicalComparisonOnly": false,
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
-    },
-    "S16": {
-      "triage": "E",
-      "primaryHorizonDescription": "拖罗饼承托木案的真实边缘",
-      "reviewNote": "新候选保留真实双手掰开姿势，右手截断木盘远边；椰丝牵连感偏长，需依据实物修正，现有视频继续保留。",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "referenceSources": [
+        "https://static.nfnews.com/content/202405/16/c8876626.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
       "edgeSearchRegion": {
         "centerline": [
           [
-            0,
-            662
+            0.0,
+            675.6003667379873
           ],
           [
-            240,
-            573
+            240.0,
+            613.5536881024395
           ],
           [
-            480,
-            532
+            480.0,
+            575.6362733807161
           ],
           [
-            720,
-            508
+            720.0,
+            556.1030597361919
           ],
           [
-            960,
-            504
+            960.0,
+            550.3579968995671
           ],
           [
-            1200,
-            514
+            1200.0,
+            554.954047168867
           ],
           [
-            1350,
-            526
+            1440.0,
+            580.232323650016
           ],
           [
-            1860,
-            604
+            1680.0,
+            628.4908514776641
           ],
           [
-            1920,
-            624
+            1920.0,
+            714.6667940270356
           ]
         ],
-        "halfBandPx": 22,
-        "luminanceSign": 1,
+        "halfBandPx": 26,
+        "luminanceSign": 0,
         "occlusionRegions": [
           [
-            1350,
-            1815
+            830,
+            1080
           ]
         ]
       },
+      "edgeSearchSourceSha256": "545ddb4f56b40616462e4b55096426235374deeb829f77c52a0bc41f1946f21a",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S15_photo_v4_museum_display.png",
+        "sha256": "545ddb4f56b40616462e4b55096426235374deeb829f77c52a0bc41f1946f21a",
+        "registrationTransform": {
+          "scale": 1.1490125673249552,
+          "leftPx": 0.0,
+          "topPx": -0.019022849086411497,
+          "originalScale": 1.1484141232794733,
+          "sourcePivot": [
+            835.5,
+            441.7871808233455
+          ]
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S15_photo_v4_museum_display.png"
+      }
+    },
+    "S16": {
+      "triage": "E",
+      "primaryHorizonDescription": "木质圆托盘远侧上沿",
+      "reviewNote": "新候选保留真实双手掰开姿势，右手截断木盘远边；椰丝牵连感偏长，需依据实物修正，现有视频继续保留。",
       "edgeRegionAssessment": "PASS",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "PASS",
       "futureMotionRequirement": "双手掰开拖罗饼，露出可见椰丝馅；承载边缘不被手持续遮挡。",
       "flowRequired": null,
       "existingVideoReuseStatus": "CHECK_REUSE_OR_NEW",
       "imageCandidate": {
-        "path": "film/public/shots_candidates/S16_static_v2_tuoluo_tray.png",
-        "sha256": "431c3c32f88129fa4abf45420053a24c2075ce54e9c8e70c49d865fa5739d2f5",
-        "tool": "Native ChatGPT Image edit",
+        "path": "film/public/working_master/S16_photo_v5_low_angle_split_pastry.png",
+        "sha256": "9e667dbe8d110039c46f810dc5cb0191dc4463a7782bc208f8208d950443d53d",
         "registrationTransform": {
-          "scale": 1.176,
-          "leftPx": -30.191999999999894,
-          "topPx": 14.856000000000051
-        }
-      },
-      "inscriptionOverrides": {
-        "inscriptionLiftPx": 0
-      },
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "directorReviewNote": "以实物核对酥皮、芝麻、椰丝与手掰动作",
-      "historicalComparisonOnly": false
-    },
-    "S17": {
-      "triage": "I",
-      "primaryHorizonDescription": "寺院前景护栏上边",
-      "reviewNote": "真实寺院、屋檐与林线分开，护栏主形方向待复核。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            880
-          ],
-          [
-            480,
-            865
-          ],
-          [
-            960,
-            835
-          ],
-          [
-            1440,
-            856
-          ],
-          [
-            1920,
-            830
-          ]
-        ],
-        "halfBandPx": 35,
-        "luminanceSign": 0
-      },
-      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "directorReviewNote": "核对化州南山寺殿宇、围栏和位置",
-      "historicalComparisonOnly": false
-    },
-    "S18": {
-      "triage": "A",
-      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
-      "reviewNote": "程序边缘与远景线条可分辨。",
-      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
-      "directorReviewNote": "优先文楼镇实物；资料不足时核对石龙书院再决定替换",
-      "historicalComparisonOnly": true,
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
-    },
-    "S19": {
-      "triage": "E",
-      "primaryHorizonDescription": "糖水白瓷碗远唇",
-      "reviewNote": "宽碗沿及汤勺可见，汤流局部遮挡远唇。前接簸箕炊、后接宝山公园候选，实测弓高不足。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            -39.889816425421806,
-            600.389604482636
-          ],
-          [
-            -15.155429060183351,
-            594.2060076413263
-          ],
-          [
-            9.578958305055096,
-            588.0224108000167
-          ],
-          [
-            34.31334567029356,
-            583.075533326969
-          ],
-          [
-            59.047733035532005,
-            578.1286558539213
-          ],
-          [
-            83.78212040077045,
-            574.4184977491356
-          ],
-          [
-            108.51650776600891,
-            569.4716202760878
-          ],
-          [
-            133.25089513124738,
-            565.761462171302
-          ],
-          [
-            157.9852824964858,
-            560.8145846982544
-          ],
-          [
-            182.71966986172427,
-            557.1044265934686
-          ],
-          [
-            207.45405722696273,
-            553.3942684886829
-          ],
-          [
-            232.18844459220117,
-            549.6841103838971
-          ],
-          [
-            256.92283195743966,
-            547.2106716473733
-          ],
-          [
-            281.6572193226781,
-            543.5005135425874
-          ],
-          [
-            306.3916066879165,
-            541.0270748060636
-          ],
-          [
-            331.125994053155,
-            538.5536360695397
-          ],
-          [
-            355.86038141839344,
-            536.0801973330159
-          ],
-          [
-            380.5947687836319,
-            533.6067585964921
-          ],
-          [
-            405.32915614887037,
-            531.1333198599682
-          ],
-          [
-            430.0635435141088,
-            529.8966004917063
-          ],
-          [
-            454.79793087934723,
-            527.4231617551825
-          ],
-          [
-            479.53231824458567,
-            526.1864423869206
-          ],
-          [
-            504.26670560982416,
-            524.9497230186586
-          ],
-          [
-            529.0010929750626,
-            522.4762842821348
-          ],
-          [
-            553.735480340301,
-            521.2395649138729
-          ],
-          [
-            652.6730298012549,
-            517.529406809087
-          ],
-          [
-            677.4074171664934,
-            516.2926874408251
-          ],
-          [
-            702.1418045317317,
-            515.0559680725632
-          ],
-          [
-            726.8761918969702,
-            515.0559680725632
-          ],
-          [
-            751.6105792622087,
-            513.8192487043013
-          ],
-          [
-            776.3449666274471,
-            512.5825293360393
-          ],
-          [
-            801.0793539926856,
-            512.5825293360393
-          ],
-          [
-            825.8137413579241,
-            512.5825293360393
-          ],
-          [
-            850.5481287231624,
-            511.3458099677774
-          ],
-          [
-            875.2825160884009,
-            511.3458099677774
-          ],
-          [
-            900.0169034536394,
-            510.1090905995155
-          ],
-          [
-            924.7512908188778,
-            510.1090905995155
-          ],
-          [
-            949.4856781841163,
-            510.1090905995155
-          ],
-          [
-            974.2200655493547,
-            510.1090905995155
-          ],
-          [
-            998.9544529145932,
-            510.1090905995155
-          ],
-          [
-            1023.6888402798317,
-            510.1090905995155
-          ],
-          [
-            1048.4232276450703,
-            510.1090905995155
-          ],
-          [
-            1073.1576150103087,
-            510.1090905995155
-          ],
-          [
-            1097.8920023755472,
-            511.3458099677774
-          ],
-          [
-            1122.6263897407853,
-            511.3458099677774
-          ],
-          [
-            1147.3607771060238,
-            511.3458099677774
-          ],
-          [
-            1172.0951644712623,
-            512.5825293360393
-          ],
-          [
-            1196.8295518365007,
-            512.5825293360393
-          ],
-          [
-            1221.5639392017392,
-            513.8192487043013
-          ],
-          [
-            1246.2983265669777,
-            515.0559680725632
-          ],
-          [
-            1271.0327139322162,
-            516.2926874408251
-          ],
-          [
-            1295.7671012974547,
-            517.529406809087
-          ],
-          [
-            1320.5014886626932,
-            518.766126177349
-          ],
-          [
-            1345.2358760279317,
-            520.002845545611
-          ],
-          [
-            1369.9702633931702,
-            521.2395649138729
-          ],
-          [
-            1394.7046507584087,
-            522.4762842821348
-          ],
-          [
-            1419.4390381236467,
-            523.7130036503967
-          ],
-          [
-            1444.1734254888852,
-            526.1864423869206
-          ],
-          [
-            1468.9078128541237,
-            527.4231617551825
-          ],
-          [
-            1493.6422002193622,
-            529.8966004917063
-          ],
-          [
-            1518.3765875846007,
-            532.3700392282301
-          ],
-          [
-            1543.1109749498391,
-            534.843477964754
-          ],
-          [
-            1567.8453623150776,
-            536.0801973330159
-          ],
-          [
-            1592.5797496803161,
-            539.7903554378017
-          ],
-          [
-            1617.3141370455546,
-            542.2637941743255
-          ],
-          [
-            1642.048524410793,
-            545.9739522791112
-          ],
-          [
-            1666.7829117760316,
-            548.4473910156352
-          ],
-          [
-            1691.51729914127,
-            550.920829752159
-          ],
-          [
-            1716.2516865065081,
-            554.6309878569448
-          ],
-          [
-            1740.9860738717466,
-            558.3411459617305
-          ],
-          [
-            1765.720461236985,
-            562.0513040665163
-          ],
-          [
-            1790.4548486022236,
-            565.761462171302
-          ],
-          [
-            1815.189235967462,
-            570.7083396443497
-          ],
-          [
-            1839.9236233327006,
-            574.4184977491356
-          ],
-          [
-            1864.658010697939,
-            579.3653752221832
-          ],
-          [
-            1889.3923980631776,
-            584.3122526952309
-          ],
-          [
-            1914.126785428416,
-            589.2591301682786
-          ],
-          [
-            1938.8611727936545,
-            594.2060076413263
-          ],
-          [
-            1963.595560158893,
-            599.1528851143739
-          ],
-          [
-            1988.3299475241315,
-            606.5732013239455
-          ]
-        ],
-        "halfBandPx": 15,
-        "luminanceSign": 1,
-        "occlusionRegions": [
-          [
-            561.1557965498725,
-            641.5425554868975
-          ]
-        ]
-      },
-      "edgeRegionAssessment": "PASS",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "futureMotionRequirement": "手持钢勺向白瓷碗注汤，手、勺、落点保持连续物理关系，碗唇固定。",
-      "flowRequired": true,
-      "existingVideoReuseStatus": "NEW_IF_STATIC_LOCKED",
-      "imageCandidate": {
-        "path": "film/public/shots_candidates/S19_static_v3_broad_porcelain.png",
-        "sha256": "ec7c6c2b6dafbc5fcb20e9b9d97da2dac9cd86e66dbd0ae411f42e00198baad9",
-        "tool": "Native ChatGPT Image edit",
-        "registrationTransform": {
-          "scale": 1.2367193682619226,
-          "leftPx": -54.730448844564876,
-          "topPx": -83.51620616620733
-        }
+          "scale": 1.23,
+          "leftPx": -23.61,
+          "topPx": 0
+        },
+        "originalCandidate": "film/public/shots_candidates/S16_photo_v5_low_angle_split_pastry.png",
+        "tool": "ChatGPT Image (Codex built-in image_gen)"
       },
       "inscriptionOverrides": {
         "ink": "light",
         "inscriptionLiftPx": 0
       },
-      "inscriptionVisualStatus": "PASS",
-      "directorReviewNote": "重拍或重生，留出舀汤与轻微水波空间",
-      "historicalComparisonOnly": false
-    },
-    "S20": {
-      "triage": "I",
-      "primaryHorizonDescription": "柑村砖拱外沿",
-      "reviewNote": "砖拱转折至两端平肩，红砖形制待核对。",
+      "culturalAuthenticityStatus": "PASS",
+      "directorReviewNote": "低近景保留实物所示扁圆金黄饼皮及厚椰丝果仁馅，掰饼手势可读。木托盘上沿实测以及至糖水的硬切通过。",
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://epaper.nfnews.com/nfdaily/html/202601/27/content_10161570.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
       "edgeSearchRegion": {
         "centerline": [
           [
-            0,
-            681
+            -23.61,
+            664.2
           ],
           [
-            480,
-            596
+            104.31,
+            617.46
           ],
           [
-            960,
-            431
+            232.23000000000002,
+            580.56
           ],
           [
-            1440,
-            592
+            361.38,
+            555.96
           ],
           [
-            1920,
-            681
+            489.29999999999995,
+            537.51
+          ],
+          [
+            618.4499999999999,
+            525.21
+          ],
+          [
+            746.37,
+            516.6
+          ],
+          [
+            875.52,
+            512.91
+          ],
+          [
+            1003.4399999999999,
+            510.45
+          ],
+          [
+            1131.3600000000001,
+            514.14
+          ],
+          [
+            1260.51,
+            522.75
+          ],
+          [
+            1388.43,
+            533.8199999999999
+          ],
+          [
+            1517.5800000000002,
+            551.04
+          ],
+          [
+            1645.5,
+            573.18
+          ],
+          [
+            1774.65,
+            605.16
+          ],
+          [
+            1902.5700000000002,
+            650.67
+          ],
+          [
+            2031.72,
+            698.64
           ]
         ],
-        "halfBandPx": 35,
-        "luminanceSign": 0
+        "halfBandPx": 14,
+        "luminanceSign": 1
       },
+      "edgeSearchSourceSha256": "9e667dbe8d110039c46f810dc5cb0191dc4463a7782bc208f8208d950443d53d",
+      "inscriptionVisualStatus": "PASS"
+    },
+    "S17": {
+      "triage": "I",
+      "primaryHorizonDescription": "南山寺实际场地近缘",
+      "reviewNote": "真实寺院、屋檐与林线分开，护栏主形方向待复核。",
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "directorReviewNote": "以笪桥镇柑村可核实的遗址建筑替换泛化砖拱",
-      "historicalComparisonOnly": true,
-      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
+      "directorReviewNote": "按丽岗南山寺石牌坊实物重构，色彩及石雕细节待核；禁止使用无证假桥或前景。",
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://static.nfnews.com/content/202109/08/c5722088.html?enterColumnId=14126",
+        "https://dp.pconline.com.cn/photo/list_3455814.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S17_photo_v4_ligang_nanshan.png",
+        "sha256": "728faeade868aecd535f21344e3b001fd7fcde92124f39d8307abcf61f777182",
+        "registrationTransform": {
+          "scale": 1.1484141232794733,
+          "leftPx": 0.0,
+          "topPx": -0.25463794135248463
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S17_photo_v4_ligang_nanshan.png"
+      }
+    },
+    "S18": {
+      "triage": "A",
+      "primaryHorizonDescription": "堡门可见砖石拱缘",
+      "reviewNote": "程序边缘与远景线条可分辨。",
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "平定罗安堡有实物。生成拱门曲率偏大，新机位孔洞和砌法待核。",
+      "historicalComparisonOnly": false,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "referenceSources": [
+        "https://www.mm111.net/2023/11/13/991366467.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "futureMotionRequirement": "按东正门与堡内石门现场资料核对砌法、洞口和比例。",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S18_photo_v4_hanlin_fort.png",
+        "sha256": "30856f11cf71c5e50536324a6f8650013b6ded845c0f50f7c680588af26b1cb6",
+        "registrationTransform": {
+          "scale": 1.1484141232794733,
+          "leftPx": 0.0,
+          "topPx": -0.25463794135248463
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S18_photo_v4_hanlin_fort.png"
+      }
+    },
+    "S19": {
+      "triage": "E",
+      "primaryHorizonDescription": "糖水碗远侧外唇",
+      "reviewNote": "宽碗沿及汤勺可见，汤流局部遮挡远唇。前接簸箕炊、后接宝山公园候选，实测弓高不足。",
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "PASS",
+      "futureMotionRequirement": "手持钢勺向白瓷碗注汤，手、勺、落点保持连续物理关系，碗唇固定。",
+      "flowRequired": true,
+      "existingVideoReuseStatus": "NEW_IF_STATIC_LOCKED",
+      "imageCandidate": {
+        "path": "film/public/working_master/S19_photo_v4_taro_sago.png",
+        "sha256": "4a27cd11c19efc33890412d465293315af360f8c169f06ebdf18248cc4a1695f",
+        "registrationTransform": {
+          "scale": 1.189630860046225,
+          "leftPx": -25.82531791654617,
+          "topPx": 0.0,
+          "originalScale": 1.1490125673249552,
+          "sourcePivot": [
+            828.6816953271036,
+            426.6869808507459
+          ]
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S19_photo_v4_taro_sago.png"
+      },
+      "inscriptionOverrides": {
+        "inscriptionLiftPx": 0
+      },
+      "inscriptionVisualStatus": "PASS",
+      "directorReviewNote": "勺头和芋头可读，手指从右缘进入，西米颗粒略大，糖水与瓷边分离。",
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://www.mm111.net/2025/11/17/991529861.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            -25.82531791654617,
+            665.0036507658398
+          ],
+          [
+            222.65882797560909,
+            600.7635843233437
+          ],
+          [
+            471.14297386776434,
+            550.7990882014022
+          ],
+          [
+            719.6271197599197,
+            522.2479475602928
+          ],
+          [
+            968.1112656520748,
+            509.1620080997843
+          ],
+          [
+            1216.59541154423,
+            521.0583167002466
+          ],
+          [
+            1465.0795574363856,
+            551.9887190614485
+          ],
+          [
+            1713.5637033285407,
+            598.3843226032512
+          ],
+          [
+            1962.0478492206958,
+            672.1414359261172
+          ]
+        ],
+        "halfBandPx": 26,
+        "luminanceSign": 1,
+        "occlusionRegions": []
+      },
+      "edgeSearchSourceSha256": "4a27cd11c19efc33890412d465293315af360f8c169f06ebdf18248cc4a1695f",
+      "culturalAuthenticityStatus": "PASS"
+    },
+    "S20": {
+      "triage": "I",
+      "primaryHorizonDescription": "柑村纪念广场铺地与矮墙的真实边缘",
+      "reviewNote": "砖拱转折至两端平肩，红砖形制待核对。",
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "directorReviewNote": "纪念碑和横墙均有现场照片。具体文字符号及改动待逐项核对，横墙不是连续目标弧。",
+      "historicalComparisonOnly": false,
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "referenceSources": [
+        "https://www.gdupt.edu.cn/mks/info/1021/4384.htm",
+        "https://culture.southcn.com/node_cef89b1023/97833a4aa6.shtml"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S20_photo_v4_gancun_memorial.png",
+        "sha256": "03f4d217612f96f813d6233637abb7d8fb42fe9fee66636501a2b457098f90ac",
+        "registrationTransform": {
+          "scale": 1.1484141232794733,
+          "leftPx": 0.0,
+          "topPx": -0.25463794135248463
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S20_photo_v4_gancun_memorial.png"
+      }
     },
     "S21": {
       "triage": "A",
@@ -1058,270 +1055,544 @@
       "edgeRegionAssessment": "PASS",
       "compositionStatus": "PASS",
       "inscriptionVisualStatus": "PASS",
-      "directorReviewNote": "校对化州盖籺方块、竹编和淋汁动作",
-      "historicalComparisonOnly": false
+      "directorReviewNote": "竹篾簸箕、切成格状的白米糕、芝麻和香油与化州本地工艺记载一致。",
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://www.nanyueguyidao.cn/ViewMessage.aspx?ColumnId=35&MessageId=13713",
+        "https://k.sina.com.cn/article_3649418972_d985b6dc01901nzoq.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "culturalAuthenticityStatus": "PASS"
     },
     "S22": {
       "triage": "B",
-      "primaryHorizonDescription": "观赛步道石栏上沿",
+      "primaryHorizonDescription": "球场前景实际涂线",
       "reviewNote": "观众遮挡实测边界，划桨、舟体不计入圆弧。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            688
-          ],
-          [
-            480,
-            561
-          ],
-          [
-            960,
-            515
-          ],
-          [
-            1440,
-            570
-          ],
-          [
-            1920,
-            672
-          ]
-        ],
-        "halfBandPx": 25,
-        "luminanceSign": 0
-      },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "futureMotionRequirement": "保留龙舟划桨、队员节奏和水面运动，观赛平台不变形。",
+      "futureMotionRequirement": "按东方红村大北国村村级篮球现场复核临场人群、球场和动作。",
       "flowRequired": null,
       "existingVideoReuseStatus": "CHECK_REUSE",
-      "directorReviewNote": "核对合江河段、船型及比赛人群",
-      "historicalComparisonOnly": false
+      "directorReviewNote": "东方红村大北国村赛事现场和场地有据。近场白线弧向与基线相反且受球员遮挡，队服细节待核。",
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://m.thepaper.cn/newsDetail_forward_28137351"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S22_photo_v4_dabeiguo_village_basketball.png",
+        "sha256": "81ef9f4c06143b1f0b4c6e2c831f4413e3c5ab94f951250ac5d49b247e8acc84",
+        "registrationTransform": {
+          "scale": 1.1484141232794733,
+          "leftPx": 0.0,
+          "topPx": -0.25463794135248463
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S22_photo_v4_dabeiguo_village_basketball.png"
+      }
     },
     "S23": {
       "triage": "I",
-      "primaryHorizonDescription": "民俗冠体主体外轮廓",
+      "primaryHorizonDescription": "演练区地面实际远缘",
       "reviewNote": "珠花与绒球断续，实际形制需化州非遗资料。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            480,
-            703
-          ],
-          [
-            960,
-            619
-          ],
-          [
-            1440,
-            695
-          ]
-        ],
-        "halfBandPx": 25,
-        "luminanceSign": 0
-      },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "directorReviewNote": "补手艺人和操演，避免特写头冠代替整项技艺",
-      "historicalComparisonOnly": true,
-      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
+      "directorReviewNote": "服饰与群体练习参照化州地方武术活动。动作细节和临时场地仍待老师核对。",
+      "historicalComparisonOnly": false,
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "referenceSources": [
+        "https://static.nfnews.com/content/202205/16/c6499750.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "futureMotionRequirement": "以当地武术传承活动为据逐项核准步法、服饰和动作空间。",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S23_photo_v4_wang_family_martial_arts.png",
+        "sha256": "d070325209bb15d12b924580b79af1380f90e0c7457b60daae7e39b7a5b9e42c",
+        "registrationTransform": {
+          "scale": 1.1484141232794733,
+          "leftPx": 0.0,
+          "topPx": -0.25463794135248463
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S23_photo_v4_wang_family_martial_arts.png"
+      }
     },
     "S24": {
       "triage": "G",
-      "primaryHorizonDescription": "鉴江桥上部钢拱轮廓",
+      "primaryHorizonDescription": "船体真实外舷轮廓",
       "reviewNote": "钢拱短而陡，需核对真实桥梁并寻找同场真实前景。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            480,
-            569
-          ],
-          [
-            960,
-            402
-          ],
-          [
-            1440,
-            573
-          ]
-        ],
-        "halfBandPx": 35,
-        "luminanceSign": 0
-      },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "directorReviewNote": "核对大桥所在路段、桥墩和桥体，避免串用铁路桥",
-      "historicalComparisonOnly": true,
-      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
+      "directorReviewNote": "船身与鉴江夜游活动有现场证据，近侧外舷轮廓接近平直，航线机位仍待核。",
+      "historicalComparisonOnly": false,
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "referenceSources": [
+        "https://www.sohu.com/a/817639140_121106875"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "futureMotionRequirement": "按当地鉴江一号现场图核对船型、灯光和真实航线。",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S24_photo_v4_jianjiang_no1.png",
+        "sha256": "bb4c2a14fcb307743a0c395f1f0ff7d3980b76dd430ab25f6f1622d19bbb799d",
+        "registrationTransform": {
+          "scale": 1.1484141232794733,
+          "leftPx": 0.0,
+          "topPx": -0.25463794135248463
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S24_photo_v4_jianjiang_no1.png"
+      }
     },
     "S25": {
       "triage": "D",
-      "primaryHorizonDescription": "禾楼铜鼓的鼓口实缘",
+      "primaryHorizonDescription": "石地与背景交线",
       "reviewNote": "保留铜鼓口沿和表面凸钉，等比重取景降低轮廓偏差。器物与禾楼舞的呈现依据仍待查实。",
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "三人全身可见，步姿和舞台形态待核；平坦广场边与近处草坡易混。",
+      "historicalComparisonOnly": false,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "referenceSources": [
+        "https://epaper.nfnews.com/nfdaily/html/202601/27/content_10161570.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
       "edgeSearchRegion": {
         "centerline": [
           [
-            -136.65193025852773,
-            689.8252893388144
+            0.0,
+            596.3184995925653
           ],
           [
-            411.7745893144363,
-            564.1442119366768
+            240.0,
+            574.4872608133912
           ],
           [
-            960.2011088874002,
-            510.44411522849083
+            480.0,
+            558.4010848708417
           ],
           [
-            1508.6276284603646,
-            561.859101438456
+            720.0,
+            549.2089843322422
           ],
           [
-            2057.054148033328,
-            694.3955103352557
+            960.0,
+            540.0168837936426
+          ],
+          [
+            1200.0,
+            548.0599717649172
+          ],
+          [
+            1440.0,
+            551.507009466892
+          ],
+          [
+            1680.0,
+            575.6362733807161
+          ],
+          [
+            1920.0,
+            608.9576378331399
           ]
         ],
-        "halfBandPx": 25,
-        "luminanceSign": 1
+        "halfBandPx": 26,
+        "luminanceSign": 0,
+        "occlusionRegions": [
+          [
+            140,
+            245
+          ],
+          [
+            1340,
+            1430
+          ],
+          [
+            1650,
+            1760
+          ]
+        ]
       },
-      "edgeRegionAssessment": "PASS",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "localRegistration": {
-        "sourceHash": "81f528f8a4c0e4db5dedb7f3af8853df3eaec4aec0654ee48ce94a75009dc55a",
-        "renderInputHash": "81f528f8a4c0e4db5dedb7f3af8853df3eaec4aec0654ee48ce94a75009dc55a",
-        "transform": {
-          "scale": 1.032331801673418,
-          "leftPx": -458.0163202515413,
-          "topPx": -152.52614529538386
-        }
-      },
-      "directorReviewNote": "补实际舞步、服饰与演出空间，旧鼓仅供对照",
-      "historicalComparisonOnly": true,
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
+      "edgeSearchSourceSha256": "8ea1acbda56fd3db89e4a9db87f67fa9399526c8580543750e8f541032cd5bd1",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S25_photo_v4_helou_dance.png",
+        "sha256": "8ea1acbda56fd3db89e4a9db87f67fa9399526c8580543750e8f541032cd5bd1",
+        "registrationTransform": {
+          "scale": 1.1490125673249552,
+          "leftPx": 0.0,
+          "topPx": -0.019022849086411497,
+          "originalScale": 1.1484141232794733,
+          "sourcePivot": [
+            835.5,
+            441.7871808233455
+          ]
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S25_photo_v4_helou_dance.png"
+      }
     },
     "S26": {
       "triage": "D",
-      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
+      "primaryHorizonDescription": "红桌布远侧实体桌沿",
       "reviewNote": "保留节庆桥景，灯体与石栏不可混采，C25/C26 需联合。",
-      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "edgeRegionAssessment": "PASS",
+      "compositionStatus": "PASS",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
-      "directorReviewNote": "替换灯桥，农村多桌、胶凳和吃席互动；仅一个指定纸箱",
-      "historicalComparisonOnly": true
-    },
-    "S27": {
-      "triage": "A",
-      "primaryHorizonDescription": "车轮钢缘与天空分界",
-      "reviewNote": "河茂铁路原创意象，接木刻已具备近期几何证据。",
+      "inscriptionVisualStatus": "PASS",
+      "directorReviewNote": "采用近处同桌老人和孩子夹菜、棚下多桌活景及普通整箱。纸箱全在弧下，大小与近处菜盘同量级。仍需核化州年例席间细部及标识发布许可。",
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://www.mm111.net/mpaper/2026-01/09/content_991540389.html",
+        "https://guangdong.chinatax.gov.cn/gdsw/jcdt/2026-03/20/content_08dbc86e4c2d4495a0a39ecc6a317402.shtml"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
       "edgeSearchRegion": {
         "centerline": [
           [
-            0,
-            658
+            147.23,
+            600.9499999999999
           ],
           [
-            480,
-            545
+            260.28,
+            572.39
           ],
           [
-            960,
-            508
+            373.3299999999999,
+            558.11
           ],
           [
-            1440,
-            545
+            486.37999999999994,
+            541.4499999999999
           ],
           [
-            1920,
-            658
+            599.43,
+            524.79
+          ],
+          [
+            712.4799999999999,
+            518.84
+          ],
+          [
+            825.53,
+            525.98
+          ],
+          [
+            938.5799999999999,
+            518.84
+          ],
+          [
+            1051.6299999999999,
+            520.03
+          ],
+          [
+            1164.6799999999998,
+            528.36
+          ],
+          [
+            1277.73,
+            533.12
+          ],
+          [
+            1390.78,
+            539.0699999999999
+          ],
+          [
+            1503.83,
+            542.64
+          ],
+          [
+            1616.8799999999999,
+            560.49
+          ],
+          [
+            1729.9299999999998,
+            583.1
+          ],
+          [
+            1842.9799999999998,
+            615.23
           ]
         ],
-        "halfBandPx": 25,
-        "luminanceSign": -1
+        "halfBandPx": 14,
+        "luminanceSign": -1,
+        "occlusionRegions": [
+          [
+            0,
+            117
+          ],
+          [
+            1849,
+            1919
+          ]
+        ]
       },
-      "edgeRegionAssessment": "PASS",
+      "edgeSearchSourceSha256": "adc9edd2c905770d02aa994d4fcac25cfd1b4804b79049efdcae36c14a9e8ffd",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S26_photo_v9_active_feast_full_case.png",
+        "sha256": "adc9edd2c905770d02aa994d4fcac25cfd1b4804b79049efdcae36c14a9e8ffd",
+        "registrationTransform": {
+          "scale": 1.19,
+          "leftPx": -7.47,
+          "topPx": 0
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S26_photo_v9_active_feast_full_case.png"
+      },
+      "inscriptionOverrides": {
+        "ink": "dark"
+      }
+    },
+    "S27": {
+      "triage": "A",
+      "primaryHorizonDescription": "站台与轨道真实边线",
+      "reviewNote": "河茂铁路原创意象，接木刻已具备近期几何证据。",
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
-      "directorReviewNote": "补化州车站或实际铁路环境，泛化钢轮不支持定位",
-      "historicalComparisonOnly": true,
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+      "directorReviewNote": "站名、棕榈和铁路场景有照片锚点。站台为直边，当前站况和与基准匹配需再核。",
+      "historicalComparisonOnly": false,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "referenceSources": [
+        "https://www.sohu.com/a/407774955_100195304",
+        "https://commons.wikimedia.org/wiki/File:%E5%8C%96%E5%B7%9E%E7%AB%99%E7%AB%99%E7%89%8C.jpg"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "futureMotionRequirement": "按实景保留铁路功能、站名和站场形态，核对现时站况。",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S27_photo_v4_huazhou_station.png",
+        "sha256": "18260c110ec9c66d9b0fd38937a2afaf35c119b3a710ca12e51e5c4d63f8138b",
+        "registrationTransform": {
+          "scale": 1.1484141232794733,
+          "leftPx": 0.0,
+          "topPx": -0.25463794135248463
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S27_photo_v4_huazhou_station.png"
+      }
     },
     "S28": {
       "triage": "A",
-      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
+      "primaryHorizonDescription": "草坡草缘",
       "reviewNote": "避开装饰缝线与下层色带。",
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
-      "directorReviewNote": "替换彩带，逐项比对角色、服饰、面具、舞步与花棚",
-      "historicalComparisonOnly": true,
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+      "directorReviewNote": "两身服饰和道具可见，面具局部细节仍待核对；舞者截断草缘，草坡整体过低。",
+      "historicalComparisonOnly": false,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "referenceSources": [
+        "https://www.ihchina.cn/project_details/13100.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0.0,
+            797.3956988744324
+          ],
+          [
+            240.0,
+            796.2466863071074
+          ],
+          [
+            480.0,
+            783.6075480665329
+          ],
+          [
+            720.0,
+            769.8193972586334
+          ],
+          [
+            960.0,
+            767.5213721239836
+          ],
+          [
+            1200.0,
+            772.1174223932835
+          ],
+          [
+            1440.0,
+            779.0114977972332
+          ],
+          [
+            1680.0,
+            806.5877994130321
+          ],
+          [
+            1920.0,
+            826.1210130575564
+          ]
+        ],
+        "halfBandPx": 26,
+        "luminanceSign": 0,
+        "occlusionRegions": [
+          [
+            270,
+            610
+          ],
+          [
+            1250,
+            1630
+          ]
+        ]
+      },
+      "edgeSearchSourceSha256": "9400c06305214cab7bc179c381c3f9b606a1bb5f7bbe665d74dfa2cc2de537f3",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S28_photo_v4_field_dance.png",
+        "sha256": "9400c06305214cab7bc179c381c3f9b606a1bb5f7bbe665d74dfa2cc2de537f3",
+        "registrationTransform": {
+          "scale": 1.1490125673249552,
+          "leftPx": 0.0,
+          "topPx": -0.019022849086411497,
+          "originalScale": 1.1484141232794733,
+          "sourcePivot": [
+            835.5,
+            441.7871808233455
+          ]
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S28_photo_v4_field_dance.png"
+      }
     },
     "S29": {
       "triage": "C",
-      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
+      "primaryHorizonDescription": "晾晒架的前景镀锌支撑拱",
       "reviewNote": "只跟轮廓，剔除下方的镜面反射。",
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "inscriptionOverrides": {
         "inscriptionLiftPx": 0
       },
-      "directorReviewNote": "替换金属器物，展示切分粉皮卷与调味",
-      "historicalComparisonOnly": true,
+      "directorReviewNote": "网架、黄瓜压晒、整根形态均有当地生产证据。近拱两端超出可测纵向区域。",
+      "historicalComparisonOnly": false,
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "referenceSources": [
+        "https://www.sohu.com/a/570074653_100116740",
+        "https://www.ndls.org.cn/standard/detail/eb2c94dc32038b52b04b343179977514",
+        "https://static.nfnews.com/content/202507/16/c11512628.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "futureMotionRequirement": "展示整果压直、传统日晒及农户制作，器具按实物复核。",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S29_photo_v4_daqiao_drying_rack.png",
+        "sha256": "15f42f416de3068cec716d1b1a2f149326fdfc0b6d0e2957b23fdbdb8c385401",
+        "registrationTransform": {
+          "scale": 1.1484141232794733,
+          "leftPx": 0.0,
+          "topPx": -0.25463794135248463
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S29_photo_v4_daqiao_drying_rack.png"
+      }
     },
     "S30": {
       "triage": "I",
-      "primaryHorizonDescription": "前景山坡与天空交界",
+      "primaryHorizonDescription": "现存塔园内水陆交界",
       "reviewNote": "塔体遮挡中心，准确层数、河岸位置待复核。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            804
-          ],
-          [
-            480,
-            672
-          ],
-          [
-            1440,
-            683
-          ],
-          [
-            1920,
-            806
-          ]
-        ],
-        "halfBandPx": 25,
-        "luminanceSign": -1
-      },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
       "inscriptionOverrides": {
         "inscriptionLiftPx": 100
       },
-      "inscriptionVisualStatus": "FAIL",
-      "directorReviewNote": "以现存重建塔为准，核对层数、屋檐、塔尖及铭文避让",
-      "historicalComparisonOnly": false
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "换出无证林丘，采用文光公园内的现存塔和水面；日景新机位需现场比对。",
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://static.nfnews.com/content/202209/08/c6874347.html?enterColumnId=5944"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S30_photo_v4_wenguang_park_daylight.png",
+        "sha256": "92e1e2752be89adfd41cbe217fc57092fa252a8a0a983ebcdc36d33820bc68df",
+        "registrationTransform": {
+          "scale": 1.1484141232794733,
+          "leftPx": 0.0,
+          "topPx": -0.25463794135248463
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S30_photo_v4_wenguang_park_daylight.png"
+      }
     },
     "S31": {
       "triage": "A",
-      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
+      "primaryHorizonDescription": "竹匾远侧外沿",
       "reviewNote": "区分上缘和其余多条流纹。",
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
-      "directorReviewNote": "替换金色流纹，展示手工捏制与深色糯米艾皮",
-      "historicalComparisonOnly": true,
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+      "directorReviewNote": "墨绿手捏月牙形和叶垫有工艺依据；成品形态过整齐，竹匾上沿明显偏高。",
+      "historicalComparisonOnly": false,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "referenceSources": [
+        "https://gdxk.southcn.com/mm/wyzp/content/post_369778.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0.0,
+            468.7781046194953
+          ],
+          [
+            240.0,
+            404.4334008492978
+          ],
+          [
+            480.0,
+            363.06894842559944
+          ],
+          [
+            720.0,
+            335.4926468098005
+          ],
+          [
+            960.0,
+            327.44955883852583
+          ],
+          [
+            1200.0,
+            332.0456091078256
+          ],
+          [
+            1440.0,
+            358.4728981562996
+          ],
+          [
+            1680.0,
+            403.28438828197284
+          ],
+          [
+            1920.0,
+            471.0761297541452
+          ]
+        ],
+        "halfBandPx": 26,
+        "luminanceSign": 0,
+        "occlusionRegions": []
+      },
+      "edgeSearchSourceSha256": "12f72479d479b802619f5b1935313810a972306e345106c76c9a5445d38d02e9",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S31_photo_v4_mugwort_handwork.png",
+        "sha256": "12f72479d479b802619f5b1935313810a972306e345106c76c9a5445d38d02e9",
+        "registrationTransform": {
+          "scale": 1.1490125673249552,
+          "leftPx": 0.0,
+          "topPx": -0.019022849086411497,
+          "originalScale": 1.1484141232794733,
+          "sourcePivot": [
+            835.5,
+            441.7871808233455
+          ]
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S31_photo_v4_mugwort_handwork.png"
+      }
     },
     "S32": {
       "triage": "C",
@@ -1356,7 +1627,11 @@
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "directorReviewNote": "核对罗江定位、岸滩形态、河水色相",
-      "historicalComparisonOnly": false
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://static.mm111.net/files/Resource/xplus/mmwb/20240613/mmwb092024-06-13C.pdf#page=1"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED"
     },
     "S33": {
       "triage": "D",
@@ -1391,38 +1666,16 @@
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "directorReviewNote": "核对实景桥位、建筑尺度及岸线，用独立片尾构图",
-      "historicalComparisonOnly": false
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://static.nfnews.com/content/202409/23/c9992769.html?enterColumnId=13708"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED"
     },
     "S34": {
       "triage": "I",
-      "primaryHorizonDescription": "夜景滨水平台近栏边",
+      "primaryHorizonDescription": "前景铺面外缘",
       "reviewNote": "栏顶偏低且单侧斜出；铭文试抬高以避塔，但夜景前景与字位连续性仍待构图修正。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            875
-          ],
-          [
-            480,
-            855
-          ],
-          [
-            960,
-            923
-          ],
-          [
-            1440,
-            959
-          ],
-          [
-            1920,
-            951
-          ]
-        ],
-        "halfBandPx": 35,
-        "luminanceSign": 0
-      },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
@@ -1432,9 +1685,73 @@
       "inscriptionOverrides": {
         "inscriptionLiftPx": 360
       },
-      "inscriptionVisualStatus": "FAIL",
-      "directorReviewNote": "核对夜景机位与现存塔，避开塔体落铭文",
-      "historicalComparisonOnly": false
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "塔体偏左，末段铭文空间较旧图清楚，塔体部分层檐与重建实物的对应及新机位尚待核对。",
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://static.nfnews.com/content/202209/08/c6874347.html?enterColumnId=5944"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            0.0,
+            708.9217311904108
+          ],
+          [
+            240.0,
+            657.216165660788
+          ],
+          [
+            480.0,
+            626.1928263430141
+          ],
+          [
+            720.0,
+            606.6596126984898
+          ],
+          [
+            960.0,
+            599.7655372945401
+          ],
+          [
+            1200.0,
+            607.808625265815
+          ],
+          [
+            1440.0,
+            629.639864044989
+          ],
+          [
+            1680.0,
+            668.7062913340376
+          ],
+          [
+            1920.0,
+            711.2197563250609
+          ]
+        ],
+        "halfBandPx": 26,
+        "luminanceSign": 0,
+        "occlusionRegions": []
+      },
+      "edgeSearchSourceSha256": "90d173794b20cf608ffa7c7f23d5e2dd4d37db70e9776c67f58db9ad499d9b9e",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S34_photo_v4_lit_wenguang.png",
+        "sha256": "90d173794b20cf608ffa7c7f23d5e2dd4d37db70e9776c67f58db9ad499d9b9e",
+        "registrationTransform": {
+          "scale": 1.1490125673249552,
+          "leftPx": 0.0,
+          "topPx": -0.019022849086411497,
+          "originalScale": 1.1484141232794733,
+          "sourcePivot": [
+            835.5,
+            441.7871808233455
+          ]
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S34_photo_v4_lit_wenguang.png"
+      }
     },
     "S35": {
       "triage": "F",
@@ -1489,29 +1806,266 @@
       "flowRequired": null,
       "existingVideoReuseStatus": "CHECK_REUSE_OR_NEW",
       "imageCandidate": {
-        "path": "film/public/shots_candidates/S35_static_v2_wooded_ridge.png",
+        "path": "film/public/working_master_local/S35_static_v2_wooded_ridge.png",
         "sha256": "77e1a268fc6f50305b01fc46686e4ce460f768e16206762cb3a21fa9a2d01263",
-        "tool": "Native ChatGPT Image edit",
         "registrationTransform": {
           "scale": 1.173,
           "leftPx": -20.628000000000043,
           "topPx": -26.11500000000001
-        }
+        },
+        "tool": "Native ChatGPT Image edit",
+        "originalCandidate": "film/public/shots_candidates/S35_static_v2_wooded_ridge.png"
       },
       "directorReviewNote": "校对化州晨曦机位，控制过暖雾带与逆光强度",
-      "historicalComparisonOnly": false
+      "historicalComparisonOnly": false,
+      "referenceSources": [
+        "https://www.mm111.net/2026/12/04/991604440.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED"
     },
     "S36": {
       "triage": "D",
-      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
+      "primaryHorizonDescription": "近岸花木坡肩",
       "reviewNote": "同一处实景候选，排除后期扫光及水面反射。",
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "directorReviewNote": "新城市全景，禁止复用 S33 水岸图片",
-      "historicalComparisonOnly": true,
+      "directorReviewNote": "独立于 S33 的暮色城市构图；新机位和建筑空间需核对，树叶与花丛使有效轮廓不足。",
+      "historicalComparisonOnly": false,
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "referenceSources": [
+        "https://static.nfnews.com/content/202409/23/c9992769.html?enterColumnId=13708",
+        "https://k.sina.com.cn/article_7502403198_1bf2d967e01901hdig.html"
+      ],
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "imageCandidate": {
+        "path": "film/public/working_master_local/S36_photo_v4_city_finale.png",
+        "sha256": "61f0c4e9968dc980b34572deade85bf8806e3d3a53e2c59cdb7f6d2b9ca1aee3",
+        "registrationTransform": {
+          "scale": 1.1490125673249552,
+          "leftPx": 0.0,
+          "topPx": -0.019022849086411497,
+          "originalScale": 1.1484141232794733,
+          "sourcePivot": [
+            835.5,
+            441.7871808233455
+          ]
+        },
+        "tool": "ChatGPT Image (Codex built-in image_gen)",
+        "originalCandidate": "film/public/shots_candidates/S36_photo_v4_city_finale.png"
+      }
     }
   },
-  "cutVisualReviews": {}
+  "cutVisualReviews": {
+    "S01>S35": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "两江实景重构切入高处山林，首镜近岸与第二镜山脊所在高度有跳变。",
+      "previousFrameSha256": "2116f21308b3485048be76afbf2da1342373da8d9d6b523fbca061eb6149afb8",
+      "nextFrameSha256": "e6619af09805e1c5568bc4636a61abb2c45a0256f663659b77b7a16716e4856b"
+    },
+    "S35>S03": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "暖晨雾切入深绿山脊，画面走势接近但坡肩顶点横移；配准弓高差仍超限。",
+      "previousFrameSha256": "c727a65648654cc00b91cbe835749dd972d6467585503626ad58e3c46a2337d6",
+      "nextFrameSha256": "f76a0f9abc72605d4d7e2520fbb75f78024e0b58a8153162a59eaad9afd8b430"
+    },
+    "S03>S04": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "山梁切到鉴江近岸，底部都以植物承载，需先核近岸同一物理边。",
+      "previousFrameSha256": "7c2de085f44e9170550a257fc141397be7cc97318d95fbb63957e440c33497a1",
+      "nextFrameSha256": "1d15814dd4099062759c9009f2c791e2b2279d6139ac4f6e790552032c088b61"
+    },
+    "S04>S32": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "江湾切俯拍沙洲，沙洲光泽与水色连续，近岸与浅滩的实体定位未对齐。",
+      "previousFrameSha256": "db1b613711bce72466f123cffe5c740ac13501278ec1fb64c0505f0c886331f5",
+      "nextFrameSha256": "0e18308b29592a89c3b5e459f3bfa1e745c393604effa56c3de12f3732e2de4c"
+    },
+    "S32>S08": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "沙水交界切湖岸；核东方红村真实弧线与河水比例。",
+      "previousFrameSha256": "a0116dc6deb75e48bef74b105943696ca911de3c2e587089052781187d9a2130",
+      "nextFrameSha256": "3545794353b55c4b1dc4d12a9b9ac2611d16e52933813b8e28e0f26ae090bec6"
+    },
+    "S08>S07": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "村景接农业园俯瞰，地表路径延伸，近缘轮廓需锁定。",
+      "previousFrameSha256": "f7981194612d0d6a458f4a4210cf82cae8f464924e35c8bcede08da0686e5882",
+      "nextFrameSha256": "9ca714b57e012749f97e4a49068589d7650901cf573f07e9c68ecae95af5e082"
+    },
+    "S07>S05": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "果园全景切至果农近景，动作可读；果枝跨过坡肩且切换景别大。",
+      "previousFrameSha256": "9a279368b317cde285b05a892fd2ecbcbb0fc7aa4cc312edd2421052f245fdb3",
+      "nextFrameSha256": "7da024e5a3e6b51ad9a809e66b3a8cd6a7796dd4ee880f4f6b882ac956196a0c"
+    },
+    "S05>S09": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "鲜果采剪接鲜皮炮制，手作相接；两镜实体边需要明确。",
+      "previousFrameSha256": "94ab4ab79f1ef693be7518b34d64840c97b73ab5d08f9b76742f27276a1a81bb",
+      "nextFrameSha256": "ed7f6e0cf03d2e5fb5bbe3f8555f598797f6ebde2a67afcc7cecbb96850c7feb"
+    },
+    "S09>S15": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "产地作坊切室内展柜，玻璃反光主导下幅，与竹筛实体上缘未对齐。",
+      "previousFrameSha256": "ff30902ac45e874acc269a222f491fae7649b2ae71f625a882e3961bed32eb99",
+      "nextFrameSha256": "fb39b5c72c3155cc0b864f71009f97587a708e7bef09e1a0e032eb74e93b9750"
+    },
+    "S15>S11": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "展陈器皿切茶碗，实物呼应；玻璃反光和茶口可见范围要复核。",
+      "previousFrameSha256": "7a9d84bb699b8d8bec06b380987692682e3486464b6765fbd81702af4fc6907b",
+      "nextFrameSha256": "f72186e6df78175297a43cddd5fca4f5a8b0fbaa0d76ea597626075919f2b485"
+    },
+    "S11>S02": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "浅色茶饮转暗背景热汤，方向保持但明显由亮切暗，茶器远沿跨度待核。",
+      "previousFrameSha256": "94ad9a646b53953a299c92ac1d1d365f4e79acff9e66a1cd715d7caa15442d4f",
+      "nextFrameSha256": "9c01eb41075e6f9801ac5d163b507d531f36513c957a6e343dbbd265a00a6996"
+    },
+    "S02>S13": {
+      "status": "PASS",
+      "note": "清汤锅与白瓷盘沿在同一视觉高度，暗色餐饮环境和手持动作连续，两帧文字不压器具。",
+      "previousFrameSha256": "ecf970b39622ffc6664f1f21a73dadc9a42f0268582bcb9672e3414a5aac60ae",
+      "nextFrameSha256": "8ce0b6a0d7a06c731387583a3f97859ecddd0d32d310374d83d6bfb2342ca260"
+    },
+    "S13>S29": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "白瓷盘切晒场，核日晒架真正可见的拱线与白瓷盘；曝光和主体高度留待复核。",
+      "previousFrameSha256": "f204a8cc3b4cdbf84fb112dba5f51f0f9c21d4a17bf3161b2d3e2757b5638f81",
+      "nextFrameSha256": "06825a942e0e8b79c5f9068a17e837f116600ec6c7c6a48c0e9ef143d6ae4a52"
+    },
+    "S29>S21": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "晾晒架切簸箕，实物工艺在同章连续，近缘待建立。",
+      "previousFrameSha256": "dc188bdb2450107e8d682b6737a0f5635052bab317d1bb3d289278cd71563a5f",
+      "nextFrameSha256": "2e31391798e07a1aa041f184067479212979d31c224637d1b092b4fa90ced005"
+    },
+    "S21>S31": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "黑场簸箕切工坊手捏田艾籺，物理竹缘高度和照明有差，需要量测真实边。",
+      "previousFrameSha256": "402715f6bc93b7973001cee16c0a0d03312216ef7a7212d294277f109d999e12",
+      "nextFrameSha256": "fb7f6371b348d7b349dfb74c5242de3e60e835f686565fc38740b780d4d6b58f"
+    },
+    "S31>S16": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "捏籺切掰饼，手部延续；实际竹匾和木托盘上缘需统一。",
+      "previousFrameSha256": "6f9d07a68f586b829fc7bfe287d804f9d1c11070ccdea0a1e4dfa8b9073f85a6",
+      "nextFrameSha256": "abf892e2c319a27a69548d19b158d26cabd4b1d241514a359a82f8e80cd9ba0b"
+    },
+    "S16>S19": {
+      "status": "PASS",
+      "note": "拖罗饼木盘远沿接糖水碗沿，弧顶及出入点高度自然连续，暗场与手部动作都留在画面下半。",
+      "previousFrameSha256": "d9e6874e548062d39e084a4e9c1ef0f49802b05f964d2b1f18c2621f195d571e",
+      "nextFrameSha256": "40b77f87948493cbf0f7f12d32ecc3dbc54985b9fe41ba635d271e23849b7981"
+    },
+    "S19>S28": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "室内糖水切户外跳花棚，先核舞台坡肩和当地衣饰，室内外亮度突变可见。",
+      "previousFrameSha256": "b6e7711d0169854b61f7eba692b01f086dab07220b79a55930adb3b2f1afe2f8",
+      "nextFrameSha256": "71c8ae7efda723a15e2e06d501f19207aa4a11999a40bf10e1880ce307342e8c"
+    },
+    "S28>S23": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "户外短兵舞动作接室内王家拳，脚位与动作复杂，前景边缘未匹配。",
+      "previousFrameSha256": "d385ad315316576a8f5486d6cdde485e3c4c89393baeca7bf96eac785d5bb688",
+      "nextFrameSha256": "3315d233b7a5a63e12cba78dba189cddc2b19400d64bd90a1fb7793d3595be6b"
+    },
+    "S23>S25": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "王家拳接禾楼舞，地毯室内切至坡肩室外，需再核两件物理边。",
+      "previousFrameSha256": "14814814999bc196e4676ac90fec522542fa1bb9740c1ad654b0ca186049b939",
+      "nextFrameSha256": "9d465a16b3ac8a9eb03beb8b2345c93408a040fc68d58e9f6192196de135b6f2"
+    },
+    "S25>S22": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "禾楼舞接夜间篮球，场景氛围不同，坡肩和球场实体弧向待核。",
+      "previousFrameSha256": "a918b71fdb1a82b95e2ae2552cb5f2b25f318fca74bbc7fab4a521c60b86d197",
+      "nextFrameSha256": "40a80a7e6a0807bf75559f7ffe64f7dac8a29e5e4098bcd4c5c9c4a990a358f9"
+    },
+    "S22>S26": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "球场热闹接年例，延续人群互动；球场线方向与真实桌沿未匹配。",
+      "previousFrameSha256": "0d3a5f001ab5d4062726137ebbf2dc177d936ea3a8b211e382e9650b12a93b90",
+      "nextFrameSha256": "4d3c9ed94f4f6800463789e655bb56f67560604e4d5c950fa827e97d9c790ce0"
+    },
+    "S26>S10": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "年例桌沿切宝山门楼阶沿，公园阶沿连续性与当地布局仍需核实。",
+      "previousFrameSha256": "d5bd1b24dbcf24898258862d137cf4c35fecef0eb528d3239a5e44b55b1449ce",
+      "nextFrameSha256": "543e24fe09f6c404bcef4694e58d7d199b242afdf9f7f53f082b62aca8ec102c"
+    },
+    "S10>S06": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "宝山门楼切学宫石栏材质近景，几何需要同时核实台阶和近栏上缘。",
+      "previousFrameSha256": "be760d739ab8be960c079d381baf76f2e37d9afe0216720e2c51de0d07ccde2a",
+      "nextFrameSha256": "51f0307e4d2f67b26b1476fcbb2def1f5b523b41cef57cf12b15c415fea5c9e8"
+    },
+    "S06>S12": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "学宫风化石构件切院落全景，材质细节与整体院落各有独立视角，柱头截断近景上缘。",
+      "previousFrameSha256": "74d3c061f3a1ee617354319c226edfa69f10ee74d548c816e7f6b04039500854",
+      "nextFrameSha256": "37cdd272ec0efa782f324ece8f46427a4d6f6207fcdf131219499a39ba174f2f"
+    },
+    "S12>S18": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "学宫切罗安堡门拱，形制和颜色变换明显，大弧覆盖不足。",
+      "previousFrameSha256": "10091bb87396f347190ebcd8dd3aaf72df83951e81490400ca4ea00cb084fd3a",
+      "nextFrameSha256": "68857d16658ca09553ae2080f21abe6c0fb30958a3394830fcfabaddab6ad7a6"
+    },
+    "S18>S14": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "堡门石拱切鼓楼道路边，低位草地与拱门大轮廓有跳变。",
+      "previousFrameSha256": "34430f4dbccc7445d8fee3f24e0daa77004874f6fe83b8febb137ed9872d411c",
+      "nextFrameSha256": "0878ad6878c85396a239f889f6bc57486f6933ee37072b3d8ef6b908b7f9d84f"
+    },
+    "S14>S17": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "鼓楼切丽岗南山寺牌坊，用真实屋面与园林交界核对，已见前景形制不一。",
+      "previousFrameSha256": "4088d5eae57b7c96f1c5e6d5707c4a2a9e0fbbfe1fc5e17ac27f5075eae9bc7f",
+      "nextFrameSha256": "4cf2fe8911d8143ba686959bdaa79631c6f348288ae6128876850f32909a34eb"
+    },
+    "S17>S30": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "南山寺切文光塔日景，牌坊和滨水园口没有同高度切边。",
+      "previousFrameSha256": "9e4e6daf7d783acf26b47b612102b67cd45cb63cdd59a5db0304571678f648eb",
+      "nextFrameSha256": "dbbc63cceb55175be41cc78f18d249b0e29a0683fb7613258fa05a40c3e9f843"
+    },
+    "S30>S20": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "文光塔日景切柑村纪念广场，两处竖向地标相接，前景水岸与广场直边未对齐。",
+      "previousFrameSha256": "a614042c69c376171112d15607275566e462d91cb69bcb605786ff1654ef239e",
+      "nextFrameSha256": "2eb0284105a66e9cc42acbf4061ceb210b67cc73ad11d6c1f6255d2c2778da2c"
+    },
+    "S20>S27": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "纪念碑切化州站，场地尺度可信但两个背景的实体边仍未连续。",
+      "previousFrameSha256": "5b0f92bc2e8e28a8b6b4179d1d874248368d38ea4833acf6fa24ddc5f98f813f",
+      "nextFrameSha256": "dcc9ad4a0f1214530ecd861cff8baa076f8a68a0f82811b29245c7cc5b51dd39"
+    },
+    "S27>S24": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "化州站日景切鉴江夜游，竖向棕榈相似，明暗与边缘位置未闭合。",
+      "previousFrameSha256": "453594a0cbdb5d2174330122ac1ac92b7e30e2cf4b5eeb25b4b7db648e400fb8",
+      "nextFrameSha256": "ea55805d8e80d4cff76c1058775911ee21c7710363ad1c60c9bc434156e256e6"
+    },
+    "S24>S33": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "夜游船切至滨江城区，灯光与水空间呼应，船体外舷与前栏几何待核。",
+      "previousFrameSha256": "c2162c35b59d335caa9302619a072e732be94406ef76bc6954a498ddf9aee2a2",
+      "nextFrameSha256": "f4796f8a436c17080d80ed478c449e55e85ebd677746fc326b2263ee96e2e142"
+    },
+    "S33>S34": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "滨江蓝调切文光塔夜景，水反光贯通，园路和护栏边缘需复核。",
+      "previousFrameSha256": "fdfb6735c73b038a22fba8470c669167961e00345d7181b1b5ed7caee8252d9a",
+      "nextFrameSha256": "4ebc13cdc2d033a27b973fda899d813b09d5f185bccb98796037e7bfd1139dbb"
+    },
+    "S34>S36": {
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "note": "夜塔切片尾城市水面，前景实物和末段明暗环节待复验。",
+      "previousFrameSha256": "fe8cd4fe37cb5fb3d6e9dcec26e9672cdc36907845e70e535ae147514c3a97cc",
+      "nextFrameSha256": "8f36ac465eaff68fbc414cc254b079575430cf9d1989d88aa944cc022fdd8608"
+    }
+  }
 }
