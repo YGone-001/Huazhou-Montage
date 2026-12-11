@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "imageLock": "PENDING_DIRECTOR_APPROVAL",
+  "imageLock": "PENDING_VERIFICATION",
   "shots": [
     {
       "shotId": "S01",
@@ -43,6 +43,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "近侧实物绿色河岸上缘",
       "edgeSearchRegion": null,
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
@@ -144,16 +145,16 @@
       "finalMediaType": "video",
       "sourceMediaType": "still",
       "originalAssetId": "PA_S35_MOTION",
-      "sourcePath": "film/public/working_master_local/S35_static_v2_wooded_ridge.png",
-      "sourceHash": "77e1a268fc6f50305b01fc46686e4ce460f768e16206762cb3a21fa9a2d01263",
-      "renderInputPath": "film/public/working_master_local/S35_static_v2_wooded_ridge.png",
-      "renderInputHash": "77e1a268fc6f50305b01fc46686e4ce460f768e16206762cb3a21fa9a2d01263",
+      "sourcePath": "film/public/working_master/S35_photo_v3_soft_shilongshan_dawn.png",
+      "sourceHash": "734507cc494562661ba65840390632118aa17b2df7d2be790d6932a603f3a316",
+      "renderInputPath": "film/public/working_master/S35_photo_v3_soft_shilongshan_dawn.png",
+      "renderInputHash": "734507cc494562661ba65840390632118aa17b2df7d2be790d6932a603f3a316",
       "selectedCompositionFrame": 45,
       "originalAssetStatus": "PENDING_VERIFICATION",
       "originalCulturalStatus": "PENDING_VERIFICATION",
       "sourceFormat": "PNG",
       "selectedSourceFrame": null,
-      "selectedStillPath": "film/public/working_master_local/S35_static_v2_wooded_ridge.png",
+      "selectedStillPath": "film/public/working_master/S35_photo_v3_soft_shilongshan_dawn.png",
       "registeredStillPath": "film/public/visual_master/registered/S35.png",
       "actualImageDimensions": [
         1672,
@@ -164,129 +165,150 @@
         1080
       ],
       "registrationTransform": {
-        "scale": 1.1781443298969072,
-        "leftPx": -24.928659793814404,
-        "topPx": -28.4556701030927,
-        "originalScale": 1.173,
+        "scale": 1.185,
+        "leftPx": -12.920000000000073,
+        "topPx": -23.545000000000016,
+        "originalScale": 1.185,
         "sourcePivot": [
-          836.0,
-          454.9999999999999
+          821.0295358649789,
+          448.2236286919831
         ]
       },
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "primaryHorizonDescription": "晨光云海中前景山脊",
+      "compositionStatus": "PASS",
+      "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": null,
+      "primaryHorizonDescription": "来自石龙山实景所示的近处低丘林脊",
       "edgeSearchRegion": {
         "centerline": [
           [
-            0,
-            658
+            -12.920000000000073,
+            640.055
           ],
           [
-            240,
-            580
+            151.79499999999993,
+            617.54
           ],
           [
-            480,
-            552
+            316.50999999999993,
+            580.805
           ],
           [
-            720,
-            520
+            481.22499999999997,
+            559.4749999999999
           ],
           [
-            960,
-            506
+            647.125,
+            532.2199999999999
           ],
           [
-            1200,
-            516
+            811.8399999999999,
+            523.925
           ],
           [
-            1440,
-            552
+            976.555,
+            518
           ],
           [
-            1680,
-            590
+            1141.27,
+            521.555
           ],
           [
-            1920,
-            653
+            1307.17,
+            544.0699999999999
+          ],
+          [
+            1471.885,
+            559.4749999999999
+          ],
+          [
+            1636.6,
+            585.545
+          ],
+          [
+            1801.315,
+            619.91
+          ],
+          [
+            1967.215,
+            651.905
           ]
         ],
-        "halfBandPx": 21,
-        "luminanceSign": -1
+        "halfBandPx": 15,
+        "luminanceSign": -1,
+        "occlusionRegions": []
       },
       "edgeRegionAssessment": "PASS",
-      "edgeSearchSourceSha256": null,
+      "edgeSearchSourceSha256": "734507cc494562661ba65840390632118aa17b2df7d2be790d6932a603f3a316",
       "futureMotionRequirement": "晨光和云海缓动，宽幅自然山脊不改变轮廓。",
       "flowRequired": null,
       "existingVideoReuseStatus": "CHECK_REUSE_OR_NEW",
       "imageProductionMethod": "NATIVE_IMAGE_EDIT",
-      "actualImageGenerationTool": "Native ChatGPT Image edit",
-      "inscriptionOverrides": {},
+      "actualImageGenerationTool": "ChatGPT Image (Codex built-in image_gen)",
+      "inscriptionOverrides": {
+        "ink": "light",
+        "inscriptionLiftPx": 10
+      },
       "triage": "F",
       "historicalComparisonOnly": false,
       "workingAssetState": "WORKING_MASTER_SELECTED",
-      "sourceCandidatePath": "film/public/shots_candidates/S35_static_v2_wooded_ridge.png",
+      "sourceCandidatePath": "film/public/shots_candidates/S35_photo_v3_soft_shilongshan_dawn.png",
       "referenceSources": [
         "https://www.mm111.net/2026/12/04/991604440.html"
       ],
-      "reviewNote": "校对化州晨曦机位，控制过暖雾带与逆光强度",
-      "selectedStillHash": "77e1a268fc6f50305b01fc46686e4ce460f768e16206762cb3a21fa9a2d01263",
-      "registeredStillHash": "ead289f923b59725f6bc1263531fd680230ee001d74dcebe5eaeb38345e15508",
+      "reviewNote": "保留展宽的岭南树冠与低丘，收掉夸张太阳并压轻雾。石龙山报道照片用于核对植被与地貌尺度，画面是化州山野环境的晨曦重构。",
+      "selectedStillHash": "734507cc494562661ba65840390632118aa17b2df7d2be790d6932a603f3a316",
+      "registeredStillHash": "536c12077ab2f3e0a34dd832a6ff1aecc91b96ac166e1e19b690c77b0ded9a72",
       "hasPictureContent": true,
-      "typographyStatus": "MANUAL_REVIEW_REQUIRED",
+      "typographyStatus": "PASS",
       "typographyEvidence": {
         "hasTextPixels": true,
-        "pixelCount": 12902,
+        "pixelCount": 12250,
         "bbox": [
           839,
-          400,
-          1077,
-          468
+          390,
+          1076,
+          458
         ],
         "pixelsBelowArc": 0,
-        "minClearancePx": 39.61,
+        "minClearancePx": 50.15,
         "clearancePass32px": true,
-        "contrastRatio": 1.16,
-        "physicalClearancePx": 39.125,
-        "titledFrameHash": "d2f98a2edca6686c49be4aa1181ac4452899d89d9a09dbeb7af0fbd957be5383",
-        "visualAssessment": "MANUAL_REVIEW_REQUIRED",
+        "contrastRatio": 1.23,
+        "physicalClearancePx": 58.04166666666663,
+        "titledFrameHash": "e911d7795f5fdf93cbe37f15f3cde4ae960f2dcd57f65603e865d0269009f04f",
+        "visualAssessment": "PASS",
         "boundaries": {
           "in": {
             "hasTextPixels": true,
-            "pixelCount": 11727,
+            "pixelCount": 10660,
             "bbox": [
               840,
-              401,
-              1076,
-              467
+              391,
+              1075,
+              457
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 40.65,
+            "minClearancePx": 51.38,
             "clearancePass32px": true,
-            "contrastRatio": 1.1,
-            "physicalClearancePx": 40.354166666666686,
-            "titledFrameHash": "2d80e537741711f9b1871c2124e3d48b4c3c4239c1c4d19589e68b054277ad33"
+            "contrastRatio": 1.21,
+            "physicalClearancePx": 59.10416666666663,
+            "titledFrameHash": "b24cf83f41079471232707cb9aa1574686a92f31efb9476ce1225da4cf3f7d14"
           },
           "out": {
             "hasTextPixels": true,
-            "pixelCount": 12902,
+            "pixelCount": 12251,
             "bbox": [
               839,
-              400,
-              1077,
-              468
+              390,
+              1076,
+              458
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 39.61,
+            "minClearancePx": 50.15,
             "clearancePass32px": true,
-            "contrastRatio": 1.16,
-            "physicalClearancePx": 39.125,
-            "titledFrameHash": "cafdfeef33fbfec328b6201baa6072f37267dc6b15907713215260768aafc58a"
+            "contrastRatio": 1.23,
+            "physicalClearancePx": 58.04166666666663,
+            "titledFrameHash": "ffdf842c134cf63be1001c807ec1f72e2d6edb0b5a7e7a18a112e66f2d00ce56"
           }
         }
       },
@@ -295,55 +317,55 @@
         "in": {
           "frame": 36,
           "zoom": 1.0,
-          "frameHash": "e6619af09805e1c5568bc4636a61abb2c45a0256f663659b77b7a16716e4856b",
+          "frameHash": "aad93b440634380ba946652da3ef25e1273c47f8131336cab8b8d8330088c095",
           "measurement": {
             "fit": {
-              "apexX": 947.0035961085808,
-              "apexY": 513.0697774965632,
-              "curvature": 0.00013877684352203086,
-              "sagitta": 127.89673898990364
+              "apexX": 960.3226552582217,
+              "apexY": 519.3139038490434,
+              "curvature": 0.00014542432124185187,
+              "sagitta": 134.02305445649068
             },
-            "coverage": 1.0,
-            "targetMAE": 5.351135135135148,
-            "maximumResidual": 15.649999999999977
+            "coverage": 0.9459459459459459,
+            "targetMAE": 8.345714285714317,
+            "maximumResidual": 15.878000000000043
           }
         },
         "mid": {
           "frame": 45,
           "zoom": 1.0004293015332197,
-          "frameHash": "9e444706198e31e23e04d3c7651d16bd317de3cb46d36895b4683f7540adc6a0",
+          "frameHash": "20e632bb3a883c6f5d197885aeb25f7dd5cc653ff4f64abca1f2f58ce9de2d75",
           "measurement": {
             "fit": {
-              "apexX": 947.0713835457831,
-              "apexY": 513.1029791400728,
-              "curvature": 0.000138871535729373,
-              "sagitta": 127.98400732819015
+              "apexX": 960.9779840754102,
+              "apexY": 519.3711200521394,
+              "curvature": 0.00014530542539443447,
+              "sagitta": 133.91348004351082
             },
-            "coverage": 1.0,
-            "targetMAE": 5.367974115260794,
-            "maximumResidual": 15.613503572571858
+            "coverage": 0.972972972972973,
+            "targetMAE": 8.25141128132009,
+            "maximumResidual": 15.88594811086216
           }
         },
         "out": {
           "frame": 53,
           "zoom": 1.0008109028960819,
-          "frameHash": "c727a65648654cc00b91cbe835749dd972d6467585503626ad58e3c46a2337d6",
+          "frameHash": "30c37cf020f37a7c94baa54707565cf010ce63a8f9fccd5436da1be0e3bd74f6",
           "measurement": {
             "fit": {
-              "apexX": 947.0713835457831,
-              "apexY": 513.1029791400728,
-              "curvature": 0.000138871535729373,
-              "sagitta": 127.98400732819015
+              "apexX": 960.765946352947,
+              "apexY": 519.3512434609984,
+              "curvature": 0.00014527386395130193,
+              "sagitta": 133.88439301751987
             },
-            "coverage": 1.0,
-            "targetMAE": 5.354660422700647,
-            "maximumResidual": 14.581088589150795
+            "coverage": 0.972972972972973,
+            "targetMAE": 8.25098708524075,
+            "maximumResidual": 15.893007373918294
           }
         }
       },
-      "shotQualification": "CANDIDATE",
+      "shotQualification": "SHOT_QUALIFIED",
       "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
-      "nextCutStatus": "FAIL"
+      "nextCutStatus": "PASS"
     },
     {
       "shotId": "S03",
@@ -354,135 +376,176 @@
       "finalMediaType": "still",
       "sourceMediaType": "still",
       "originalAssetId": "S03",
-      "sourcePath": "film/public/shots_raw/S03.jpg",
-      "sourceHash": "e1f609cd3e091f9fe342f2415c43d1eec3bcffe96cc31b844014365fd3386097",
-      "renderInputPath": "film/public/shots_registered/S03.jpg",
-      "renderInputHash": "a959100b9baabed61a6e29e08f76286deab80ad4888b751d296fa28f179d6f2f",
+      "sourcePath": "film/public/working_master/S03_photo_v5_shilong_radar_contour.png",
+      "sourceHash": "e5c1f0f99e29e3e2111f789f2742dd5e56239635c4126f5b9a552a87572d418a",
+      "renderInputPath": "film/public/working_master/S03_photo_v5_shilong_radar_contour.png",
+      "renderInputHash": "e5c1f0f99e29e3e2111f789f2742dd5e56239635c4126f5b9a552a87572d418a",
       "selectedCompositionFrame": 63,
       "originalAssetStatus": "PENDING_VERIFICATION",
       "originalCulturalStatus": "PENDING_VERIFICATION",
-      "sourceFormat": "JPEG",
+      "sourceFormat": "PNG",
       "selectedSourceFrame": null,
-      "selectedStillPath": "film/public/shots_registered/S03.jpg",
+      "selectedStillPath": "film/public/working_master/S03_photo_v5_shilong_radar_contour.png",
       "registeredStillPath": "film/public/visual_master/registered/S03.png",
       "actualImageDimensions": [
-        2716,
-        1526
+        1672,
+        941
       ],
       "registeredDimensions": [
         1920,
         1080
       ],
       "registrationTransform": {
-        "scale": 0.90696,
-        "leftPx": -254.0475864,
-        "topPx": -89.56967279999998,
-        "originalScale": 0.90696,
+        "scale": 1.23,
+        "leftPx": -8.230000000000018,
+        "topPx": -55.71999999999997,
+        "originalScale": 1.23,
         "sourcePivot": [
-          1338.59,
-          658.43
+          787.178861788618,
+          457.98373983739833
         ]
       },
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "primaryHorizonDescription": "近景树冠山脊的天际线",
+      "compositionStatus": "PASS",
+      "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": null,
+      "primaryHorizonDescription": "近处石龙山森林边缘",
       "edgeSearchRegion": {
         "centerline": [
           [
-            0,
-            647
+            -8.230000000000018,
+            620.78
           ],
           [
-            480,
-            553
+            162.73999999999998,
+            596.18
           ],
           [
-            960,
-            475
+            333.71,
+            566.66
           ],
           [
-            1440,
-            540
+            504.67999999999995,
+            545.75
           ],
           [
-            1920,
-            645
+            676.88,
+            526.0699999999999
+          ],
+          [
+            847.85,
+            516.23
+          ],
+          [
+            1018.8199999999999,
+            516.23
+          ],
+          [
+            1189.79,
+            523.61
+          ],
+          [
+            1361.99,
+            530.99
+          ],
+          [
+            1532.96,
+            556.8199999999999
+          ],
+          [
+            1703.93,
+            601.0999999999999
+          ],
+          [
+            1874.8999999999999,
+            617.0899999999999
+          ],
+          [
+            2047.1,
+            640.4599999999999
           ]
         ],
-        "halfBandPx": 15,
+        "halfBandPx": 19,
         "luminanceSign": -1,
-        "minContrast": 4.0
+        "occlusionRegions": [
+          [
+            1385,
+            1455
+          ]
+        ]
       },
       "edgeRegionAssessment": "PASS",
-      "edgeSearchSourceSha256": null,
+      "edgeSearchSourceSha256": "e5c1f0f99e29e3e2111f789f2742dd5e56239635c4126f5b9a552a87572d418a",
       "futureMotionRequirement": null,
       "flowRequired": null,
       "existingVideoReuseStatus": null,
-      "imageProductionMethod": "REUSED_STILL",
-      "actualImageGenerationTool": null,
-      "inscriptionOverrides": {},
+      "imageProductionMethod": "NATIVE_IMAGE_EDIT",
+      "actualImageGenerationTool": "ChatGPT Image (Codex built-in image_gen)",
+      "inscriptionOverrides": {
+        "ink": "dark",
+        "inscriptionLiftPx": 24
+      },
       "triage": "C",
       "historicalComparisonOnly": false,
       "workingAssetState": "WORKING_MASTER_SELECTED",
-      "sourceCandidatePath": null,
+      "sourceCandidatePath": "film/public/shots_candidates/S03_photo_v5_shilong_radar_contour.png",
       "referenceSources": [
         "https://www.mm111.net/2026/12/04/991604440.html",
         "https://m.itouchtv.cn/article/7dece57939fa710d986e9d61f8856f86"
       ],
-      "reviewNote": "校对石龙山林相、地形和切点，复验铭文",
-      "selectedStillHash": "a959100b9baabed61a6e29e08f76286deab80ad4888b751d296fa28f179d6f2f",
-      "registeredStillHash": "aea7ee9f4c1b343af0cbdc9faa5e30cef4733f596bc188a78f997d27bfeb49e5",
+      "reviewNote": "以茂名日报实拍的白色雷达球罩、红褐窄塔、林冠和城镇远景对照，另取阴天低丘视角，雷达处按遮挡独立记录。",
+      "selectedStillHash": "e5c1f0f99e29e3e2111f789f2742dd5e56239635c4126f5b9a552a87572d418a",
+      "registeredStillHash": "1813072f15e350a11ac70e75c432cf21cb15d0fc8d31b46c4d0d727b0c496a54",
       "hasPictureContent": true,
-      "typographyStatus": "FAIL",
+      "typographyStatus": "PASS",
       "typographyEvidence": {
         "hasTextPixels": true,
-        "pixelCount": 4872,
+        "pixelCount": 3441,
         "bbox": [
-          891,
-          402,
-          1024,
-          464
+          893,
+          379,
+          1023,
+          438
         ],
         "pixelsBelowArc": 0,
-        "minClearancePx": 43.76,
+        "minClearancePx": 69.73,
         "clearancePass32px": true,
-        "contrastRatio": 1.18,
-        "physicalClearancePx": 26.208333333333314,
-        "titledFrameHash": "cc991ac97e0e0c450a98244b738818d2f94b369696245122972d9e5918cbdb8e",
-        "visualAssessment": "MANUAL_REVIEW_REQUIRED",
+        "contrastRatio": 2.27,
+        "physicalClearancePx": 74.0,
+        "titledFrameHash": "38ae351de3178925dd2177dd04866bffe249c2d43adeba6216f15fcb5a765107",
+        "visualAssessment": "PASS",
         "boundaries": {
           "in": {
             "hasTextPixels": true,
-            "pixelCount": 3754,
+            "pixelCount": 2099,
             "bbox": [
-              892,
-              403,
+              893,
+              379,
               1023,
-              462
+              436
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 45.61,
+            "minClearancePx": 71.6,
             "clearancePass32px": true,
-            "contrastRatio": 1.49,
-            "physicalClearancePx": 28.020833333333314,
-            "titledFrameHash": "3a716d1b042cce5d113d9fcff9346cb7d08d9c27d488a11e2144fd9ef1f7f3dd"
+            "contrastRatio": 1.65,
+            "physicalClearancePx": 76.0,
+            "titledFrameHash": "6848989659d6e7055fec93823c912f3ac7feeb38f0bce9da17fe6dc6770ceb30"
           },
           "out": {
             "hasTextPixels": true,
-            "pixelCount": 4871,
+            "pixelCount": 3441,
             "bbox": [
-              891,
-              402,
-              1024,
-              464
+              893,
+              379,
+              1023,
+              438
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 43.76,
+            "minClearancePx": 69.73,
             "clearancePass32px": true,
-            "contrastRatio": 1.18,
-            "physicalClearancePx": 26.208333333333314,
-            "titledFrameHash": "1b28e7daaf18d359f3e741b1fa37c31906a4fdacb6f4db813ac339f2c34ecc19"
+            "contrastRatio": 2.27,
+            "physicalClearancePx": 74.0,
+            "titledFrameHash": "462c2c1087e82b798973344842f7dece1fc996c7e2c1e5c3cf22bd6ce739c23f"
           }
         }
       },
@@ -491,54 +554,54 @@
         "in": {
           "frame": 54,
           "zoom": 1.0008586030664395,
-          "frameHash": "f76a0f9abc72605d4d7e2520fbb75f78024e0b58a8153162a59eaad9afd8b430",
+          "frameHash": "c3a2c7709912682257e76d95e558a3f7195e5ffc0506492549b0df03965b4944",
           "measurement": {
             "fit": {
-              "apexX": 986.6954963507982,
-              "apexY": 502.50654896450976,
-              "curvature": 0.00018293992944399954,
-              "sagitta": 168.59743897558997
+              "apexX": 969.1407845254236,
+              "apexY": 517.4957530088798,
+              "curvature": 0.00014649186385989088,
+              "sagitta": 135.00690173327544
             },
             "coverage": 0.9459459459459459,
-            "targetMAE": 9.05313428625896,
-            "maximumResidual": 23.57280222772954
+            "targetMAE": 8.362625791240822,
+            "maximumResidual": 23.9581068384216
           }
         },
         "mid": {
           "frame": 63,
           "zoom": 1.0012879045996592,
-          "frameHash": "6022622a26894edb44e5edba589ef6179268fa604781e8e45e84ea487f56d418",
+          "frameHash": "c58a423bca740133825309381908a54d0831a20d0fb96568c95e6253891be6c2",
           "measurement": {
             "fit": {
-              "apexX": 987.1841083030035,
-              "apexY": 502.61729880999667,
-              "curvature": 0.00018235840963369454,
-              "sagitta": 168.06151031841287
+              "apexX": 969.2301680786662,
+              "apexY": 517.5560561268969,
+              "curvature": 0.00014637147006814756,
+              "sagitta": 134.8959468148048
             },
             "coverage": 0.9459459459459459,
-            "targetMAE": 9.05584080079877,
-            "maximumResidual": 23.600168096965376
+            "targetMAE": 8.385289153030477,
+            "maximumResidual": 23.962155043929783
           }
         },
         "out": {
           "frame": 71,
           "zoom": 1.0016695059625214,
-          "frameHash": "7c2de085f44e9170550a257fc141397be7cc97318d95fbb63957e440c33497a1",
+          "frameHash": "eb3f933a08b7c37df950c5274d353f818e21be90585e626552bf2e342cbf73be",
           "measurement": {
             "fit": {
-              "apexX": 987.2201708011388,
-              "apexY": 502.4830960211116,
-              "curvature": 0.0001830345233331426,
-              "sagitta": 168.68461670382422
+              "apexX": 969.8538063137449,
+              "apexY": 517.5874555163433,
+              "curvature": 0.00014652862725310565,
+              "sagitta": 135.04078287646217
             },
-            "coverage": 0.972972972972973,
-            "targetMAE": 9.110144713916954,
-            "maximumResidual": 23.624473621551715
+            "coverage": 0.9459459459459459,
+            "targetMAE": 8.322898932422396,
+            "maximumResidual": 23.96575053573258
           }
         }
       },
-      "shotQualification": "CANDIDATE",
-      "previousCutStatus": "FAIL",
+      "shotQualification": "SHOT_QUALIFIED",
+      "previousCutStatus": "PASS",
       "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
     },
     {
@@ -548,382 +611,19 @@
       "culturalTheme": "鉴江",
       "caption": "鉴江",
       "finalMediaType": "video",
-      "sourceMediaType": "video",
+      "sourceMediaType": "still",
       "originalAssetId": "S02_MOTION",
-      "sourcePath": "film/public/videos_derived/S02_motion_30fps_mci.mp4",
-      "sourceHash": "a03b7ca314138f0b030e81760c766008ae910409d1e273bb5000d4fb24e81a15",
-      "renderInputPath": "film/public/videos_derived/S02_motion_30fps_mci.mp4",
-      "renderInputHash": "a03b7ca314138f0b030e81760c766008ae910409d1e273bb5000d4fb24e81a15",
+      "sourcePath": "film/public/working_master_local/S04_photo_v6_jianjiang_documented_grass_bank.png",
+      "sourceHash": "fa541728ad0dc68684dd81c70b4be72afb40879e6535f375476ae2b919b5bcba",
+      "renderInputPath": "film/public/working_master_local/S04_photo_v6_jianjiang_documented_grass_bank.png",
+      "renderInputHash": "fa541728ad0dc68684dd81c70b4be72afb40879e6535f375476ae2b919b5bcba",
       "selectedCompositionFrame": 81,
-      "originalAssetStatus": "PENDING_VERIFICATION",
-      "originalCulturalStatus": "PENDING_VERIFICATION",
-      "sourceFormat": "MP4",
-      "selectedSourceFrame": {
-        "requestedCompositionRateFrame": 9,
-        "inputTimestampSec": 0.3,
-        "renderInputFrame": 9,
-        "renderInputRate": 30.0
-      },
-      "selectedStillPath": "film/public/visual_master/source/S04.png",
-      "registeredStillPath": "film/public/visual_master/registered/S04.png",
-      "actualImageDimensions": [
-        1280,
-        720
-      ],
-      "registeredDimensions": [
-        1920,
-        1080
-      ],
-      "registrationTransform": {
-        "scale": 1.5013137151865477,
-        "leftPx": -0.8407777193905304,
-        "topPx": -0.4445612191277064,
-        "originalScale": 1.5,
-        "sourcePivot": [
-          640.0,
-          338.4
-        ]
-      },
-      "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "primaryHorizonDescription": "鉴江前景草岸与水的交线",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            686
-          ],
-          [
-            480,
-            535
-          ],
-          [
-            960,
-            478
-          ],
-          [
-            1440,
-            550
-          ],
-          [
-            1920,
-            670
-          ]
-        ],
-        "halfBandPx": 25,
-        "luminanceSign": 0
-      },
-      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "edgeSearchSourceSha256": null,
-      "futureMotionRequirement": "鉴江水面缓流，近景草岸不动。",
-      "flowRequired": null,
-      "existingVideoReuseStatus": "CHECK_REUSE",
-      "imageProductionMethod": "ACTUAL_VIDEO_FRAME",
-      "actualImageGenerationTool": null,
-      "inscriptionOverrides": {},
-      "triage": "B",
-      "historicalComparisonOnly": false,
-      "workingAssetState": "WORKING_MASTER_SELECTED",
-      "sourceCandidatePath": null,
-      "referenceSources": [
-        "https://static.nfnews.com/content/202603/31/c12296256.html?enterColumnId=14"
-      ],
-      "reviewNote": "查证化州段地点与两岸格局，复验实际裁切",
-      "selectedStillHash": "9dcfa6dfe77add4f30ec3332534736e9385e05babd791ef8f88b9f5726895554",
-      "registeredStillHash": "6f7fff296375573af01b182e467368b8cef3770c7ce9a4c74f86ff62c48d9ae9",
-      "hasPictureContent": true,
-      "typographyStatus": "MANUAL_REVIEW_REQUIRED",
-      "typographyEvidence": {
-        "hasTextPixels": true,
-        "pixelCount": 4812,
-        "bbox": [
-          904,
-          399,
-          1013,
-          467
-        ],
-        "pixelsBelowArc": 0,
-        "minClearancePx": 40.75,
-        "clearancePass32px": true,
-        "contrastRatio": 1.1,
-        "physicalClearancePx": null,
-        "titledFrameHash": "3db7cb9177d6e333a438b3cce73bbec969154e2a4621eb05f2048fce278a892f",
-        "visualAssessment": "MANUAL_REVIEW_REQUIRED",
-        "boundaries": {
-          "in": {
-            "hasTextPixels": true,
-            "pixelCount": 4101,
-            "bbox": [
-              905,
-              400,
-              1012,
-              465
-            ],
-            "pixelsBelowArc": 0,
-            "minClearancePx": 42.6,
-            "clearancePass32px": true,
-            "contrastRatio": 1.03,
-            "physicalClearancePx": null,
-            "titledFrameHash": "0dc9ca847cff95d774c4db9dd8b834162ec399d24f19531d2f7c9e995297b328"
-          },
-          "out": {
-            "hasTextPixels": true,
-            "pixelCount": 4812,
-            "bbox": [
-              904,
-              399,
-              1013,
-              467
-            ],
-            "pixelsBelowArc": 0,
-            "minClearancePx": 40.75,
-            "clearancePass32px": true,
-            "contrastRatio": 1.1,
-            "physicalClearancePx": null,
-            "titledFrameHash": "267fb6df8215665f210a02b5c55f60eea7e0cd322c5b20056f94f53191c1b91e"
-          }
-        }
-      },
-      "staticGeometryStatus": "MANUAL_REVIEW_REQUIRED",
-      "physicalEdgeEvidence": {
-        "in": {
-          "frame": 72,
-          "zoom": 1.001717206132879,
-          "frameHash": "1d15814dd4099062759c9009f2c791e2b2279d6139ac4f6e790552032c088b61",
-          "measurement": {
-            "fit": null,
-            "coverage": 0.6756756756756757,
-            "targetMAE": null,
-            "maximumResidual": null
-          }
-        },
-        "mid": {
-          "frame": 81,
-          "zoom": 1.002146507666099,
-          "frameHash": "33f12539215571d769a6eced53f1e5cef0a4f7ea573e3c511e6979ba32ce7bc2",
-          "measurement": {
-            "fit": null,
-            "coverage": 0.6756756756756757,
-            "targetMAE": null,
-            "maximumResidual": null
-          }
-        },
-        "out": {
-          "frame": 89,
-          "zoom": 1.0025281090289608,
-          "frameHash": "db1b613711bce72466f123cffe5c740ac13501278ec1fb64c0505f0c886331f5",
-          "measurement": {
-            "fit": null,
-            "coverage": 0.6756756756756757,
-            "targetMAE": null,
-            "maximumResidual": null
-          }
-        }
-      },
-      "shotQualification": "CANDIDATE",
-      "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
-      "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
-    },
-    {
-      "shotId": "S32",
-      "editPosition": "N05",
-      "chapter": "山水化州",
-      "culturalTheme": "罗江",
-      "caption": "罗江",
-      "finalMediaType": "still",
-      "sourceMediaType": "still",
-      "originalAssetId": "PA_S32",
-      "sourcePath": "film/public/shots_raw/PA_S32_luojiang_sandbar.jpg",
-      "sourceHash": "aff5b20f3fff92374ff7effc49b3b31046667b3cc13e56dc12d07c19d6b91634",
-      "renderInputPath": "film/public/shots_raw/PA_S32_luojiang_sandbar.jpg",
-      "renderInputHash": "aff5b20f3fff92374ff7effc49b3b31046667b3cc13e56dc12d07c19d6b91634",
-      "selectedCompositionFrame": 99,
-      "originalAssetStatus": "PENDING_VERIFICATION",
-      "originalCulturalStatus": "PENDING_VERIFICATION",
-      "sourceFormat": "JPEG",
-      "selectedSourceFrame": null,
-      "selectedStillPath": "film/public/shots_raw/PA_S32_luojiang_sandbar.jpg",
-      "registeredStillPath": "film/public/visual_master/registered/S32.png",
-      "actualImageDimensions": [
-        2720,
-        1530
-      ],
-      "registeredDimensions": [
-        1920,
-        1080
-      ],
-      "registrationTransform": {
-        "scale": 0.804706,
-        "leftPx": -134.40016000000014,
-        "topPx": -112.02362000000011,
-        "originalScale": 0.804706,
-        "sourcePivot": [
-          1360.0000000000002,
-          770.0000000000001
-        ]
-      },
-      "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "primaryHorizonDescription": "湿沙与近水的颜色交界",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            734
-          ],
-          [
-            480,
-            601
-          ],
-          [
-            960,
-            555
-          ],
-          [
-            1440,
-            584
-          ],
-          [
-            1920,
-            717
-          ]
-        ],
-        "halfBandPx": 25,
-        "luminanceSign": 0
-      },
-      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "edgeSearchSourceSha256": null,
-      "futureMotionRequirement": null,
-      "flowRequired": null,
-      "existingVideoReuseStatus": null,
-      "imageProductionMethod": "REUSED_STILL",
-      "actualImageGenerationTool": null,
-      "inscriptionOverrides": {},
-      "triage": "C",
-      "historicalComparisonOnly": false,
-      "workingAssetState": "WORKING_MASTER_SELECTED",
-      "sourceCandidatePath": null,
-      "referenceSources": [
-        "https://static.mm111.net/files/Resource/xplus/mmwb/20240613/mmwb092024-06-13C.pdf#page=1"
-      ],
-      "reviewNote": "核对罗江定位、岸滩形态、河水色相",
-      "selectedStillHash": "aff5b20f3fff92374ff7effc49b3b31046667b3cc13e56dc12d07c19d6b91634",
-      "registeredStillHash": "01ff2e2b243db4b3b2e64600ada7e7c6a875a2ec5645003500d19d55373f3f62",
-      "hasPictureContent": true,
-      "typographyStatus": "MANUAL_REVIEW_REQUIRED",
-      "typographyEvidence": {
-        "hasTextPixels": true,
-        "pixelCount": 4005,
-        "bbox": [
-          907,
-          401,
-          1009,
-          466
-        ],
-        "pixelsBelowArc": 0,
-        "minClearancePx": 41.74,
-        "clearancePass32px": true,
-        "contrastRatio": 1.36,
-        "physicalClearancePx": null,
-        "titledFrameHash": "55a400fa554cd8dd07ed283a988b330948b3ff63092a78d9e031d7c48e4af524",
-        "visualAssessment": "MANUAL_REVIEW_REQUIRED",
-        "boundaries": {
-          "in": {
-            "hasTextPixels": true,
-            "pixelCount": 3268,
-            "bbox": [
-              908,
-              403,
-              1008,
-              464
-            ],
-            "pixelsBelowArc": 0,
-            "minClearancePx": 43.6,
-            "clearancePass32px": true,
-            "contrastRatio": 1.47,
-            "physicalClearancePx": null,
-            "titledFrameHash": "6461646c9380537d821932982783c6ca026e109321a8c1b9a4069bff118160cc"
-          },
-          "out": {
-            "hasTextPixels": true,
-            "pixelCount": 4005,
-            "bbox": [
-              907,
-              401,
-              1009,
-              466
-            ],
-            "pixelsBelowArc": 0,
-            "minClearancePx": 41.74,
-            "clearancePass32px": true,
-            "contrastRatio": 1.36,
-            "physicalClearancePx": null,
-            "titledFrameHash": "6f2d77bfd7adb03201a9f83ad578fc72608a2b46e701c7d6098fa2b6bddc23a1"
-          }
-        }
-      },
-      "staticGeometryStatus": "MANUAL_REVIEW_REQUIRED",
-      "physicalEdgeEvidence": {
-        "in": {
-          "frame": 90,
-          "zoom": 1.0025758091993187,
-          "frameHash": "0e18308b29592a89c3b5e459f3bfa1e745c393604effa56c3de12f3732e2de4c",
-          "measurement": {
-            "fit": null,
-            "coverage": 0.7837837837837838,
-            "targetMAE": null,
-            "maximumResidual": null
-          }
-        },
-        "mid": {
-          "frame": 99,
-          "zoom": 1.0030051107325384,
-          "frameHash": "81372e0b0c9fbe5610f33e08e673e0fed757f7ccf37b3f73d81f8964aa7130b3",
-          "measurement": {
-            "fit": null,
-            "coverage": 0.7837837837837838,
-            "targetMAE": null,
-            "maximumResidual": null
-          }
-        },
-        "out": {
-          "frame": 107,
-          "zoom": 1.0033867120954003,
-          "frameHash": "a0116dc6deb75e48bef74b105943696ca911de3c2e587089052781187d9a2130",
-          "measurement": {
-            "fit": null,
-            "coverage": 0.7567567567567568,
-            "targetMAE": null,
-            "maximumResidual": null
-          }
-        }
-      },
-      "shotQualification": "CANDIDATE",
-      "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
-      "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
-    },
-    {
-      "shotId": "S08",
-      "editPosition": "N06",
-      "chapter": "山水化州",
-      "culturalTheme": "化州东方红村·绿美乡村",
-      "caption": "东方红村",
-      "finalMediaType": "video",
-      "sourceMediaType": "still",
-      "originalAssetId": "PA_S08_MOTION",
-      "sourcePath": "film/public/working_master_local/S08_photo_v4_dongfanghong_jinyue_lake.png",
-      "sourceHash": "c3c902a31e294a541b32d764c4d6aeadce4f27dfae3cf17dcff15ea5dd6fdfc8",
-      "renderInputPath": "film/public/working_master_local/S08_photo_v4_dongfanghong_jinyue_lake.png",
-      "renderInputHash": "c3c902a31e294a541b32d764c4d6aeadce4f27dfae3cf17dcff15ea5dd6fdfc8",
-      "selectedCompositionFrame": 117,
       "originalAssetStatus": "PENDING_VERIFICATION",
       "originalCulturalStatus": "PENDING_VERIFICATION",
       "sourceFormat": "PNG",
       "selectedSourceFrame": null,
-      "selectedStillPath": "film/public/working_master_local/S08_photo_v4_dongfanghong_jinyue_lake.png",
-      "registeredStillPath": "film/public/visual_master/registered/S08.png",
+      "selectedStillPath": "film/public/working_master_local/S04_photo_v6_jianjiang_documented_grass_bank.png",
+      "registeredStillPath": "film/public/visual_master/registered/S04.png",
       "actualImageDimensions": [
         1672,
         941
@@ -945,99 +645,479 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "primaryHorizonDescription": "金月湖近侧步道木栏上缘",
+      "publicationClearanceStatus": null,
+      "primaryHorizonDescription": "由化州鉴江岸实景照片支持的近处草堤坡肩，局部有栏杆和树木叠合",
       "edgeSearchRegion": null,
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "edgeSearchSourceSha256": null,
-      "futureMotionRequirement": "从金月湖实景重构步道、木栏与村居，保留真实设施分布，平缓水纹。",
+      "futureMotionRequirement": "保留鉴江堤岸构造，候选弧线须先更换或核证；通过后仅微雾与水面细波。",
       "flowRequired": null,
       "existingVideoReuseStatus": "CHECK_REUSE",
       "imageProductionMethod": "NATIVE_IMAGE_EDIT",
       "actualImageGenerationTool": "ChatGPT Image (Codex built-in image_gen)",
-      "inscriptionOverrides": {},
+      "inscriptionOverrides": {
+        "ink": "dark",
+        "inscriptionLiftPx": 121
+      },
       "triage": "B",
       "historicalComparisonOnly": false,
       "workingAssetState": "WORKING_MASTER_SELECTED",
-      "sourceCandidatePath": "film/public/shots_candidates/S08_photo_v4_dongfanghong_jinyue_lake.png",
+      "sourceCandidatePath": "film/public/shots_candidates/S04_photo_v6_jianjiang_documented_grass_bank.png",
       "referenceSources": [
-        "https://www.mm111.net/2024/08/30/991438619.html",
-        "https://www.wenming.cn/wmzthc/20240812/41facda91bf944a1a85189760d754eb3/c.html"
+        "https://static.nfnews.com/content/202603/31/c12296256.html?enterColumnId=14",
+        "https://static.nfnews.com/content/202407/18/c9089195.html"
       ],
-      "reviewNote": "原型湖、栏杆、亭廊和村居可对应，生成机位的亭廊相对位置仍待核。近栏是斜线，当前无完整共享弧。",
-      "selectedStillHash": "c3c902a31e294a541b32d764c4d6aeadce4f27dfae3cf17dcff15ea5dd6fdfc8",
-      "registeredStillHash": "3db020540af1748ec1f5bc83b2bb05362617ce3213165507beef76d19a826d2e",
+      "reviewNote": "用化州鉴江清理水浮莲报道的岸坡、木色护栏和散植树木重构低机位晨景。真实河岸背景得到核对，仍需确认这一角度的堤线轮廓；左侧坡肩陡缓与右侧台阶不能支持一条完整可靠的凸弧。",
+      "selectedStillHash": "fa541728ad0dc68684dd81c70b4be72afb40879e6535f375476ae2b919b5bcba",
+      "registeredStillHash": "80bc730f085fbc557b0a9ada7d532006b4be55237c4b403fbb3f017d8148cf7a",
       "hasPictureContent": true,
       "typographyStatus": "MANUAL_REVIEW_REQUIRED",
       "typographyEvidence": {
         "hasTextPixels": true,
-        "pixelCount": 6267,
+        "pixelCount": 2712,
         "bbox": [
-          837,
-          403,
-          1080,
-          467
+          907,
+          282,
+          1011,
+          344
         ],
         "pixelsBelowArc": 0,
-        "minClearancePx": 41.87,
+        "minClearancePx": 163.85,
         "clearancePass32px": true,
-        "contrastRatio": 1.27,
+        "contrastRatio": 1.83,
         "physicalClearancePx": null,
-        "titledFrameHash": "52e30880c7d16ecf0bd96074a84e123b0dbe1410cca9f3540f0ee4255f8fa085",
+        "titledFrameHash": "ab7a6595fc28cfeb4e76827090cac42459d8d09af294b8a78da0db263431e26b",
         "visualAssessment": "MANUAL_REVIEW_REQUIRED",
         "boundaries": {
           "in": {
             "hasTextPixels": true,
-            "pixelCount": 4611,
+            "pixelCount": 1879,
             "bbox": [
-              838,
-              403,
-              1079,
-              466
+              907,
+              282,
+              1010,
+              343
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 43.65,
+            "minClearancePx": 164.89,
             "clearancePass32px": true,
-            "contrastRatio": 1.39,
+            "contrastRatio": 1.69,
             "physicalClearancePx": null,
-            "titledFrameHash": "5187b8f0011e182213de2e518de486c03e0b1b330a557a9bc28e60c07fc3868d"
+            "titledFrameHash": "45c9fd05e0bfc6ba50762e4e6e1c5604ac40a95ccba62cdaf5efa01fc816055d"
           },
           "out": {
             "hasTextPixels": true,
-            "pixelCount": 6266,
+            "pixelCount": 2715,
             "bbox": [
-              837,
-              403,
-              1080,
-              467
+              907,
+              282,
+              1011,
+              344
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 41.87,
+            "minClearancePx": 163.85,
             "clearancePass32px": true,
-            "contrastRatio": 1.27,
+            "contrastRatio": 1.83,
             "physicalClearancePx": null,
-            "titledFrameHash": "9d00a6d385e36914b0f3c457ac8d01ff857d7118727f36aa4847c71718353dc6"
+            "titledFrameHash": "717ee87f792ebc38ed323b5dd72de28ad16eb046153c2ce32ad0a9f2a974a949"
           }
         }
       },
       "staticGeometryStatus": "MANUAL_REVIEW_REQUIRED",
       "physicalEdgeEvidence": {
         "in": {
+          "frame": 72,
+          "zoom": 1.001717206132879,
+          "frameHash": "e06c9d414683f2fe2ff1225dac5d8b11127c80408f9cf9ffc5fbc07bf3457f7f",
+          "measurement": null
+        },
+        "mid": {
+          "frame": 81,
+          "zoom": 1.002146507666099,
+          "frameHash": "756b2e78f92966cadb072c77aa37a3e0af04316fd158f5663758999500294659",
+          "measurement": null
+        },
+        "out": {
+          "frame": 89,
+          "zoom": 1.0025281090289608,
+          "frameHash": "7eafdd6dc3039c7de53a22ce8755ece648771c82872699049723731e82956f07",
+          "measurement": null
+        }
+      },
+      "shotQualification": "CANDIDATE",
+      "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
+      "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "shotId": "S32",
+      "editPosition": "N05",
+      "chapter": "山水化州",
+      "culturalTheme": "罗江",
+      "caption": "罗江",
+      "finalMediaType": "still",
+      "sourceMediaType": "still",
+      "originalAssetId": "PA_S32",
+      "sourcePath": "film/public/working_master_local/S32_photo_v6_hejiang_existing_peninsula.png",
+      "sourceHash": "c0f04525df097d39616555d26ff59b197ea81e031e55fd868030fb89de2b777b",
+      "renderInputPath": "film/public/working_master_local/S32_photo_v6_hejiang_existing_peninsula.png",
+      "renderInputHash": "c0f04525df097d39616555d26ff59b197ea81e031e55fd868030fb89de2b777b",
+      "selectedCompositionFrame": 99,
+      "originalAssetStatus": "PENDING_VERIFICATION",
+      "originalCulturalStatus": "PENDING_VERIFICATION",
+      "sourceFormat": "PNG",
+      "selectedSourceFrame": null,
+      "selectedStillPath": "film/public/working_master_local/S32_photo_v6_hejiang_existing_peninsula.png",
+      "registeredStillPath": "film/public/visual_master/registered/S32.png",
+      "actualImageDimensions": [
+        1672,
+        941
+      ],
+      "registeredDimensions": [
+        1920,
+        1080
+      ],
+      "registrationTransform": {
+        "scale": 1.1484141232794733,
+        "leftPx": 0.0,
+        "topPx": -0.25463794135248463,
+        "originalScale": 1.1484141232794733,
+        "sourcePivot": [
+          835.9353830119854,
+          442.2225638353309
+        ]
+      },
+      "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
+      "primaryHorizonDescription": "合江镇河流交汇处的实际有植被洲头，摄影视角为从洲内朝水拍摄的重构",
+      "edgeSearchRegion": null,
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "edgeSearchSourceSha256": null,
+      "futureMotionRequirement": "固定洲头和远山，待完成前景实体弧验收后仅使用自然水纹。",
+      "flowRequired": null,
+      "existingVideoReuseStatus": null,
+      "imageProductionMethod": "NATIVE_IMAGE_EDIT",
+      "actualImageGenerationTool": "ChatGPT Image (Codex built-in image_gen)",
+      "inscriptionOverrides": {
+        "ink": "dark",
+        "inscriptionLiftPx": 18
+      },
+      "triage": "C",
+      "historicalComparisonOnly": false,
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "sourceCandidatePath": "film/public/shots_candidates/S32_photo_v6_hejiang_existing_peninsula.png",
+      "referenceSources": [
+        "https://static.mm111.net/files/Resource/xplus/mmwb/20240613/mmwb092024-06-13C.pdf#page=1",
+        "https://www.mm111.net/2022/10/18/991268110.html"
+      ],
+      "reviewNote": "依据茂名日报合江镇罗江与凌江交汇的航拍，采用已有洲头和两岸低层村落作逆向重构，替换原无明确地理锚点的纯沙滩图。公开相片没有对应该逆向视点，局部岸坡、弧度与河道位置仍需补足核验。",
+      "selectedStillHash": "c0f04525df097d39616555d26ff59b197ea81e031e55fd868030fb89de2b777b",
+      "registeredStillHash": "4793080dc3d56d6f7c2cac7b81ee532fa56d681f5055de31c6d37da8d6212e8d",
+      "hasPictureContent": true,
+      "typographyStatus": "MANUAL_REVIEW_REQUIRED",
+      "typographyEvidence": {
+        "hasTextPixels": true,
+        "pixelCount": 2911,
+        "bbox": [
+          909,
+          385,
+          1007,
+          445
+        ],
+        "pixelsBelowArc": 0,
+        "minClearancePx": 62.74,
+        "clearancePass32px": true,
+        "contrastRatio": 1.56,
+        "physicalClearancePx": null,
+        "titledFrameHash": "9934be3216616b1ad46ece62ffd990e845f2a6e1c65dcd8ef7c2c794eb2ef560",
+        "visualAssessment": "MANUAL_REVIEW_REQUIRED",
+        "boundaries": {
+          "in": {
+            "hasTextPixels": true,
+            "pixelCount": 2045,
+            "bbox": [
+              910,
+              385,
+              1006,
+              443
+            ],
+            "pixelsBelowArc": 0,
+            "minClearancePx": 64.6,
+            "clearancePass32px": true,
+            "contrastRatio": 1.64,
+            "physicalClearancePx": null,
+            "titledFrameHash": "c9124e6a794f2ec29bc93bf5b8389b8ec2e71d5f5776444e57d8218dbff3bc20"
+          },
+          "out": {
+            "hasTextPixels": true,
+            "pixelCount": 2911,
+            "bbox": [
+              909,
+              385,
+              1007,
+              445
+            ],
+            "pixelsBelowArc": 0,
+            "minClearancePx": 62.74,
+            "clearancePass32px": true,
+            "contrastRatio": 1.56,
+            "physicalClearancePx": null,
+            "titledFrameHash": "b4b179f06e2f8b964e52508907136fb2ce1b5f40a5fdc6b293b5ba68180702a0"
+          }
+        }
+      },
+      "staticGeometryStatus": "MANUAL_REVIEW_REQUIRED",
+      "physicalEdgeEvidence": {
+        "in": {
+          "frame": 90,
+          "zoom": 1.0025758091993187,
+          "frameHash": "8197693a8a80445a7a96b5655f242593a96f5eaf70ac82c6965d7e3a92d9c48e",
+          "measurement": null
+        },
+        "mid": {
+          "frame": 99,
+          "zoom": 1.0030051107325384,
+          "frameHash": "6b12b22204f3aed75344de64a59658c01a2420da4e6f1353682223e9bba009c0",
+          "measurement": null
+        },
+        "out": {
+          "frame": 107,
+          "zoom": 1.0033867120954003,
+          "frameHash": "14bb5ac3877768faf898689bf1ce94e720a727c0752a89926951e68da1179998",
+          "measurement": null
+        }
+      },
+      "shotQualification": "CANDIDATE",
+      "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
+      "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "shotId": "S08",
+      "editPosition": "N06",
+      "chapter": "山水化州",
+      "culturalTheme": "化州东方红村·绿美乡村",
+      "caption": "东方红村",
+      "finalMediaType": "video",
+      "sourceMediaType": "still",
+      "originalAssetId": "PA_S08_MOTION",
+      "sourcePath": "film/public/working_master_local/S08_photo_v6_village_stone_table.png",
+      "sourceHash": "d5d82d1182312ecb0add48f6f770349fb57d4b1f26329ea8c08df25780be527d",
+      "renderInputPath": "film/public/working_master_local/S08_photo_v6_village_stone_table.png",
+      "renderInputHash": "d5d82d1182312ecb0add48f6f770349fb57d4b1f26329ea8c08df25780be527d",
+      "selectedCompositionFrame": 117,
+      "originalAssetStatus": "PENDING_VERIFICATION",
+      "originalCulturalStatus": "PENDING_VERIFICATION",
+      "sourceFormat": "PNG",
+      "selectedSourceFrame": null,
+      "selectedStillPath": "film/public/working_master_local/S08_photo_v6_village_stone_table.png",
+      "registeredStillPath": "film/public/visual_master/registered/S08.png",
+      "actualImageDimensions": [
+        1672,
+        941
+      ],
+      "registeredDimensions": [
+        1920,
+        1080
+      ],
+      "registrationTransform": {
+        "scale": 1.26,
+        "leftPx": -104.0,
+        "topPx": -86.5800000000001,
+        "originalScale": 1.26,
+        "sourcePivot": [
+          844.4444444444445,
+          471.5714285714286
+        ]
+      },
+      "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": null,
+      "primaryHorizonDescription": "东方红村现场圆石桌的远侧上沿",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            -104,
+            622.8
+          ],
+          [
+            71.14000000000001,
+            585
+          ],
+          [
+            246.28000000000003,
+            562.3199999999999
+          ],
+          [
+            421.41999999999996,
+            544.68
+          ],
+          [
+            597.82,
+            529.56
+          ],
+          [
+            772.96,
+            524.52
+          ],
+          [
+            948.0999999999999,
+            520.74
+          ],
+          [
+            1123.24,
+            523.26
+          ],
+          [
+            1299.64,
+            530.8199999999999
+          ],
+          [
+            1474.78,
+            535.86
+          ],
+          [
+            1649.92,
+            553.5
+          ],
+          [
+            1825.06,
+            577.4399999999999
+          ],
+          [
+            2001.46,
+            612.7199999999999
+          ]
+        ],
+        "halfBandPx": 18,
+        "luminanceSign": 0,
+        "occlusionRegions": []
+      },
+      "edgeRegionAssessment": "PASS",
+      "edgeSearchSourceSha256": "d5d82d1182312ecb0add48f6f770349fb57d4b1f26329ea8c08df25780be527d",
+      "futureMotionRequirement": "村民在树下交流，保留原有圆形石桌及村居尺度。",
+      "flowRequired": null,
+      "existingVideoReuseStatus": "CHECK_REUSE",
+      "imageProductionMethod": "NATIVE_IMAGE_EDIT",
+      "actualImageGenerationTool": "ChatGPT Image (Codex built-in image_gen)",
+      "inscriptionOverrides": {
+        "ink": "light",
+        "inscriptionLiftPx": 18
+      },
+      "triage": "B",
+      "historicalComparisonOnly": false,
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "sourceCandidatePath": "film/public/shots_candidates/S08_photo_v6_village_stone_table.png",
+      "referenceSources": [
+        "https://www.mm111.net/2024/08/30/991438619.html",
+        "https://www.wenming.cn/wmzthc/20240812/41facda91bf944a1a85189760d754eb3/c.html"
+      ],
+      "reviewNote": "依据茂名日报拍到的东方红村树下石桌、粉墙与村民聊天重作。从前景桌沿看村居，轮廓尚未达到共享弧门限。",
+      "selectedStillHash": "d5d82d1182312ecb0add48f6f770349fb57d4b1f26329ea8c08df25780be527d",
+      "registeredStillHash": "bc199491f426eea47a1bc972f07b9038dbbb159abddee725f3becc4f719f110c",
+      "hasPictureContent": true,
+      "typographyStatus": "MANUAL_REVIEW_REQUIRED",
+      "typographyEvidence": {
+        "hasTextPixels": true,
+        "pixelCount": 9750,
+        "bbox": [
+          834,
+          382,
+          1080,
+          451
+        ],
+        "pixelsBelowArc": 0,
+        "minClearancePx": 57.64,
+        "clearancePass32px": true,
+        "contrastRatio": 1.0,
+        "physicalClearancePx": 59.0,
+        "titledFrameHash": "7ddbfd017913511d2d79575ef264553938d5bbed21da2783ff3c2fe670e86e22",
+        "visualAssessment": "MANUAL_REVIEW_REQUIRED",
+        "boundaries": {
+          "in": {
+            "hasTextPixels": true,
+            "pixelCount": 8183,
+            "bbox": [
+              836,
+              383,
+              1079,
+              449
+            ],
+            "pixelsBelowArc": 0,
+            "minClearancePx": 58.71,
+            "clearancePass32px": true,
+            "contrastRatio": 1.07,
+            "physicalClearancePx": 61.0,
+            "titledFrameHash": "7497c2da0f0919490ba1be66ad5f126890c90e5c85635aa8e24e95cd5119e704"
+          },
+          "out": {
+            "hasTextPixels": true,
+            "pixelCount": 9754,
+            "bbox": [
+              834,
+              382,
+              1080,
+              451
+            ],
+            "pixelsBelowArc": 0,
+            "minClearancePx": 57.64,
+            "clearancePass32px": true,
+            "contrastRatio": 1.0,
+            "physicalClearancePx": 59.0,
+            "titledFrameHash": "5fddbefd19503b8a06eec9ea60f97b8dbfe010bcff70f50a01bd1e7405264249"
+          }
+        }
+      },
+      "staticGeometryStatus": "FAIL",
+      "physicalEdgeEvidence": {
+        "in": {
           "frame": 108,
           "zoom": 1.0034344122657581,
-          "frameHash": "3545794353b55c4b1dc4d12a9b9ac2611d16e52933813b8e28e0f26ae090bec6",
-          "measurement": null
+          "frameHash": "dfcb5ada98f68ff3150ecaf274a4f1b9cc3d3c66d34cb1c62a3222cd5a010bee",
+          "measurement": {
+            "fit": {
+              "apexX": 990.0805724848955,
+              "apexY": 519.3299718750109,
+              "curvature": 8.933275820298419e-05,
+              "sagitta": 82.32906995987024
+            },
+            "coverage": 0.9459459459459459,
+            "targetMAE": 14.727846869063946,
+            "maximumResidual": 38.65282029690195
+          }
         },
         "mid": {
           "frame": 117,
           "zoom": 1.0038637137989779,
-          "frameHash": "0b4fff159501e9850e4514fa6e069adcdb8d4fcd3608d48dc99e613a99628419",
-          "measurement": null
+          "frameHash": "ba4caaaa7881eec370bf0512c71b4ba1424187087317689760002207bc02c407",
+          "measurement": {
+            "fit": {
+              "apexX": 990.0805724848955,
+              "apexY": 519.3299718750109,
+              "curvature": 8.933275820298419e-05,
+              "sagitta": 82.32906995987024
+            },
+            "coverage": 0.9459459459459459,
+            "targetMAE": 14.657756325281058,
+            "maximumResidual": 38.600624503621475
+          }
         },
         "out": {
           "frame": 125,
           "zoom": 1.0042453151618398,
-          "frameHash": "f7981194612d0d6a458f4a4210cf82cae8f464924e35c8bcede08da0686e5882",
-          "measurement": null
+          "frameHash": "8ed53d94665ad7609fd75675b845e2f51663d5a0dd59f49b2488caa0868d40e2",
+          "measurement": {
+            "fit": {
+              "apexX": 990.7007412500434,
+              "apexY": 519.3506184680143,
+              "curvature": 8.9116770722977e-05,
+              "sagitta": 82.1300158982956
+            },
+            "coverage": 0.9459459459459459,
+            "targetMAE": 14.703399420905745,
+            "maximumResidual": 38.554265706744104
+          }
         }
       },
       "shotQualification": "CANDIDATE",
@@ -1085,6 +1165,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "近景果园坡肩",
       "edgeSearchRegion": null,
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
@@ -1192,16 +1273,16 @@
       "finalMediaType": "still",
       "sourceMediaType": "still",
       "originalAssetId": "P01_V2_ENV",
-      "sourcePath": "film/public/working_master_local/S05_photo_v4_picking_pomelo.png",
-      "sourceHash": "7f040c0b3459c3ddf03a67beab979d68989168ad0c721391b00c13366622cd67",
-      "renderInputPath": "film/public/working_master_local/S05_photo_v4_picking_pomelo.png",
-      "renderInputHash": "7f040c0b3459c3ddf03a67beab979d68989168ad0c721391b00c13366622cd67",
+      "sourcePath": "film/public/working_master/S05_photo_v5_picker_bamboo_basket.png",
+      "sourceHash": "363656ab1c15f44d6c6a7557a33e5e57b20e1dce5181af9ff05a678c01784ea3",
+      "renderInputPath": "film/public/working_master/S05_photo_v5_picker_bamboo_basket.png",
+      "renderInputHash": "363656ab1c15f44d6c6a7557a33e5e57b20e1dce5181af9ff05a678c01784ea3",
       "selectedCompositionFrame": 153,
       "originalAssetStatus": "PENDING_VERIFICATION",
       "originalCulturalStatus": "PASS",
       "sourceFormat": "PNG",
       "selectedSourceFrame": null,
-      "selectedStillPath": "film/public/working_master_local/S05_photo_v4_picking_pomelo.png",
+      "selectedStillPath": "film/public/working_master/S05_photo_v5_picker_bamboo_basket.png",
       "registeredStillPath": "film/public/visual_master/registered/S05.png",
       "actualImageDimensions": [
         1672,
@@ -1212,116 +1293,214 @@
         1080
       ],
       "registrationTransform": {
-        "scale": 1.1484141232794733,
-        "leftPx": 0.0,
-        "topPx": -0.25463794135248463,
-        "originalScale": 1.1484141232794733,
+        "scale": 1.266,
+        "leftPx": -12.79999999999984,
+        "topPx": -71.69,
+        "originalScale": 1.266,
         "sourcePivot": [
-          835.9353830119854,
-          442.2225638353309
+          768.4044233807266,
+          457.57503949447073
         ]
       },
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "primaryHorizonDescription": "近侧果园地表轮廓",
-      "edgeSearchRegion": null,
-      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "edgeSearchSourceSha256": null,
+      "compositionStatus": "PASS",
+      "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": null,
+      "primaryHorizonDescription": "平定化橘红果园近景真实采摘箩筐远侧上沿",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            -12.79999999999984,
+            630.9399999999999
+          ],
+          [
+            163.17400000000015,
+            589.1619999999999
+          ],
+          [
+            339.14800000000014,
+            565.108
+          ],
+          [
+            515.1220000000002,
+            541.054
+          ],
+          [
+            692.3620000000002,
+            528.394
+          ],
+          [
+            868.3360000000001,
+            523.3299999999999
+          ],
+          [
+            1044.31,
+            517.0
+          ],
+          [
+            1220.284,
+            523.3299999999999
+          ],
+          [
+            1397.5240000000003,
+            541.054
+          ],
+          [
+            1573.498,
+            556.246
+          ],
+          [
+            1749.4720000000002,
+            591.694
+          ],
+          [
+            1925.4460000000004,
+            639.8019999999999
+          ],
+          [
+            2102.686,
+            682.846
+          ]
+        ],
+        "halfBandPx": 12,
+        "luminanceSign": 1,
+        "occlusionRegions": [
+          [
+            1538,
+            1582
+          ]
+        ]
+      },
+      "edgeRegionAssessment": "PASS",
+      "edgeSearchSourceSha256": "363656ab1c15f44d6c6a7557a33e5e57b20e1dce5181af9ff05a678c01784ea3",
       "futureMotionRequirement": null,
       "flowRequired": null,
       "existingVideoReuseStatus": null,
       "imageProductionMethod": "NATIVE_IMAGE_EDIT",
       "actualImageGenerationTool": "ChatGPT Image (Codex built-in image_gen)",
-      "inscriptionOverrides": {},
+      "inscriptionOverrides": {
+        "ink": "dark",
+        "inscriptionLiftPx": 14,
+        "inscriptionEn": "POMELO HARVEST"
+      },
       "triage": "A",
       "historicalComparisonOnly": false,
       "workingAssetState": "WORKING_MASTER_SELECTED",
-      "sourceCandidatePath": "film/public/shots_candidates/S05_photo_v4_picking_pomelo.png",
+      "sourceCandidatePath": "film/public/shots_candidates/S05_photo_v5_picker_bamboo_basket.png",
       "referenceSources": [
         "https://cctm.gzucm.edu.cn/info/1080/18281.htm",
         "https://www.sohu.com/a/778776526_100116740"
       ],
-      "reviewNote": "增加平定果农剪取和果实形态。枝条与远处行垄交叠，未辨认出连续同一实体边。",
-      "selectedStillHash": "7f040c0b3459c3ddf03a67beab979d68989168ad0c721391b00c13366622cd67",
-      "registeredStillHash": "7ae4d962ebf6d85174accc6ff9928b9132d06682f9b15c9dfb2b5b699a5a5593",
+      "reviewNote": "保留果面绒毛、竹箩与采摘动作。等比取景让果农位于中景右侧，铭文跨过树叶背景，英文缩至两个词。",
+      "selectedStillHash": "363656ab1c15f44d6c6a7557a33e5e57b20e1dce5181af9ff05a678c01784ea3",
+      "registeredStillHash": "3c70cf9a444206537dfea218914c6dd1df4519d5d5740e7effd79134617ad3d8",
       "hasPictureContent": true,
-      "typographyStatus": "MANUAL_REVIEW_REQUIRED",
+      "typographyStatus": "PASS",
       "typographyEvidence": {
         "hasTextPixels": true,
-        "pixelCount": 11113,
+        "pixelCount": 9630,
         "bbox": [
-          821,
-          399,
-          1092,
-          470
+          860,
+          386,
+          1057,
+          452
         ],
         "pixelsBelowArc": 0,
-        "minClearancePx": 39.49,
+        "minClearancePx": 55.72,
         "clearancePass32px": true,
-        "contrastRatio": 1.1,
-        "physicalClearancePx": null,
-        "titledFrameHash": "74b98663ecf449a92c1cdc9f64b3fba37e882697587897b4943507d1d534e932",
-        "visualAssessment": "MANUAL_REVIEW_REQUIRED",
+        "contrastRatio": 1.16,
+        "physicalClearancePx": 64.72916666666663,
+        "titledFrameHash": "771af3300e8257c56ad36e36759e3cab822a248d36d9fc05d7422bec3de25bc1",
+        "visualAssessment": "PASS",
         "boundaries": {
           "in": {
             "hasTextPixels": true,
-            "pixelCount": 9094,
+            "pixelCount": 8199,
             "bbox": [
-              823,
-              400,
-              1090,
-              469
+              861,
+              387,
+              1055,
+              451
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 40.61,
+            "minClearancePx": 57.08,
             "clearancePass32px": true,
-            "contrastRatio": 1.16,
-            "physicalClearancePx": null,
-            "titledFrameHash": "3559ce43a3c0b2aa927f9434dd0e779798960880217f788decf326b64e365068"
+            "contrastRatio": 1.1,
+            "physicalClearancePx": 66.0,
+            "titledFrameHash": "235fe1bc25a191563794dda620b9bc75b90d7c5859e488dca7c3c3ff6f2a22ec"
           },
           "out": {
             "hasTextPixels": true,
-            "pixelCount": 11113,
+            "pixelCount": 9630,
             "bbox": [
-              821,
-              399,
-              1092,
-              470
+              860,
+              386,
+              1057,
+              452
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 39.49,
+            "minClearancePx": 55.72,
             "clearancePass32px": true,
-            "contrastRatio": 1.1,
-            "physicalClearancePx": null,
-            "titledFrameHash": "c748722b20a14919d5fbb0077bfa5a61f39aafb022aa8b38d04d6372eddc1087"
+            "contrastRatio": 1.16,
+            "physicalClearancePx": 64.72916666666663,
+            "titledFrameHash": "feb4cd848c42468918b82450e0d8abbdbacf045b208be5ebfe7419bf944422eb"
           }
         }
       },
-      "staticGeometryStatus": "MANUAL_REVIEW_REQUIRED",
+      "staticGeometryStatus": "PASS",
       "physicalEdgeEvidence": {
         "in": {
           "frame": 144,
           "zoom": 1.005151618398637,
-          "frameHash": "7da024e5a3e6b51ad9a809e66b3a8cd6a7796dd4ee880f4f6b882ac956196a0c",
-          "measurement": null
+          "frameHash": "ca3f1072ec6ccbc59173f6087cd879524b054ea497e563dd4b8e077694bf818e",
+          "measurement": {
+            "fit": {
+              "apexX": 952.6237939424797,
+              "apexY": 519.5996618611996,
+              "curvature": 0.00011410529789317141,
+              "sagitta": 105.15944253834678
+            },
+            "coverage": 0.9459459459459459,
+            "targetMAE": 9.335956271028214,
+            "maximumResidual": 22.444304638455378
+          }
         },
         "mid": {
           "frame": 153,
           "zoom": 1.0055809199318568,
-          "frameHash": "7fad5452f8e82dbfe08b01607e7cdf75ef787c924eed4e4b7fc13f031dcf9d32",
-          "measurement": null
+          "frameHash": "64f75d7bdbdca308f6c73b6b2db26f1cac43d6d38fca097313c27103e1c18a1f",
+          "measurement": {
+            "fit": {
+              "apexX": 952.5395945513415,
+              "apexY": 519.3536157299194,
+              "curvature": 0.00011468910307632594,
+              "sagitta": 105.69747739514199
+            },
+            "coverage": 0.918918918918919,
+            "targetMAE": 9.332126446930305,
+            "maximumResidual": 22.392286997946712
+          }
         },
         "out": {
           "frame": 161,
           "zoom": 1.005962521294719,
-          "frameHash": "94ab4ab79f1ef693be7518b34d64840c97b73ab5d08f9b76742f27276a1a81bb",
-          "measurement": null
+          "frameHash": "9037ce84bde2057332cb194d8a94e47e2669bf88debf2d46173a5c87d0ceac81",
+          "measurement": {
+            "fit": {
+              "apexX": 951.2394245555791,
+              "apexY": 519.4348386683399,
+              "curvature": 0.00011398492281039047,
+              "sagitta": 105.04850486205585
+            },
+            "coverage": 0.9459459459459459,
+            "targetMAE": 9.202235877585577,
+            "maximumResidual": 22.346086367485213
+          }
         }
       },
-      "shotQualification": "CANDIDATE",
+      "shotQualification": "SHOT_QUALIFIED",
       "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
-      "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
+      "nextCutStatus": "PASS"
     },
     {
       "shotId": "S09",
@@ -1332,16 +1511,16 @@
       "finalMediaType": "video",
       "sourceMediaType": "still",
       "originalAssetId": "PA_S09_MOTION",
-      "sourcePath": "film/public/working_master_local/S09_photo_v4_peel_work.png",
-      "sourceHash": "e8c33a73cf51c06f98ea892ebbc45d00a237f8890069070ab98224963c7152a4",
-      "renderInputPath": "film/public/working_master_local/S09_photo_v4_peel_work.png",
-      "renderInputHash": "e8c33a73cf51c06f98ea892ebbc45d00a237f8890069070ab98224963c7152a4",
+      "sourcePath": "film/public/working_master/S09_photo_v7_tray_local_edit.png",
+      "sourceHash": "52a5afd0471e685cd4bba0a040f6a4b18305d29cf15c4136fa649bbd23b34ddf",
+      "renderInputPath": "film/public/working_master/S09_photo_v7_tray_local_edit.png",
+      "renderInputHash": "52a5afd0471e685cd4bba0a040f6a4b18305d29cf15c4136fa649bbd23b34ddf",
       "selectedCompositionFrame": 171,
       "originalAssetStatus": "PENDING_VERIFICATION",
       "originalCulturalStatus": "PENDING_VERIFICATION",
       "sourceFormat": "PNG",
       "selectedSourceFrame": null,
-      "selectedStillPath": "film/public/working_master_local/S09_photo_v4_peel_work.png",
+      "selectedStillPath": "film/public/working_master/S09_photo_v7_tray_local_edit.png",
       "registeredStillPath": "film/public/visual_master/registered/S09.png",
       "actualImageDimensions": [
         1672,
@@ -1352,186 +1531,208 @@
         1080
       ],
       "registrationTransform": {
-        "scale": 1.2774792719341856,
-        "leftPx": -123.83188254167021,
-        "topPx": 5.684341886080802e-14,
-        "originalScale": 1.2774792719341856,
+        "scale": 1.27,
+        "leftPx": -111.88000000000011,
+        "topPx": -0.9700000000000841,
+        "originalScale": 1.27,
         "sourcePivot": [
-          848.4144567768049,
-          397.3449989771348
+          844.0000000000001,
+          400.4488188976378
         ]
       },
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "primaryHorizonDescription": "竹筛外沿",
+      "compositionStatus": "PASS",
+      "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": null,
+      "primaryHorizonDescription": "手工炮制竹筛的真实远侧上缘",
       "edgeSearchRegion": {
         "centerline": [
           [
-            -123.83188254167021,
-            664.2892214057765
+            -111.88000000000011,
+            670.86
           ],
           [
-            143.0016003835828,
-            594.0278614493964
+            64.64999999999989,
+            620.06
           ],
           [
-            409.8350833088358,
-            546.7611283878315
+            241.1799999999999,
+            575.61
           ],
           [
-            676.6685662340889,
-            517.3791051333452
+            417.7099999999999,
+            548.9399999999999
           ],
           [
-            943.5020491593418,
-            509.7142295017401
+            595.5099999999999,
+            533.6999999999999
           ],
           [
-            1210.335532084595,
-            519.9340636772135
+            772.0399999999998,
+            524.81
           ],
           [
-            1477.169015009848,
-            549.3160869316998
+            948.5699999999999,
+            521
           ],
           [
-            1744.002497935101,
-            587.6404650897254
+            1125.1,
+            519.73
           ],
           [
-            2010.8359808603539,
-            657.9018250461056
+            1302.8999999999999,
+            534.97
+          ],
+          [
+            1479.4299999999998,
+            554.02
+          ],
+          [
+            1655.9599999999998,
+            580.6899999999999
+          ],
+          [
+            1832.49,
+            618.79
+          ],
+          [
+            2010.29,
+            669.59
           ]
         ],
-        "halfBandPx": 26,
-        "luminanceSign": 0,
+        "halfBandPx": 15,
+        "luminanceSign": 1,
         "occlusionRegions": []
       },
       "edgeRegionAssessment": "PASS",
-      "edgeSearchSourceSha256": "e8c33a73cf51c06f98ea892ebbc45d00a237f8890069070ab98224963c7152a4",
+      "edgeSearchSourceSha256": "52a5afd0471e685cd4bba0a040f6a4b18305d29cf15c4136fa649bbd23b34ddf",
       "futureMotionRequirement": "橘红炭焙烟轻拂，竹筛轮廓不动。",
       "flowRequired": null,
       "existingVideoReuseStatus": "CHECK_REUSE",
       "imageProductionMethod": "NATIVE_IMAGE_EDIT",
       "actualImageGenerationTool": "ChatGPT Image (Codex built-in image_gen)",
-      "inscriptionOverrides": {},
+      "inscriptionOverrides": {
+        "ink": "light",
+        "inscriptionLiftPx": 9
+      },
       "triage": "B",
       "historicalComparisonOnly": false,
       "workingAssetState": "WORKING_MASTER_SELECTED",
-      "sourceCandidatePath": "film/public/shots_candidates/S09_photo_v4_peel_work.png",
+      "sourceCandidatePath": "film/public/shots_candidates/S09_photo_v7_tray_local_edit.png",
       "referenceSources": [
-        "https://epaper.nfnews.com/nfdaily/html/202601/27/content_10161570.html"
+        "https://epaper.nfnews.com/nfdaily/html/202601/27/content_10161570.html",
+        "https://ysln.ycwb.com/content/2026-04/29/content_54092053.html",
+        "https://www.hzhjh.com.cn/sys-nd/575.html"
       ],
-      "reviewNote": "有真实炮制动作潜力；果皮瓣数和成熟阶段仍需核对，竹沿偏高。",
-      "selectedStillHash": "e8c33a73cf51c06f98ea892ebbc45d00a237f8890069070ab98224963c7152a4",
-      "registeredStillHash": "2d414893dc1ce68c30f6e876bc92ad766d244483f86529d2cc573101cc13af03",
+      "reviewNote": "保留当地晒制前开皮和去瓤手作。手部、厚白瓤、软绒青皮和浅竹筛与平定大岭村公开资料相符。已见五爪及七爪做法的可信来源，画面不指定刀数。",
+      "selectedStillHash": "52a5afd0471e685cd4bba0a040f6a4b18305d29cf15c4136fa649bbd23b34ddf",
+      "registeredStillHash": "2637b467ecba072f2d673342432e49ba529ab905f96ad32e6cf1e37f868c4192",
       "hasPictureContent": true,
-      "typographyStatus": "MANUAL_REVIEW_REQUIRED",
+      "typographyStatus": "PASS",
       "typographyEvidence": {
         "hasTextPixels": true,
-        "pixelCount": 8806,
+        "pixelCount": 7668,
         "bbox": [
           793,
-          403,
+          394,
           1124,
-          465
+          454
         ],
         "pixelsBelowArc": 0,
-        "minClearancePx": 46.33,
+        "minClearancePx": 56.6,
         "clearancePass32px": true,
-        "contrastRatio": 5.06,
-        "physicalClearancePx": 46.145833333333314,
-        "titledFrameHash": "c2827e4e62ba2807e8449f2de94624dccd2c853c956c84a380501f3d926ee5e5",
-        "visualAssessment": "MANUAL_REVIEW_REQUIRED",
+        "contrastRatio": 5.55,
+        "physicalClearancePx": 66.08333333333337,
+        "titledFrameHash": "d8bd78591a319842f97fce53aabd31f0794ff4e352008248b6912cf90bfdb159",
+        "visualAssessment": "PASS",
         "boundaries": {
           "in": {
             "hasTextPixels": true,
-            "pixelCount": 6811,
+            "pixelCount": 6139,
             "bbox": [
               793,
-              403,
+              394,
               1124,
-              463
+              454
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 47.71,
+            "minClearancePx": 56.71,
             "clearancePass32px": true,
-            "contrastRatio": 3.68,
-            "physicalClearancePx": 47.041666666666686,
-            "titledFrameHash": "ed9c9cc438c39b92ecf9978178b283e64d6ed9308f093e2b5b6f8df52f35a398"
+            "contrastRatio": 4.0,
+            "physicalClearancePx": 66.08333333333337,
+            "titledFrameHash": "6cf1c58816d705ead73c616dbbc05d8e6e12339f9c24fd47446042d4016cc5e0"
           },
           "out": {
             "hasTextPixels": true,
-            "pixelCount": 8805,
+            "pixelCount": 7667,
             "bbox": [
               793,
-              403,
+              394,
               1124,
-              465
+              454
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 46.33,
+            "minClearancePx": 56.6,
             "clearancePass32px": true,
-            "contrastRatio": 5.06,
-            "physicalClearancePx": 46.145833333333314,
-            "titledFrameHash": "7b227bdd669508e38b0e864e2fbe47572d20ceb15f85ee70728a3d82d5831e86"
+            "contrastRatio": 5.55,
+            "physicalClearancePx": 66.08333333333337,
+            "titledFrameHash": "05a1ef844076635bab9164a3528d1a0a460ba87422cf08163c2a9d378dbf2cfb"
           }
         }
       },
-      "staticGeometryStatus": "FAIL",
+      "staticGeometryStatus": "PASS",
       "physicalEdgeEvidence": {
         "in": {
           "frame": 162,
           "zoom": 1.0060102214650766,
-          "frameHash": "ed7f6e0cf03d2e5fb5bbe3f8555f598797f6ebde2a67afcc7cecbb96850c7feb",
+          "frameHash": "c8c14173620dee34dee8f2224d516a87e2c8cf412b782861b55ec4c28bfc6ad6",
           "measurement": {
             "fit": {
-              "apexX": 958.4585067701524,
-              "apexY": 508.50445342516184,
-              "curvature": 0.00010878984723705611,
-              "sagitta": 100.26072321367091
+              "apexX": 949.4169836114352,
+              "apexY": 517.5216602586823,
+              "curvature": 0.00012048012967130665,
+              "sagitta": 111.03448750507621
             },
-            "coverage": 0.918918918918919,
-            "targetMAE": 12.413540584218941,
-            "maximumResidual": 40.34031375311588
+            "coverage": 1.0,
+            "targetMAE": 8.396075559682377,
+            "maximumResidual": 21.34031375311588
           }
         },
         "mid": {
           "frame": 171,
           "zoom": 1.0064395229982965,
-          "frameHash": "dcaf4481567afdda4d1fbf48c8d073806358efabfce1dc651db156a6f4aa06c9",
+          "frameHash": "7b30f35e2bda2e72244e97e24d900bbbb1a34bbc795579ec61f0bbacf043d355",
           "measurement": {
             "fit": {
-              "apexX": 958.4585067701524,
-              "apexY": 508.50445342516184,
-              "curvature": 0.00010878984723705611,
-              "sagitta": 100.26072321367091
+              "apexX": 949.4169836114352,
+              "apexY": 517.5216602586823,
+              "curvature": 0.00012048012967130665,
+              "sagitta": 111.03448750507621
             },
-            "coverage": 0.9459459459459459,
-            "targetMAE": 12.645153574209386,
-            "maximumResidual": 40.28838484715118
+            "coverage": 1.0,
+            "targetMAE": 8.382907068346672,
+            "maximumResidual": 21.28838484715118
           }
         },
         "out": {
           "frame": 179,
           "zoom": 1.0068211243611584,
-          "frameHash": "ff30902ac45e874acc269a222f491fae7649b2ae71f625a882e3961bed32eb99",
+          "frameHash": "3d179d7d6b872f7f5b635ee94b87140e836977b4576f8fb9728ec6b73463a2ec",
           "measurement": {
             "fit": {
-              "apexX": 959.1066667179177,
-              "apexY": 508.43443047516007,
-              "curvature": 0.00010916462559432543,
-              "sagitta": 100.60611894773032
+              "apexX": 949.6588287796897,
+              "apexY": 517.4915973496264,
+              "curvature": 0.00012048311680664647,
+              "sagitta": 111.0372404490054
             },
-            "coverage": 0.9459459459459459,
-            "targetMAE": 12.630426306034174,
-            "maximumResidual": 40.24226299652787
+            "coverage": 1.0,
+            "targetMAE": 8.371211170290712,
+            "maximumResidual": 21.24226299652787
           }
         }
       },
-      "shotQualification": "CANDIDATE",
-      "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
+      "shotQualification": "SHOT_QUALIFIED",
+      "previousCutStatus": "PASS",
       "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
     },
     {
@@ -1575,6 +1776,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "标本玻璃罐外沿",
       "edgeSearchRegion": {
         "centerline": [
@@ -1778,6 +1980,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "PASS",
       "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "青瓷远侧外沿",
       "edgeSearchRegion": {
         "centerline": [
@@ -2015,6 +2218,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "PASS",
       "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "钢锅远侧上唇",
       "edgeSearchRegion": {
         "centerline": [
@@ -2226,6 +2430,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "PASS",
       "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "白瓷盘远侧实体上唇",
       "edgeSearchRegion": {
         "centerline": [
@@ -2476,6 +2681,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "PASS",
       "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "红系扎带的圆形竹笪远侧实体边",
       "edgeSearchRegion": {
         "centerline": [
@@ -2708,6 +2914,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "PASS",
       "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "竹制簸箕远沿",
       "edgeSearchRegion": {
         "centerline": [
@@ -2903,6 +3110,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "PASS",
       "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "竹编托盘远侧实体竹缘",
       "edgeSearchRegion": {
         "centerline": [
@@ -3133,6 +3341,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "PASS",
       "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "木质圆托盘远侧上沿",
       "edgeSearchRegion": {
         "centerline": [
@@ -3378,6 +3587,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "PASS",
       "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "糖水碗远侧外唇",
       "edgeSearchRegion": {
         "centerline": [
@@ -3591,6 +3801,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "草坡草缘",
       "edgeSearchRegion": {
         "centerline": [
@@ -3799,6 +4010,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "演练区地面实际远缘",
       "edgeSearchRegion": null,
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
@@ -3906,226 +4118,17 @@
       "finalMediaType": "still",
       "sourceMediaType": "still",
       "originalAssetId": "PA_S25",
-      "sourcePath": "film/public/working_master_local/S25_photo_v4_helou_dance.png",
-      "sourceHash": "8ea1acbda56fd3db89e4a9db87f67fa9399526c8580543750e8f541032cd5bd1",
-      "renderInputPath": "film/public/working_master_local/S25_photo_v4_helou_dance.png",
-      "renderInputHash": "8ea1acbda56fd3db89e4a9db87f67fa9399526c8580543750e8f541032cd5bd1",
+      "sourcePath": "film/public/working_master_local/S25_photo_v6_documented_harvest_prop.png",
+      "sourceHash": "f63886a49757dddf791ce9493b8cb981360aa535e8678f4f68ce29fa1cc4e9fd",
+      "renderInputPath": "film/public/working_master_local/S25_photo_v6_documented_harvest_prop.png",
+      "renderInputHash": "f63886a49757dddf791ce9493b8cb981360aa535e8678f4f68ce29fa1cc4e9fd",
       "selectedCompositionFrame": 405,
       "originalAssetStatus": "PENDING_VERIFICATION",
       "originalCulturalStatus": "PENDING_VERIFICATION",
       "sourceFormat": "PNG",
       "selectedSourceFrame": null,
-      "selectedStillPath": "film/public/working_master_local/S25_photo_v4_helou_dance.png",
+      "selectedStillPath": "film/public/working_master_local/S25_photo_v6_documented_harvest_prop.png",
       "registeredStillPath": "film/public/visual_master/registered/S25.png",
-      "actualImageDimensions": [
-        1672,
-        941
-      ],
-      "registeredDimensions": [
-        1920,
-        1080
-      ],
-      "registrationTransform": {
-        "scale": 1.1490125673249552,
-        "leftPx": 0.0,
-        "topPx": -0.019022849086411497,
-        "originalScale": 1.1490125673249552,
-        "sourcePivot": [
-          835.5,
-          441.78718082334547
-        ]
-      },
-      "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "primaryHorizonDescription": "石地与背景交线",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0.0,
-            596.3184995925653
-          ],
-          [
-            240.0,
-            574.4872608133912
-          ],
-          [
-            480.0,
-            558.4010848708417
-          ],
-          [
-            720.0,
-            549.2089843322422
-          ],
-          [
-            960.0,
-            540.0168837936426
-          ],
-          [
-            1200.0,
-            548.0599717649172
-          ],
-          [
-            1440.0,
-            551.507009466892
-          ],
-          [
-            1680.0,
-            575.6362733807161
-          ],
-          [
-            1920.0,
-            608.9576378331399
-          ]
-        ],
-        "halfBandPx": 26,
-        "luminanceSign": 0,
-        "occlusionRegions": [
-          [
-            140,
-            245
-          ],
-          [
-            1340,
-            1430
-          ],
-          [
-            1650,
-            1760
-          ]
-        ]
-      },
-      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "edgeSearchSourceSha256": "8ea1acbda56fd3db89e4a9db87f67fa9399526c8580543750e8f541032cd5bd1",
-      "futureMotionRequirement": null,
-      "flowRequired": null,
-      "existingVideoReuseStatus": null,
-      "imageProductionMethod": "NATIVE_IMAGE_EDIT",
-      "actualImageGenerationTool": "ChatGPT Image (Codex built-in image_gen)",
-      "inscriptionOverrides": {},
-      "triage": "D",
-      "historicalComparisonOnly": false,
-      "workingAssetState": "WORKING_MASTER_SELECTED",
-      "sourceCandidatePath": "film/public/shots_candidates/S25_photo_v4_helou_dance.png",
-      "referenceSources": [
-        "https://epaper.nfnews.com/nfdaily/html/202601/27/content_10161570.html"
-      ],
-      "reviewNote": "三人全身可见，步姿和舞台形态待核；平坦广场边与近处草坡易混。",
-      "selectedStillHash": "8ea1acbda56fd3db89e4a9db87f67fa9399526c8580543750e8f541032cd5bd1",
-      "registeredStillHash": "a793fbb7e711e4a6500ed6899fba0169b909e20e352c405989aff234a0ecd64d",
-      "hasPictureContent": true,
-      "typographyStatus": "MANUAL_REVIEW_REQUIRED",
-      "typographyEvidence": {
-        "hasTextPixels": true,
-        "pixelCount": 6898,
-        "bbox": [
-          890,
-          399,
-          1028,
-          467
-        ],
-        "pixelsBelowArc": 0,
-        "minClearancePx": 40.62,
-        "clearancePass32px": true,
-        "contrastRatio": 1.43,
-        "physicalClearancePx": null,
-        "titledFrameHash": "b26d1f45b6ea474a696db2143dc6e39a9410ea20b0cb08d221dda87bb2eafa1f",
-        "visualAssessment": "MANUAL_REVIEW_REQUIRED",
-        "boundaries": {
-          "in": {
-            "hasTextPixels": true,
-            "pixelCount": 5627,
-            "bbox": [
-              891,
-              400,
-              1026,
-              466
-            ],
-            "pixelsBelowArc": 0,
-            "minClearancePx": 41.63,
-            "clearancePass32px": true,
-            "contrastRatio": 1.32,
-            "physicalClearancePx": null,
-            "titledFrameHash": "8f40e140a27f99f93f7297c1ea237507a4b329b9c1f3af214b23a130093cacef"
-          },
-          "out": {
-            "hasTextPixels": true,
-            "pixelCount": 6897,
-            "bbox": [
-              890,
-              399,
-              1028,
-              467
-            ],
-            "pixelsBelowArc": 0,
-            "minClearancePx": 40.62,
-            "clearancePass32px": true,
-            "contrastRatio": 1.43,
-            "physicalClearancePx": null,
-            "titledFrameHash": "899a8dc593b311a1d6311f8c1b541c17961a060340ef69750fd3eeff042689ad"
-          }
-        }
-      },
-      "staticGeometryStatus": "MANUAL_REVIEW_REQUIRED",
-      "physicalEdgeEvidence": {
-        "in": {
-          "frame": 396,
-          "zoom": 1.0171720613287905,
-          "frameHash": "9d465a16b3ac8a9eb03beb8b2345c93408a040fc68d58e9f6192196de135b6f2",
-          "measurement": {
-            "fit": null,
-            "coverage": 0.7297297297297297,
-            "targetMAE": null,
-            "maximumResidual": null
-          }
-        },
-        "mid": {
-          "frame": 405,
-          "zoom": 1.0176013628620102,
-          "frameHash": "119255c173ff77f75d9ad6c8e7fdbfc41fbe296365ad7ec9f92bf96343d41f74",
-          "measurement": {
-            "fit": null,
-            "coverage": 0.7297297297297297,
-            "targetMAE": null,
-            "maximumResidual": null
-          }
-        },
-        "out": {
-          "frame": 413,
-          "zoom": 1.0179829642248723,
-          "frameHash": "a918b71fdb1a82b95e2ae2552cb5f2b25f318fca74bbc7fab4a521c60b86d197",
-          "measurement": {
-            "fit": null,
-            "coverage": 0.7567567567567568,
-            "targetMAE": null,
-            "maximumResidual": null
-          }
-        }
-      },
-      "shotQualification": "CANDIDATE",
-      "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
-      "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
-    },
-    {
-      "shotId": "S22",
-      "editPosition": "N22",
-      "chapter": "非遗烟火",
-      "culturalTheme": "化州村BA",
-      "caption": "化州村BA",
-      "finalMediaType": "video",
-      "sourceMediaType": "still",
-      "originalAssetId": "S21_MOTION",
-      "sourcePath": "film/public/working_master_local/S22_photo_v4_dabeiguo_village_basketball.png",
-      "sourceHash": "81ef9f4c06143b1f0b4c6e2c831f4413e3c5ab94f951250ac5d49b247e8acc84",
-      "renderInputPath": "film/public/working_master_local/S22_photo_v4_dabeiguo_village_basketball.png",
-      "renderInputHash": "81ef9f4c06143b1f0b4c6e2c831f4413e3c5ab94f951250ac5d49b247e8acc84",
-      "selectedCompositionFrame": 424,
-      "originalAssetStatus": "PENDING_VERIFICATION",
-      "originalCulturalStatus": "PENDING_VERIFICATION",
-      "sourceFormat": "PNG",
-      "selectedSourceFrame": null,
-      "selectedStillPath": "film/public/working_master_local/S22_photo_v4_dabeiguo_village_basketball.png",
-      "registeredStillPath": "film/public/visual_master/registered/S22.png",
       "actualImageDimensions": [
         1672,
         941
@@ -4146,77 +4149,285 @@
       },
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "primaryHorizonDescription": "球场前景实际涂线",
+      "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": null,
+      "primaryHorizonDescription": "实演竹编收获舞簸箕远沿",
       "edgeSearchRegion": null,
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "edgeSearchSourceSha256": null,
+      "futureMotionRequirement": "按禾楼舞现场证据保持簸箕的持握与舞者对跳，远沿不被手或衣角扩大遮挡。",
+      "flowRequired": null,
+      "existingVideoReuseStatus": null,
+      "imageProductionMethod": "NATIVE_IMAGE_EDIT",
+      "actualImageGenerationTool": "ChatGPT Image (Codex built-in image_gen)",
+      "inscriptionOverrides": {
+        "ink": "light",
+        "inscriptionLiftPx": 28
+      },
+      "triage": "D",
+      "historicalComparisonOnly": false,
+      "workingAssetState": "WORKING_MASTER_SELECTED",
+      "sourceCandidatePath": "film/public/shots_candidates/S25_photo_v6_documented_harvest_prop.png",
+      "referenceSources": [
+        "https://epaper.nfnews.com/nfdaily/html/202601/27/content_10161570.html",
+        "https://static.nfnews.com/content/202509/28/c11773291.html",
+        "https://www.mm111.net/2025/12/04/991533707.html",
+        "https://static.mm111.net/files/Resource/xplus/mpaper/20220908/mmrbB32022-09-08C.pdf#page=1"
+      ],
+      "reviewNote": "公开实演资料支持红黑服饰、采收动作与竹编簸箕。优先采用能保留全体表情和持具动作的全景。缩裁取弧的候选试验切去多位表演者头部，已退出工作构图。",
+      "selectedStillHash": "f63886a49757dddf791ce9493b8cb981360aa535e8678f4f68ce29fa1cc4e9fd",
+      "registeredStillHash": "326c1293638086fa250aaf63e9a7b36f9f54b8cc69f8f7f3740e5b1dfab0a6b5",
+      "hasPictureContent": true,
+      "typographyStatus": "MANUAL_REVIEW_REQUIRED",
+      "typographyEvidence": {
+        "hasTextPixels": true,
+        "pixelCount": 3893,
+        "bbox": [
+          889,
+          374,
+          1023,
+          440
+        ],
+        "pixelsBelowArc": 0,
+        "minClearancePx": 67.87,
+        "clearancePass32px": true,
+        "contrastRatio": 3.57,
+        "physicalClearancePx": null,
+        "titledFrameHash": "0e535d3ccf819bfd7d5a83e3b3afc6fc1880b1a806578a228faa81b775e6b51a",
+        "visualAssessment": "MANUAL_REVIEW_REQUIRED",
+        "boundaries": {
+          "in": {
+            "hasTextPixels": true,
+            "pixelCount": 3322,
+            "bbox": [
+              890,
+              374,
+              1023,
+              439
+            ],
+            "pixelsBelowArc": 0,
+            "minClearancePx": 68.88,
+            "clearancePass32px": true,
+            "contrastRatio": 3.19,
+            "physicalClearancePx": null,
+            "titledFrameHash": "88e9a72e42ebc578b3c6b71ab14a12cd2448af7a0d2919c36110905731011aab"
+          },
+          "out": {
+            "hasTextPixels": true,
+            "pixelCount": 3897,
+            "bbox": [
+              889,
+              374,
+              1023,
+              440
+            ],
+            "pixelsBelowArc": 0,
+            "minClearancePx": 67.87,
+            "clearancePass32px": true,
+            "contrastRatio": 3.57,
+            "physicalClearancePx": null,
+            "titledFrameHash": "9662ad9d1206a5b54318e00e8fb2d39cc51ab888f0c56b8af6eb6134b817a22d"
+          }
+        }
+      },
+      "staticGeometryStatus": "MANUAL_REVIEW_REQUIRED",
+      "physicalEdgeEvidence": {
+        "in": {
+          "frame": 396,
+          "zoom": 1.0171720613287905,
+          "frameHash": "54d9e127fb13c058cd72e5ce297c65cab47eaba8c4018719cc331743988c7680",
+          "measurement": null
+        },
+        "mid": {
+          "frame": 405,
+          "zoom": 1.0176013628620102,
+          "frameHash": "883866a3e686c1b0262eecfd6fab986b0db427a5431034ffeca54e31464bb149",
+          "measurement": null
+        },
+        "out": {
+          "frame": 413,
+          "zoom": 1.0179829642248723,
+          "frameHash": "d8c36887cbab5c5aef94d8707e2c020b8218f966664f1d371599b3bd0e89fab1",
+          "measurement": null
+        }
+      },
+      "shotQualification": "CANDIDATE",
+      "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
+      "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "shotId": "S22",
+      "editPosition": "N22",
+      "chapter": "非遗烟火",
+      "culturalTheme": "化州村BA",
+      "caption": "化州村BA",
+      "finalMediaType": "video",
+      "sourceMediaType": "still",
+      "originalAssetId": "S21_MOTION",
+      "sourcePath": "film/public/working_master_local/S22_photo_v5_courtside_ball.png",
+      "sourceHash": "c6ed8cfda083f557c106b355d74164d21ca189ec2b242ce8bad81e145f137aa9",
+      "renderInputPath": "film/public/working_master_local/S22_photo_v5_courtside_ball.png",
+      "renderInputHash": "c6ed8cfda083f557c106b355d74164d21ca189ec2b242ce8bad81e145f137aa9",
+      "selectedCompositionFrame": 424,
+      "originalAssetStatus": "PENDING_VERIFICATION",
+      "originalCulturalStatus": "PENDING_VERIFICATION",
+      "sourceFormat": "PNG",
+      "selectedSourceFrame": null,
+      "selectedStillPath": "film/public/working_master_local/S22_photo_v5_courtside_ball.png",
+      "registeredStillPath": "film/public/visual_master/registered/S22.png",
+      "actualImageDimensions": [
+        1672,
+        941
+      ],
+      "registeredDimensions": [
+        1920,
+        1080
+      ],
+      "registrationTransform": {
+        "scale": 1.205,
+        "leftPx": 1.1368683772161603e-13,
+        "topPx": -50.37499999999994,
+        "originalScale": 1.205,
+        "sourcePivot": [
+          796.6804979253111,
+          463.0497925311202
+        ]
+      },
+      "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
+      "primaryHorizonDescription": "近处普通比赛用篮球球面上缘",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            1.1368683772161603e-13,
+            653.345
+          ],
+          [
+            167.49500000000012,
+            603.94
+          ],
+          [
+            334.9900000000001,
+            568.995
+          ],
+          [
+            502.4850000000001,
+            542.485
+          ],
+          [
+            671.1850000000002,
+            520.7950000000001
+          ],
+          [
+            838.6800000000002,
+            517.1800000000001
+          ],
+          [
+            1006.1750000000002,
+            517.1800000000001
+          ],
+          [
+            1173.67,
+            523.205
+          ],
+          [
+            1342.3700000000003,
+            538.87
+          ],
+          [
+            1509.8650000000002,
+            559.355
+          ],
+          [
+            1677.3600000000001,
+            587.07
+          ],
+          [
+            1844.855,
+            628.0400000000001
+          ],
+          [
+            2013.5550000000003,
+            671.4200000000001
+          ]
+        ],
+        "halfBandPx": 18,
+        "luminanceSign": 0,
+        "occlusionRegions": []
+      },
+      "edgeRegionAssessment": "PASS",
+      "edgeSearchSourceSha256": "c6ed8cfda083f557c106b355d74164d21ca189ec2b242ce8bad81e145f137aa9",
       "futureMotionRequirement": "按东方红村大北国村村级篮球现场复核临场人群、球场和动作。",
       "flowRequired": null,
       "existingVideoReuseStatus": "CHECK_REUSE",
       "imageProductionMethod": "NATIVE_IMAGE_EDIT",
       "actualImageGenerationTool": "ChatGPT Image (Codex built-in image_gen)",
-      "inscriptionOverrides": {},
+      "inscriptionOverrides": {
+        "ink": "light",
+        "inscriptionLiftPx": 13
+      },
       "triage": "B",
       "historicalComparisonOnly": false,
       "workingAssetState": "WORKING_MASTER_SELECTED",
-      "sourceCandidatePath": "film/public/shots_candidates/S22_photo_v4_dabeiguo_village_basketball.png",
+      "sourceCandidatePath": "film/public/shots_candidates/S22_photo_v5_courtside_ball.png",
       "referenceSources": [
         "https://m.thepaper.cn/newsDetail_forward_28137351"
       ],
-      "reviewNote": "东方红村大北国村赛事现场和场地有据。近场白线弧向与基线相反且受球员遮挡，队服细节待核。",
-      "selectedStillHash": "81ef9f4c06143b1f0b4c6e2c831f4413e3c5ab94f951250ac5d49b247e8acc84",
-      "registeredStillHash": "a37f9c1cfe31df1f608520557a09cc8fbf2ab59518670add4eb0e4d33599a885",
+      "reviewNote": "参考化州第一届村 BA 现场球衣、地坪和围观环境。近处球轮廓和背景球员同时可辨，弧线覆盖和端点误差继续复核。",
+      "selectedStillHash": "c6ed8cfda083f557c106b355d74164d21ca189ec2b242ce8bad81e145f137aa9",
+      "registeredStillHash": "0bd4fe698e848df6eb3d6c484309c22640b48098ded76e7510a00aa12c6deb6f",
       "hasPictureContent": true,
       "typographyStatus": "MANUAL_REVIEW_REQUIRED",
       "typographyEvidence": {
         "hasTextPixels": true,
-        "pixelCount": 8810,
+        "pixelCount": 8341,
         "bbox": [
-          854,
-          400,
+          855,
+          388,
           1062,
-          468
+          455
         ],
         "pixelsBelowArc": 0,
-        "minClearancePx": 39.61,
+        "minClearancePx": 53.44,
         "clearancePass32px": true,
-        "contrastRatio": 1.15,
-        "physicalClearancePx": null,
-        "titledFrameHash": "0177c975cd360786134b3073f6574878b48efe0b7615784585f5ca9358ec40a8",
+        "contrastRatio": 1.68,
+        "physicalClearancePx": 54.0,
+        "titledFrameHash": "85d2e6f0a0daf02f1901b4f638045ea54506bec8d486470ee5066b39e34510ef",
         "visualAssessment": "MANUAL_REVIEW_REQUIRED",
         "boundaries": {
           "in": {
             "hasTextPixels": true,
-            "pixelCount": 7615,
+            "pixelCount": 6835,
             "bbox": [
-              855,
-              401,
+              856,
+              389,
               1061,
-              466
+              453
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 41.61,
+            "minClearancePx": 55.44,
             "clearancePass32px": true,
-            "contrastRatio": 1.18,
-            "physicalClearancePx": null,
-            "titledFrameHash": "5ba34616945535605e7c42139f0b04789f6fa410647b49734a558006104ba922"
+            "contrastRatio": 1.76,
+            "physicalClearancePx": 56.0,
+            "titledFrameHash": "3971b5a091c5176048f17b80941ce2582a9c336f3f636a1ba446391b44796917"
           },
           "out": {
             "hasTextPixels": true,
-            "pixelCount": 8802,
+            "pixelCount": 8335,
             "bbox": [
-              854,
-              400,
+              855,
+              388,
               1062,
-              468
+              455
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 39.61,
+            "minClearancePx": 53.43,
             "clearancePass32px": true,
-            "contrastRatio": 1.15,
-            "physicalClearancePx": null,
-            "titledFrameHash": "23b3f92f072d844204c1b74c8f07cb87b6946eabfee515fd5e3f0a7d4d444ecc"
+            "contrastRatio": 1.68,
+            "physicalClearancePx": 54.0,
+            "titledFrameHash": "b848d6e59e78c57bc52e6997847af0422299b234e2e91070863799dc584807fd"
           }
         }
       },
@@ -4225,20 +4436,35 @@
         "in": {
           "frame": 414,
           "zoom": 1.01803066439523,
-          "frameHash": "40a80a7e6a0807bf75559f7ffe64f7dac8a29e5e4098bcd4c5c9c4a990a358f9",
-          "measurement": null
+          "frameHash": "b67a42fae433939b74dacd8afd40d46258a0fe51ae686be854d90091ff57aa33",
+          "measurement": {
+            "fit": null,
+            "coverage": 0.8378378378378378,
+            "targetMAE": 12.753365357624997,
+            "maximumResidual": 26.914779512169048
+          }
         },
         "mid": {
           "frame": 424,
           "zoom": 1.0185076660988075,
-          "frameHash": "b075cb9f8935febd4b2ebce144e72084106e8125643cfc4a2ce1558c2d9df51e",
-          "measurement": null
+          "frameHash": "1e85dfce47543a1b469afd6cf2cadbfec1e88729da8db4ee20b8db62375f6273",
+          "measurement": {
+            "fit": null,
+            "coverage": 0.8108108108108109,
+            "targetMAE": 12.718256058234008,
+            "maximumResidual": 26.915475091325163
+          }
         },
         "out": {
           "frame": 433,
           "zoom": 1.0189369676320272,
-          "frameHash": "0d3a5f001ab5d4062726137ebbf2dc177d936ea3a8b211e382e9650b12a93b90",
-          "measurement": null
+          "frameHash": "e0235770f2f0fb8991bdaaf2518ec139077deb1a280ea4424366df18c8cb5a6a",
+          "measurement": {
+            "fit": null,
+            "coverage": 0.8378378378378378,
+            "targetMAE": 12.61525648601126,
+            "maximumResidual": 26.91610055574506
+          }
         }
       },
       "shotQualification": "CANDIDATE",
@@ -4285,7 +4511,8 @@
       },
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "PASS",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": "PENDING_VERIFICATION",
       "primaryHorizonDescription": "红桌布远侧实体桌沿",
       "edgeSearchRegion": {
         "centerline": [
@@ -4383,9 +4610,13 @@
       "sourceCandidatePath": "film/public/shots_candidates/S26_photo_v9_active_feast_full_case.png",
       "referenceSources": [
         "https://www.mm111.net/mpaper/2026-01/09/content_991540389.html",
-        "https://guangdong.chinatax.gov.cn/gdsw/jcdt/2026-03/20/content_08dbc86e4c2d4495a0a39ecc6a317402.shtml"
+        "https://guangdong.chinatax.gov.cn/gdsw/jcdt/2026-03/20/content_08dbc86e4c2d4495a0a39ecc6a317402.shtml",
+        "https://www.maoming.gov.cn/zt/mmjxzlzgc/jcmm/content/post_113496.html",
+        "https://www.mm111.net/mmwb/2025-11/20/content_991530508.html",
+        "https://static.nfnews.com/content/202602/25/c12190922.html?enterColumnId=0",
+        "https://m.itouchtv.cn/article/839a3295df21f0a30bd97d1fb973a3c2"
       ],
-      "reviewNote": "采用近处同桌老人和孩子夹菜、棚下多桌活景及普通整箱。纸箱全在弧下，大小与近处菜盘同量级。仍需核化州年例席间细部及标识发布许可。",
+      "reviewNote": "现有图按化州乡村年例通用宴客形制验收。村中多桌共享餐、帐棚下旧塑料凳和近桌长幼同席与化州本地纪实相符。白切鸡、扣肉、清蒸鱼、蒜蓉虾、炒粉和共享盘菜均有茂名年例菜式依据。画面是未指定村名的 AI 重构。唯一王老古仅在本地审片使用，第三方商业标识发行待核，无赞助表述。",
       "selectedStillHash": "adc9edd2c905770d02aa994d4fcac25cfd1b4804b79049efdcae36c14a9e8ffd",
       "registeredStillHash": "12775a3feadadc5f78353899367bb3b0088465f3f49a58302157774c2d49b63f",
       "hasPictureContent": true,
@@ -4492,7 +4723,7 @@
           }
         }
       },
-      "shotQualification": "CANDIDATE",
+      "shotQualification": "SHOT_QUALIFIED",
       "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
       "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
     },
@@ -4537,6 +4768,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "公园入口台阶的真实近缘",
       "edgeSearchRegion": null,
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
@@ -4645,16 +4877,16 @@
       "finalMediaType": "procedural",
       "sourceMediaType": "still",
       "originalAssetId": "PROC_XUEGONG_BLUEPRINT",
-      "sourcePath": "film/public/working_master_local/S06_photo_v5_close_weathered_baluster.png",
-      "sourceHash": "707e1b78b7f2049ef7233369a1ba1463e940365067400fcbae282c156ac87a41",
-      "renderInputPath": "film/public/working_master_local/S06_photo_v5_close_weathered_baluster.png",
-      "renderInputHash": "707e1b78b7f2049ef7233369a1ba1463e940365067400fcbae282c156ac87a41",
+      "sourcePath": "film/public/working_master/S06_photo_v6_xuegong_finial_detail.png",
+      "sourceHash": "1ca34615d73bc2e31a4126c885bc81b288de2a88f6aefffe9f0a5ec8b2ae1c3c",
+      "renderInputPath": "film/public/working_master/S06_photo_v6_xuegong_finial_detail.png",
+      "renderInputHash": "1ca34615d73bc2e31a4126c885bc81b288de2a88f6aefffe9f0a5ec8b2ae1c3c",
       "selectedCompositionFrame": 492,
       "originalAssetStatus": "PENDING_VERIFICATION",
       "originalCulturalStatus": "PASS",
       "sourceFormat": "PNG",
       "selectedSourceFrame": null,
-      "selectedStillPath": "film/public/working_master_local/S06_photo_v5_close_weathered_baluster.png",
+      "selectedStillPath": "film/public/working_master/S06_photo_v6_xuegong_finial_detail.png",
       "registeredStillPath": "film/public/visual_master/registered/S06.png",
       "actualImageDimensions": [
         1672,
@@ -4665,22 +4897,81 @@
         1080
       ],
       "registrationTransform": {
-        "scale": 1.1484141232794733,
-        "leftPx": 0.0,
-        "topPx": -0.25463794135248463,
-        "originalScale": 1.1484141232794733,
+        "scale": 1.59,
+        "leftPx": -362.4200000000001,
+        "topPx": -33.19,
+        "originalScale": 1.59,
         "sourcePivot": [
-          835.9353830119854,
-          442.2225638353309
+          831.7106918238994,
+          340.11949685534586
         ]
       },
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "primaryHorizonDescription": "学宫石栏真实顶部",
-      "edgeSearchRegion": null,
-      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "edgeSearchSourceSha256": null,
+      "compositionStatus": "PASS",
+      "culturalAuthenticityStatus": "PASS",
+      "publicationClearanceStatus": null,
+      "primaryHorizonDescription": "学宫石栏近处圆顶柱头的实物上缘",
+      "edgeSearchRegion": {
+        "centerline": [
+          [
+            -362.4200000000001,
+            879.47
+          ],
+          [
+            -141.41000000000005,
+            728.42
+          ],
+          [
+            79.59999999999997,
+            642.56
+          ],
+          [
+            300.61,
+            578.9599999999999
+          ],
+          [
+            523.2099999999999,
+            543.98
+          ],
+          [
+            744.22,
+            513.77
+          ],
+          [
+            965.23,
+            504.23
+          ],
+          [
+            1186.24,
+            513.77
+          ],
+          [
+            1408.84,
+            532.85
+          ],
+          [
+            1629.8500000000001,
+            575.78
+          ],
+          [
+            1850.8600000000001,
+            631.43
+          ],
+          [
+            2071.87,
+            715.6999999999999
+          ],
+          [
+            2294.4700000000003,
+            844.49
+          ]
+        ],
+        "halfBandPx": 18,
+        "luminanceSign": 1,
+        "occlusionRegions": []
+      },
+      "edgeRegionAssessment": "PASS",
+      "edgeSearchSourceSha256": "1ca34615d73bc2e31a4126c885bc81b288de2a88f6aefffe9f0a5ec8b2ae1c3c",
       "futureMotionRequirement": null,
       "flowRequired": null,
       "existingVideoReuseStatus": null,
@@ -4688,93 +4979,123 @@
       "actualImageGenerationTool": "ChatGPT Image (Codex built-in image_gen)",
       "inscriptionOverrides": {
         "ink": "light",
-        "inscriptionLiftPx": 0
+        "inscriptionLiftPx": 16
       },
       "triage": "A",
       "historicalComparisonOnly": false,
       "workingAssetState": "WORKING_MASTER_SELECTED",
-      "sourceCandidatePath": "film/public/shots_candidates/S06_photo_v5_close_weathered_baluster.png",
+      "sourceCandidatePath": "film/public/shots_candidates/S06_photo_v6_xuegong_finial_detail.png",
       "referenceSources": [
         "https://www.thepaper.cn/newsDetail_forward_17928295"
       ],
-      "reviewNote": "采用近景展示白石栏柱、斑驳凿痕及红墙，和 N26 院落广角区分。中心栏柱会截断顶部，实体边和个别石材细节仍须核对。",
-      "selectedStillHash": "707e1b78b7f2049ef7233369a1ba1463e940365067400fcbae282c156ac87a41",
-      "registeredStillHash": "ac4ed1f12ea3f4dc4c0a2ff84eb9acb90bf274b7be67706b5a723618e6652139",
+      "reviewNote": "以学宫原有白灰石栏柱的圆帽、磨痕及后方红墙为图像主题。近处柱头为实际形制细节，学宫院落保留到下一镜。",
+      "selectedStillHash": "1ca34615d73bc2e31a4126c885bc81b288de2a88f6aefffe9f0a5ec8b2ae1c3c",
+      "registeredStillHash": "dde17c2db70762b5c4e12a24af144d8e7dfe0a856b56f2501e49a064e51987cc",
       "hasPictureContent": true,
-      "typographyStatus": "MANUAL_REVIEW_REQUIRED",
+      "typographyStatus": "PASS",
       "typographyEvidence": {
         "hasTextPixels": true,
-        "pixelCount": 17604,
+        "pixelCount": 9670,
         "bbox": [
-          775,
-          400,
-          1140,
-          472
+          779,
+          386,
+          1139,
+          454
         ],
         "pixelsBelowArc": 0,
-        "minClearancePx": 39.99,
+        "minClearancePx": 58.3,
         "clearancePass32px": true,
-        "contrastRatio": 1.03,
-        "physicalClearancePx": null,
-        "titledFrameHash": "a9a334f53466c37fd32b7d265561b66a0dc1dab58ee7eae0d33036df051f39d5",
-        "visualAssessment": "MANUAL_REVIEW_REQUIRED",
+        "contrastRatio": 5.41,
+        "physicalClearancePx": 53.125,
+        "titledFrameHash": "17cc6218c62f0c97aa0d38649fa1e3fdf29d5940866792adf3613697ac1f7cf9",
+        "visualAssessment": "PASS",
         "boundaries": {
           "in": {
             "hasTextPixels": true,
-            "pixelCount": 15256,
+            "pixelCount": 7787,
             "bbox": [
-              776,
-              401,
-              1139,
-              470
+              779,
+              386,
+              1138,
+              452
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 41.07,
+            "minClearancePx": 60.24,
             "clearancePass32px": true,
-            "contrastRatio": 1.08,
-            "physicalClearancePx": null,
-            "titledFrameHash": "f4e54688019d85aa7b2da39ec8382823ce997458ffa87a19a95063447e1a94fa"
+            "contrastRatio": 4.06,
+            "physicalClearancePx": 55.083333333333314,
+            "titledFrameHash": "fd79d43b89ca2687f1b9a0fe4b83a515669328f484389b2fb364cad408c1128a"
           },
           "out": {
             "hasTextPixels": true,
-            "pixelCount": 17607,
+            "pixelCount": 9668,
             "bbox": [
-              775,
-              400,
-              1140,
-              472
+              779,
+              386,
+              1139,
+              454
             ],
             "pixelsBelowArc": 0,
-            "minClearancePx": 40.03,
+            "minClearancePx": 58.29,
             "clearancePass32px": true,
-            "contrastRatio": 1.03,
-            "physicalClearancePx": null,
-            "titledFrameHash": "a3dace6bbb3b6a4c6ecc4a4264a640a23d4c9f15deb73b7fe36f733956cb078e"
+            "contrastRatio": 5.41,
+            "physicalClearancePx": 53.125,
+            "titledFrameHash": "dde94d6403647de8cf349ec2abe0c925011c29351628182eb89cce2a19aeeaf5"
           }
         }
       },
-      "staticGeometryStatus": "MANUAL_REVIEW_REQUIRED",
+      "staticGeometryStatus": "PASS",
       "physicalEdgeEvidence": {
         "in": {
           "frame": 486,
           "zoom": 1.021465076660988,
-          "frameHash": "51f0307e4d2f67b26b1476fcbb2def1f5b523b41cef57cf12b15c415fea5c9e8",
-          "measurement": null
+          "frameHash": "6415473cd15fddbd8cd956987e7c1a39e0c615cb82d7991d7cbba12175943b79",
+          "measurement": {
+            "fit": {
+              "apexX": 963.9580093472636,
+              "apexY": 501.66707153779606,
+              "curvature": 0.00018355029612847316,
+              "sagitta": 169.15995291200088
+            },
+            "coverage": 1.0,
+            "targetMAE": 4.56059102464704,
+            "maximumResidual": 14.501627751834576
+          }
         },
         "mid": {
           "frame": 492,
           "zoom": 1.0217512776831346,
-          "frameHash": "b292bd4d0e276ea9597fbb6e29a17dfc88c6fdce157634e49686cc6097c67d86",
-          "measurement": null
+          "frameHash": "9e8360597ebf4dcaa3371856e0e8132895ede1e9800018b65586e2acebc7a643",
+          "measurement": {
+            "fit": {
+              "apexX": 963.732709117187,
+              "apexY": 501.683536554974,
+              "curvature": 0.0001833764873928204,
+              "sagitta": 168.99977078122328
+            },
+            "coverage": 1.0,
+            "targetMAE": 4.567415508771489,
+            "maximumResidual": 14.535212282082398
+          }
         },
         "out": {
           "frame": 497,
           "zoom": 1.0219897785349235,
-          "frameHash": "74d3c061f3a1ee617354319c226edfa69f10ee74d548c816e7f6b04039500854",
-          "measurement": null
+          "frameHash": "8aca7a5f99b55e3823e9f2fb4266533151a63c20518fdf9fc511a7fc464c0617",
+          "measurement": {
+            "fit": {
+              "apexX": 963.3542916513832,
+              "apexY": 501.6699850943751,
+              "curvature": 0.00018321104532858764,
+              "sagitta": 168.84729937482638
+            },
+            "coverage": 1.0,
+            "targetMAE": 4.546072632037808,
+            "maximumResidual": 14.563185021703362
+          }
         }
       },
-      "shotQualification": "CANDIDATE",
+      "shotQualification": "SHOT_QUALIFIED",
       "previousCutStatus": "MANUAL_REVIEW_REQUIRED",
       "nextCutStatus": "MANUAL_REVIEW_REQUIRED"
     },
@@ -4819,6 +5140,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "泮池栏板与桥面",
       "edgeSearchRegion": null,
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
@@ -4958,6 +5280,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "堡门可见砖石拱缘",
       "edgeSearchRegion": null,
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
@@ -5097,6 +5420,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "近景草坪实际路缘",
       "edgeSearchRegion": {
         "centerline": [
@@ -5311,6 +5635,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "南山寺实际场地近缘",
       "edgeSearchRegion": null,
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
@@ -5451,6 +5776,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "现存塔园内水陆交界",
       "edgeSearchRegion": null,
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
@@ -5592,6 +5918,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "柑村纪念广场铺地与矮墙的真实边缘",
       "edgeSearchRegion": null,
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
@@ -5732,6 +6059,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "站台与轨道真实边线",
       "edgeSearchRegion": null,
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
@@ -5872,6 +6200,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "船体真实外舷轮廓",
       "edgeSearchRegion": null,
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
@@ -6011,6 +6340,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "滨水平台近景护栏顶边",
       "edgeSearchRegion": {
         "centerline": [
@@ -6190,6 +6520,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "前景铺面外缘",
       "edgeSearchRegion": {
         "centerline": [
@@ -6388,6 +6719,7 @@
       "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "publicationClearanceStatus": null,
       "primaryHorizonDescription": "近岸花木坡肩",
       "edgeSearchRegion": null,
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
@@ -6490,6 +6822,6 @@
     "GATE_STATIC_TYPOGRAPHY": false,
     "GATE_NO_PLACEHOLDERS": true
   },
-  "qualifiedDesignHash": "e8b87ee0c38d656322455f9f7d121247956ced42a81527497d523c2f4409fbf2",
+  "qualifiedDesignHash": "fed258baf1060a8d9d0c30622caeb35cbf393793b57372870e5f398ca9d2abe4",
   "qualifiedTimelineHash": "1637994f931e90c71d660507a11ed19cf2de2033b1478e30dcf51c44e86313ad"
 }

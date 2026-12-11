@@ -6,7 +6,7 @@
 
 单镜通过且已采用的公开原创图放在 `film/public/working_master/`。暂用图放在本地 `film/public/working_master_local/`，年例商业标识限于本地审阅。生成原稿、失败候选、报告及第三方实物资料均按原路径保留。发布档仅含获准的工作图，完整工作母版恢复需要本地备份。
 
-跨设备恢复时先同步仓库，再从备份复制 [静态设计清单](../film/data/static-visual-design.json) 每个 `imageCandidate.path` 所需文件。若尚有 `originalCandidate`，可从该原稿按原字节复制到工作路径，用 PowerShell `Get-FileHash -Algorithm SHA256` 对照 `sha256`。本地逐项清单 `reports/static-visual-master/working-master-local-restore.json` 另含 S03、S33 的本地配准输入及 S04 的定格派生视频。原始参考清单位于 `reports/static-visual-master/convergence-native-image-ledger.json`。复核后执行生产状态页的静态生成命令。未拿到本地图时应暂停该镜并追溯原稿。
+跨设备恢复时先同步仓库，再从备份复制 [静态设计清单](../film/data/static-visual-design.json) 每个 `imageCandidate.path` 所需文件。若尚有 `originalCandidate`，可从该原稿按原字节复制到工作路径，用 PowerShell `Get-FileHash -Algorithm SHA256` 对照 `sha256`。本地逐项清单 `reports/static-visual-master/working-master-local-restore.json` 提供现役本地图和派生输入的指纹，新增图像工具及实物参考见 `reports/static-visual-master/remaining-qualification/native-image-ledger.json`。复核后执行生产状态页的静态生成命令。未拿到本地图时应暂停该镜并追溯原稿。
 
 ## 六章摄影重建
 

@@ -29,6 +29,7 @@ SIZE = (qa.WIDTH, qa.HEIGHT)
 PASS = "PASS"
 REVIEW = "MANUAL_REVIEW_REQUIRED"
 DIRECTOR_PENDING = "PENDING_DIRECTOR_APPROVAL"
+VERIFICATION_PENDING = "PENDING_VERIFICATION"
 
 
 def write_json(path, data):
@@ -194,6 +195,7 @@ def build(timeline, config, design):
             "registrationTransform": actual, "cropSafety": "FULL_CANVAS_UNIFORM_SCALE",
             "compositionStatus": notes.get("compositionStatus", REVIEW),
             "culturalAuthenticityStatus": notes.get("culturalAuthenticityStatus", asset["culturalStatus"]),
+            "publicationClearanceStatus": notes.get("publicationClearanceStatus"),
             "primaryHorizonDescription": notes["primaryHorizonDescription"],
             "edgeSearchRegion": notes.get("edgeSearchRegion"), "edgeRegionAssessment": notes.get("edgeRegionAssessment", REVIEW),
             "edgeSearchSourceSha256": edge_source_hash,
@@ -208,7 +210,7 @@ def build(timeline, config, design):
             "referenceSources": notes.get("referenceSources", []),
             "reviewNote": notes.get("directorReviewNote", notes["reviewNote"]),
         })
-    registry = {"schemaVersion": 1, "imageLock": DIRECTOR_PENDING, "shots": rows}
+    registry = {"schemaVersion": 1, "imageLock": VERIFICATION_PENDING, "shots": rows}
     if jobs:
         render_jobs(registry, jobs, "procedural-still-jobs.json")
     for row in rows:
@@ -523,9 +525,18 @@ def audit(registry,timeline,config):
                   for row, item in zip(rows, clean_items, strict=True)], 4)
     gates=gate_result(rows,cuts,timeline)
     registry["gates"]=gates
-    registry["imageLock"]=DIRECTOR_PENDING
-    registry["qualifiedDesignHash"] = hash_file(DESIGN)
-    registry["qualifiedTimelineHash"] = hash_file(DATA / "timeline.json")
+    design_hash = hash_file(DESIGN)
+    timeline_hash = hash_file(DATA / "timeline.json")
+    video = FILM / "out/HUAZHOU-STATIC-VISUAL-MASTER.mp4"
+    delivered = (all(gates.values()) and registry.get("imageLock") == DIRECTOR_PENDING
+                 and registry.get("qualifiedDesignHash") == design_hash
+                 and registry.get("qualifiedTimelineHash") == timeline_hash
+                 and video.is_file() and registry.get("reviewVideoHash") == hash_file(video))
+    if not delivered:
+        registry["imageLock"] = VERIFICATION_PENDING
+        registry.pop("reviewVideoHash", None)
+    registry["qualifiedDesignHash"] = design_hash
+    registry["qualifiedTimelineHash"] = timeline_hash
     write_registry(registry)
     write_json(OUT/"static-shot-qa.json",{"shots":rows,"gates":gates})
     write_json(OUT/"static-cut-qa.json",{"cuts":cuts,"counts":dict(Counter(c["finalStatus"] for c in cuts))})
@@ -566,7 +577,7 @@ def render_review(registry, timeline):
     verify_review_cuts(output, cuts, registry["shots"])
     registry["imageLock"] = DIRECTOR_PENDING
     registry["reviewVideoHash"] = hash_file(output)
-    write_json(REGISTRY, registry)
+    write_registry(registry)
 
 
 def verify_review_cuts(video, cuts, shots):
