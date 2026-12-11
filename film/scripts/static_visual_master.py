@@ -173,7 +173,8 @@ def build(timeline, config, design):
         source_format = ("TSX" if source_type == "procedural" else source.suffix.lstrip(".").upper()
                          if source_type == "video" else Image.open(render_input).format)
         rows.append({
-            "shotId": sid, "culturalTheme": shot.get("title"), "caption": shot.get("inscriptionZh"),
+            "shotId": sid, "editPosition": shot.get("editPosition"), "chapter": shot.get("chapter"),
+            "culturalTheme": shot.get("title"), "caption": shot.get("inscriptionZh"),
             "finalMediaType": shot["mediaType"], "sourceMediaType": source_type,
             "originalAssetId": asset["shotId"], "sourcePath": source.relative_to(ROOT).as_posix(),
             "sourceHash": source_hash, "renderInputPath": render_input.relative_to(ROOT).as_posix(),
@@ -194,7 +195,9 @@ def build(timeline, config, design):
             "existingVideoReuseStatus": notes.get("existingVideoReuseStatus"),
             "imageProductionMethod": production, "actualImageGenerationTool": alternate.get("tool") if alternate else None,
             "inscriptionOverrides": notes.get("inscriptionOverrides", {}),
-            "triage": notes["triage"], "reviewNote": notes["reviewNote"],
+            "triage": notes["triage"],
+            "historicalComparisonOnly": notes.get("historicalComparisonOnly", False),
+            "reviewNote": notes.get("directorReviewNote", notes["reviewNote"]),
         })
     registry = {"schemaVersion": 1, "imageLock": "PENDING_VERIFICATION", "shots": rows}
     if jobs:
@@ -240,13 +243,14 @@ def gate_result(shots, cuts, timeline):
     expected_cuts = list(zip(ids[:-1], ids[1:], timeline["cuts"], strict=True))
     ordered_cuts = len(cuts) == 35 and [(c["previousShot"], c["nextShot"], c["cutFrame"]) for c in cuts] == expected_cuts
     return {
-        "GATE_STATIC_ASSET_COMPLETENESS": complete and all(s.get("registeredStillHash") for s in shots),
+        "GATE_STATIC_ASSET_COMPLETENESS": complete and all(s.get("registeredStillHash") and not s.get("historicalComparisonOnly") for s in shots),
         "GATE_STATIC_GEOMETRY": complete and all(s["staticGeometryStatus"] == PASS for s in shots),
         "GATE_STATIC_CROSS_SHOT_ALIGNMENT": ordered_cuts and all(c["finalStatus"] == PASS for c in cuts),
         "GATE_STATIC_VISUAL_QUALITY": complete and all(s["compositionStatus"] == PASS for s in shots),
         "GATE_CULTURAL_AUTHENTICITY": complete and all(s["culturalAuthenticityStatus"] == PASS for s in shots),
         "GATE_STATIC_TYPOGRAPHY": complete and all(s["typographyStatus"] == PASS for s in shots),
-        "GATE_NO_PLACEHOLDERS": complete and all(s.get("hasPictureContent") and s.get("registeredDimensions") == list(SIZE) for s in shots),
+        "GATE_NO_PLACEHOLDERS": complete and all(s.get("hasPictureContent") and s.get("registeredDimensions") == list(SIZE)
+            and not s.get("historicalComparisonOnly") for s in shots),
     }
 
 
@@ -269,8 +273,8 @@ def font(size):
     return ImageFont.truetype(str(PUBLIC / "fonts/NotoSerifSC.ttf"),size)
 
 
-def make_contact(path, caption, items, cols):
-    thumb_w, thumb_h, bar_h = 480, 270, 28
+def make_contact(path, caption, items, cols, *, thumb_width=480):
+    thumb_w, thumb_h, bar_h = thumb_width, thumb_width * 9 // 16, 28
     rows = (len(items) + cols - 1) // cols
     canvas = Image.new("RGB",(cols*thumb_w,44+rows*(thumb_h+bar_h)),"#131c27")
     draw = ImageDraw.Draw(canvas)
@@ -282,13 +286,20 @@ def make_contact(path, caption, items, cols):
     canvas.save(path,quality=92,optimize=True)
 
 
-def make_chapter_contact(path, timeline, config, clean_items):
-    captions = {"OPEN": "两江序章", **{act["act"]: act["title"] for act in config["acts"]}, "END": "城市落版"}
+def make_chapter_contact(path, timeline, config, clean_items, rows):
     pictures = dict(clean_items)
+    by_id = {row["shotId"]: row for row in rows}
     sections = []
-    for key, caption in captions.items():
-        slots = [s for s in timeline["allShots"] if s["act"] == key]
+    for index, act in enumerate(config["acts"], 1):
+        caption = act["title"]
+        slots = [s for s in timeline["allShots"] if s["chapter"] == caption]
         sections.append((caption, slots))
+        items = []
+        for slot in slots:
+            row = by_id[slot["id"]]
+            suffix = " · 历史对照" if row["historicalComparisonOnly"] else " · 候选"
+            items.append((f"{slot['editPosition']} / {slot['id']}{suffix}", pictures[slot["id"]]))
+        make_contact(path.parent / f"CHAPTER-{index:02}-STILLS.jpg", f"{caption} · 静态画面", items, 2, thumb_width=960)
     cols, width, height, bar = 7, 200, 113, 28
     canvas = Image.new("RGB", (cols * width, 40 + sum(bar + ((len(slots) + cols - 1) // cols) * (height + 20)
                                                       for _, slots in sections)), "#131c27")
@@ -419,9 +430,12 @@ def audit(registry,timeline,config):
         status = "FAIL" if "FAIL" in statuses else PASS if all(s == PASS for s in statuses) else REVIEW
         master["staticGeometryStatus"]=status if master["edgeRegionAssessment"]==PASS else REVIEW
         master["physicalEdgeEvidence"]=results
-        clean_items.append((sid,Image.fromarray(cv2.cvtColor(clean,cv2.COLOR_BGR2RGB))))
-        titled_items.append((sid,Image.fromarray(cv2.cvtColor(titled,cv2.COLOR_BGR2RGB))))
-        marked.append((f"{sid}  {master['staticGeometryStatus']}",paint(clean,m,cam,config)))
+        review_label = f"{shot['editPosition']} / {sid}"
+        if master["historicalComparisonOnly"]:
+            review_label += " · 历史对照"
+        clean_items.append((review_label,Image.fromarray(cv2.cvtColor(clean,cv2.COLOR_BGR2RGB))))
+        titled_items.append((review_label,Image.fromarray(cv2.cvtColor(titled,cv2.COLOR_BGR2RGB))))
+        marked.append((f"{review_label}  {master['staticGeometryStatus']}",paint(clean,m,cam,config)))
     cuts=[]
     pairs=[]
     for i,(a,b) in enumerate(zip(rows,rows[1:]),1):
@@ -451,7 +465,8 @@ def audit(registry,timeline,config):
                       (f"{cid} {r} 入点 / 绿点实测",paint(second,rm,rc,config))])
     rows[0]["previousCutStatus"]=rows[-1]["nextCutStatus"]=None
     make_contact(OUT/"STORYBOARD-36-NO-TEXT.jpg","36 镜静态母版 · 无字",clean_items,4)
-    make_chapter_contact(OUT / "STORYBOARD-EDIT-BY-CHAPTER.jpg", timeline, config, clean_items)
+    make_chapter_contact(OUT / "STORYBOARD-EDIT-BY-CHAPTER.jpg", timeline, config,
+                         [(row["shotId"], item[1]) for row, item in zip(rows, clean_items, strict=True)], rows)
     make_contact(OUT/"STORYBOARD-36-WITH-INSCRIPTION.jpg","36 镜静态母版 · 双语铭文",titled_items,4)
     make_contact(OUT/"STORYBOARD-36-PHYSICAL-HORIZON.jpg","绿点 实际留出列 · 蓝点 拟合列 · 金色 基准",marked,4)
     make_contact(OUT/"ALL-35-STATIC-CUTS.jpg","35 个静态硬切 · 末帧 / 首帧",

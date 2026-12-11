@@ -4,6 +4,12 @@
 
 静态试配来源与处理见 [static-visual-master.json](../film/data/static-visual-master.json)，正式混合媒介来源继续登记在 [asset-registry.json](../film/data/asset-registry.json)。配准图、切帧证据和本轮未经正式验收的原生图片候选留本地。S13 保留手持勺淋油构图，S16 保留双手掰饼和椰丝，S19 保留注汤空间，S35 将尖峰改为宽的树冠山脊。四个候选均有原始 PNG、输入与输出 SHA-256、提示词及实测。历史动态源保留。S25 在原图上等比重取景。
 
+## 六章摄影重建
+
+[正式分镜](FORMAL-STORYBOARD.md) 保留每镜 S 编号及历史播放资产，播放位和帧位以新时间轴为准。`film/data/static-visual-master.json` 记录实际承载的静态图、来源指纹和 `historicalComparisonOnly`。标记为历史对照的源图保持原文件并退出正式静态覆盖率；新作品候选及其工具记录保存在本地候选目录与 `reports/static-visual-master/`。通过地域、摄影、几何和文字各项验收后，正式采用的图像以独立文件登记。
+
+第三方照片只作为实际形制核对和生成参考。ChatGPT Image 输出在候选台账中注明为 AI 视觉重构，并保留原始栅格、输入与输出的 SHA-256。
+
 ## V7 审片素材与时间基
 
 | 正式镜头 | 实际入片资产 | 来源与当前验收 |

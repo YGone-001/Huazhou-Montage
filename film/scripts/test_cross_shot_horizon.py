@@ -111,9 +111,10 @@ class PhysicalEdgeTests(unittest.TestCase):
         self.assertIsNone(qa.approved_region(loc,identity,20,"film"))
 
     def test_zoom_window_tracks_the_real_camera(self):
-        for frame,zoom in ((0,1.0),(619,1.028),(719,1.028)):
+        montage_last = self.timeline["montage"]["to"] - 1
+        for frame,zoom in ((0,1.0),(montage_last,1.028),(719,1.028)):
             np.testing.assert_allclose(qa.camera_at(frame,self.timeline,self.config),(960,507.6,zoom))
-        self.assertLess(qa.target_at(1800,qa.camera_at(619,self.timeline,self.config),151.2),
+        self.assertLess(qa.target_at(1800,qa.camera_at(montage_last,self.timeline,self.config),151.2),
                         qa.target_at(1800,self.camera,151.2))
 
     def test_asset_integrity_and_transition_frames(self):
@@ -122,8 +123,8 @@ class PhysicalEdgeTests(unittest.TestCase):
         p03=next(item for item in assets if item["shotId"]=="P03_MOTION")
         s02=next(slot for slot in self.timeline["allShots"] if slot["id"] == "S02")
         frame=qa.source_frame(p03,s02,s02["to"] - 1,30)
-        self.assertEqual((p03["fps"],frame["renderInputRate"],frame["renderInputFrame"]),(24,30,37))
-        self.assertAlmostEqual(frame["inputTimestampSec"],37/30)
+        self.assertEqual((p03["fps"],frame["renderInputRate"],frame["renderInputFrame"]),(24,30,29))
+        self.assertAlmostEqual(frame["inputTimestampSec"],29/30)
         self.assertEqual(len(self.timeline["allShots"]),36)
         self.assertEqual(len(self.timeline["cuts"]),35)
         self.assertEqual(self.timeline["allShots"][-1]["to"],720)

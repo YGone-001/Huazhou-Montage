@@ -15,7 +15,7 @@ class StaticVisualMasterTests(unittest.TestCase):
 
     def test_dining_shots_play_as_one_contiguous_chapter(self):
         shots = self.timeline["allShots"]
-        food = ["S02", "S13", "S16", "S21", "S19"]
+        food = ["S02", "S13", "S29", "S21", "S31", "S16", "S19"]
         first = next(index for index, shot in enumerate(shots) if shot["id"] == food[0])
         self.assertEqual([shot["id"] for shot in shots[first:first + len(food)]], food)
         self.assertEqual(shots[0]["id"], "S01")
@@ -43,6 +43,10 @@ class StaticVisualMasterTests(unittest.TestCase):
         self.assertTrue(all(static.gate_result(shots, cuts, self.timeline).values()))
         cuts.reverse()
         self.assertFalse(static.gate_result(shots, cuts, self.timeline)["GATE_STATIC_CROSS_SHOT_ALIGNMENT"])
+        shots[0]["historicalComparisonOnly"] = True
+        self.assertFalse(static.gate_result(shots, cuts, self.timeline)["GATE_STATIC_ASSET_COMPLETENESS"])
+        self.assertFalse(static.gate_result(shots, cuts, self.timeline)["GATE_NO_PLACEHOLDERS"])
+        shots[0]["historicalComparisonOnly"] = False
         shots[0]["hasPictureContent"] = False
         self.assertFalse(static.gate_result(shots, cuts, self.timeline)["GATE_NO_PLACEHOLDERS"])
 

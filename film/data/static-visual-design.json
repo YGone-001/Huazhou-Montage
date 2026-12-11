@@ -35,7 +35,9 @@
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "futureMotionRequirement": "河面微波及晨光渐起，护栏和城市建筑稳定。",
       "flowRequired": null,
-      "existingVideoReuseStatus": "CHECK_REUSE"
+      "existingVideoReuseStatus": "CHECK_REUSE",
+      "directorReviewNote": "用实拍校对两江交汇方向、桥位、城市尺度及护栏",
+      "historicalComparisonOnly": false
     },
     "S02": {
       "triage": "B",
@@ -71,7 +73,9 @@
       "compositionStatus": "PASS",
       "futureMotionRequirement": "清汤牛杂小幅沸腾，食物、钢锅唇及器具保持形制。",
       "flowRequired": null,
-      "existingVideoReuseStatus": "CHECK_REUSE"
+      "existingVideoReuseStatus": "CHECK_REUSE",
+      "directorReviewNote": "重拍或重生，剪刀和轻沸清汤，保持锅沿可见",
+      "historicalComparisonOnly": false
     },
     "S03": {
       "triage": "C",
@@ -105,7 +109,9 @@
         "minContrast": 4.0
       },
       "edgeRegionAssessment": "PASS",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED"
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "校对石龙山林相、地形和切点，复验铭文",
+      "historicalComparisonOnly": false
     },
     "S04": {
       "triage": "B",
@@ -141,7 +147,9 @@
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "futureMotionRequirement": "鉴江水面缓流，近景草岸不动。",
       "flowRequired": null,
-      "existingVideoReuseStatus": "CHECK_REUSE"
+      "existingVideoReuseStatus": "CHECK_REUSE",
+      "directorReviewNote": "查证化州段地点与两岸格局，复验实际裁切",
+      "historicalComparisonOnly": false
     },
     "S05": {
       "triage": "A",
@@ -174,40 +182,22 @@
         "luminanceSign": 1
       },
       "edgeRegionAssessment": "PASS",
-      "compositionStatus": "PASS"
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "静物需补种植环境与果农动作，辨识果皮绒毛",
+      "historicalComparisonOnly": true,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
     },
     "S06": {
       "triage": "A",
-      "primaryHorizonDescription": "蓝图最外侧亮线",
+      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
       "reviewNote": "使用实际程序图，隔离第二条平行蓝线。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            658
-          ],
-          [
-            480,
-            544
-          ],
-          [
-            960,
-            508
-          ],
-          [
-            1440,
-            545
-          ],
-          [
-            1920,
-            658
-          ]
-        ],
-        "halfBandPx": 10,
-        "luminanceSign": 1
-      },
-      "edgeRegionAssessment": "PASS",
-      "compositionStatus": "PASS"
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "替换蓝图，核对化州学宫实物细节",
+      "historicalComparisonOnly": true,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
     },
     "S07": {
       "triage": "D",
@@ -241,44 +231,23 @@
       },
       "edgeRegionAssessment": "PASS",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "inscriptionVisualStatus": "PASS"
+      "inscriptionVisualStatus": "PASS",
+      "directorReviewNote": "核对石湾园区实际果园排布与植被",
+      "historicalComparisonOnly": false
     },
     "S08": {
       "triage": "B",
-      "primaryHorizonDescription": "瀑布岩顶与水雾的外沿",
+      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
       "reviewNote": "瀑布岩顶连续边；上移 10 px、18 px 窄带实测 MAE 6.2 / 最大 17.6。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            664
-          ],
-          [
-            480,
-            534
-          ],
-          [
-            960,
-            495
-          ],
-          [
-            1440,
-            531
-          ],
-          [
-            1920,
-            649
-          ]
-        ],
-        "halfBandPx": 18,
-        "luminanceSign": -1,
-        "minContrast": 4.0
-      },
-      "edgeRegionAssessment": "PASS",
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "futureMotionRequirement": "瀑布及水雾持续流动，岩顶宽幅外缘保持。",
       "flowRequired": null,
-      "existingVideoReuseStatus": "CHECK_REUSE"
+      "existingVideoReuseStatus": "CHECK_REUSE",
+      "directorReviewNote": "旧瀑布无证，重点排查罗定同名景点",
+      "historicalComparisonOnly": true,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
     },
     "S09": {
       "triage": "B",
@@ -311,45 +280,25 @@
         "luminanceSign": 1
       },
       "edgeRegionAssessment": "PASS",
-      "compositionStatus": "PASS",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "futureMotionRequirement": "橘红炭焙烟轻拂，竹筛轮廓不动。",
       "flowRequired": null,
       "existingVideoReuseStatus": "CHECK_REUSE",
-      "inscriptionVisualStatus": "PASS"
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "补本地传统七爪开皮工序，避免以成品陈列代替",
+      "historicalComparisonOnly": true,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
     },
     "S10": {
       "triage": "G",
-      "primaryHorizonDescription": "山体真实树冠边界",
+      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
       "reviewNote": "现名宝山塔缺乏可信实物图证。当前 AI 塔景保留审查，构图更换待明确。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            738
-          ],
-          [
-            480,
-            625
-          ],
-          [
-            960,
-            573
-          ],
-          [
-            1440,
-            623
-          ],
-          [
-            1920,
-            733
-          ]
-        ],
-        "halfBandPx": 25,
-        "luminanceSign": -1
-      },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "directorReviewNote": "以公园实物重建；去除无证塔楼并复核现行地名",
+      "historicalComparisonOnly": true,
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
     },
     "S11": {
       "triage": "D",
@@ -374,7 +323,9 @@
         "luminanceSign": -1
       },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED"
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "核查果皮冲泡形制，调整真实器物边缘与景深",
+      "historicalComparisonOnly": false
     },
     "S12": {
       "triage": "I",
@@ -408,7 +359,9 @@
       },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "directorReviewNote": "核对大成殿、院落与泮池空间和位置",
+      "historicalComparisonOnly": false
     },
     "S13": {
       "triage": "D",
@@ -480,7 +433,9 @@
           "topPx": -4.7000000000000455
         }
       },
-      "inscriptionVisualStatus": "FAIL"
+      "inscriptionVisualStatus": "FAIL",
+      "directorReviewNote": "重拍或重生，香料花生油淋汁的动作预备",
+      "historicalComparisonOnly": false
     },
     "S14": {
       "triage": "I",
@@ -509,7 +464,9 @@
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
       "inscriptionOverrides": {
         "inscriptionLiftPx": 100
-      }
+      },
+      "directorReviewNote": "核对本地清风楼称谓、屋顶、窗和基座形制",
+      "historicalComparisonOnly": false
     },
     "S15": {
       "triage": "C",
@@ -545,7 +502,11 @@
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "inscriptionOverrides": {
         "inscriptionLiftPx": 0
-      }
+      },
+      "directorReviewNote": "比对石湾博览馆展陈和平面布局",
+      "historicalComparisonOnly": true,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
     },
     "S16": {
       "triage": "E",
@@ -617,7 +578,9 @@
       "inscriptionOverrides": {
         "inscriptionLiftPx": 0
       },
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "directorReviewNote": "以实物核对酥皮、芝麻、椰丝与手掰动作",
+      "historicalComparisonOnly": false
     },
     "S17": {
       "triage": "I",
@@ -651,41 +614,20 @@
       },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "directorReviewNote": "核对化州南山寺殿宇、围栏和位置",
+      "historicalComparisonOnly": false
     },
     "S18": {
       "triage": "A",
-      "primaryHorizonDescription": "水墨桥填色外缘",
+      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
       "reviewNote": "程序边缘与远景线条可分辨。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            657
-          ],
-          [
-            480,
-            545
-          ],
-          [
-            960,
-            507
-          ],
-          [
-            1440,
-            545
-          ],
-          [
-            1920,
-            656
-          ]
-        ],
-        "halfBandPx": 10,
-        "luminanceSign": -1
-      },
-      "edgeRegionAssessment": "PASS",
-      "compositionStatus": "PASS",
-      "inscriptionVisualStatus": "PASS"
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "优先文楼镇实物；资料不足时核对石龙书院再决定替换",
+      "historicalComparisonOnly": true,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
     },
     "S19": {
       "triage": "E",
@@ -1042,7 +984,9 @@
         "ink": "light",
         "inscriptionLiftPx": 0
       },
-      "inscriptionVisualStatus": "PASS"
+      "inscriptionVisualStatus": "PASS",
+      "directorReviewNote": "重拍或重生，留出舀汤与轻微水波空间",
+      "historicalComparisonOnly": false
     },
     "S20": {
       "triage": "I",
@@ -1076,7 +1020,10 @@
       },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "directorReviewNote": "以笪桥镇柑村可核实的遗址建筑替换泛化砖拱",
+      "historicalComparisonOnly": true,
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
     },
     "S21": {
       "triage": "A",
@@ -1110,7 +1057,9 @@
       },
       "edgeRegionAssessment": "PASS",
       "compositionStatus": "PASS",
-      "inscriptionVisualStatus": "PASS"
+      "inscriptionVisualStatus": "PASS",
+      "directorReviewNote": "校对化州盖籺方块、竹编和淋汁动作",
+      "historicalComparisonOnly": false
     },
     "S22": {
       "triage": "B",
@@ -1146,7 +1095,9 @@
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "futureMotionRequirement": "保留龙舟划桨、队员节奏和水面运动，观赛平台不变形。",
       "flowRequired": null,
-      "existingVideoReuseStatus": "CHECK_REUSE"
+      "existingVideoReuseStatus": "CHECK_REUSE",
+      "directorReviewNote": "核对合江河段、船型及比赛人群",
+      "historicalComparisonOnly": false
     },
     "S23": {
       "triage": "I",
@@ -1172,7 +1123,10 @@
       },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "directorReviewNote": "补手艺人和操演，避免特写头冠代替整项技艺",
+      "historicalComparisonOnly": true,
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
     },
     "S24": {
       "triage": "G",
@@ -1198,7 +1152,10 @@
       },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
-      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "directorReviewNote": "核对大桥所在路段、桥墩和桥体，避免串用铁路桥",
+      "historicalComparisonOnly": true,
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
     },
     "S25": {
       "triage": "D",
@@ -1240,42 +1197,22 @@
           "leftPx": -458.0163202515413,
           "topPx": -152.52614529538386
         }
-      }
+      },
+      "directorReviewNote": "补实际舞步、服饰与演出空间，旧鼓仅供对照",
+      "historicalComparisonOnly": true,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
     },
     "S26": {
       "triage": "D",
-      "primaryHorizonDescription": "第一排年例灯笼的上边",
+      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
       "reviewNote": "保留节庆桥景，灯体与石栏不可混采，C25/C26 需联合。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            633
-          ],
-          [
-            480,
-            554
-          ],
-          [
-            960,
-            510
-          ],
-          [
-            1440,
-            549
-          ],
-          [
-            1920,
-            634
-          ]
-        ],
-        "halfBandPx": 19,
-        "luminanceSign": 1
-      },
-      "edgeRegionAssessment": "PASS",
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
       "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "culturalAuthenticityStatus": "PENDING_VERIFICATION",
-      "inscriptionVisualStatus": "PASS"
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "替换灯桥，农村多桌、胶凳和吃席互动；仅一个指定纸箱",
+      "historicalComparisonOnly": true
     },
     "S27": {
       "triage": "A",
@@ -1308,78 +1245,36 @@
         "luminanceSign": -1
       },
       "edgeRegionAssessment": "PASS",
-      "compositionStatus": "PASS",
-      "inscriptionVisualStatus": "PASS"
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "补化州车站或实际铁路环境，泛化钢轮不支持定位",
+      "historicalComparisonOnly": true,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
     },
     "S28": {
       "triage": "A",
-      "primaryHorizonDescription": "木刻纸与第一色带边界",
+      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
       "reviewNote": "避开装饰缝线与下层色带。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            658
-          ],
-          [
-            480,
-            545
-          ],
-          [
-            960,
-            507
-          ],
-          [
-            1440,
-            545
-          ],
-          [
-            1920,
-            657
-          ]
-        ],
-        "halfBandPx": 10,
-        "luminanceSign": -1
-      },
-      "edgeRegionAssessment": "PASS",
-      "compositionStatus": "PASS",
-      "inscriptionVisualStatus": "PASS"
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "替换彩带，逐项比对角色、服饰、面具、舞步与花棚",
+      "historicalComparisonOnly": true,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
     },
     "S29": {
       "triage": "C",
-      "primaryHorizonDescription": "南药器物最外层金属穹顶",
+      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
       "reviewNote": "只跟轮廓，剔除下方的镜面反射。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            733
-          ],
-          [
-            480,
-            589
-          ],
-          [
-            960,
-            510
-          ],
-          [
-            1440,
-            586
-          ],
-          [
-            1920,
-            742
-          ]
-        ],
-        "halfBandPx": 25,
-        "luminanceSign": 0
-      },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "compositionStatus": "PASS",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
       "inscriptionOverrides": {
         "inscriptionLiftPx": 0
-      }
+      },
+      "directorReviewNote": "替换金属器物，展示切分粉皮卷与调味",
+      "historicalComparisonOnly": true,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
     },
     "S30": {
       "triage": "I",
@@ -1413,41 +1308,20 @@
       "inscriptionOverrides": {
         "inscriptionLiftPx": 100
       },
-      "inscriptionVisualStatus": "FAIL"
+      "inscriptionVisualStatus": "FAIL",
+      "directorReviewNote": "以现存重建塔为准，核对层数、屋檐、塔尖及铭文避让",
+      "historicalComparisonOnly": false
     },
     "S31": {
       "triage": "A",
-      "primaryHorizonDescription": "程序金色带最上方连续边缘",
+      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
       "reviewNote": "区分上缘和其余多条流纹。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            662
-          ],
-          [
-            480,
-            547
-          ],
-          [
-            960,
-            508
-          ],
-          [
-            1440,
-            546
-          ],
-          [
-            1920,
-            662
-          ]
-        ],
-        "halfBandPx": 10,
-        "luminanceSign": 1
-      },
-      "edgeRegionAssessment": "PASS",
-      "compositionStatus": "PASS",
-      "inscriptionVisualStatus": "PASS"
+      "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "替换金色流纹，展示手工捏制与深色糯米艾皮",
+      "historicalComparisonOnly": true,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION"
     },
     "S32": {
       "triage": "C",
@@ -1480,7 +1354,9 @@
         "luminanceSign": 0
       },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED"
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "核对罗江定位、岸滩形态、河水色相",
+      "historicalComparisonOnly": false
     },
     "S33": {
       "triage": "D",
@@ -1513,7 +1389,9 @@
         "luminanceSign": 0
       },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED"
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "核对实景桥位、建筑尺度及岸线，用独立片尾构图",
+      "historicalComparisonOnly": false
     },
     "S34": {
       "triage": "I",
@@ -1554,7 +1432,9 @@
       "inscriptionOverrides": {
         "inscriptionLiftPx": 360
       },
-      "inscriptionVisualStatus": "FAIL"
+      "inscriptionVisualStatus": "FAIL",
+      "directorReviewNote": "核对夜景机位与现存塔，避开塔体落铭文",
+      "historicalComparisonOnly": false
     },
     "S35": {
       "triage": "F",
@@ -1617,134 +1497,21 @@
           "leftPx": -20.628000000000043,
           "topPx": -26.11500000000001
         }
-      }
+      },
+      "directorReviewNote": "校对化州晨曦机位，控制过暖雾带与逆光强度",
+      "historicalComparisonOnly": false
     },
     "S36": {
       "triage": "D",
-      "primaryHorizonDescription": "片尾滨水近栏",
+      "primaryHorizonDescription": "历史对照片，目标主体的实体边缘待新素材取证",
       "reviewNote": "同一处实景候选，排除后期扫光及水面反射。",
-      "edgeSearchRegion": {
-        "centerline": [
-          [
-            0,
-            751
-          ],
-          [
-            480,
-            668
-          ],
-          [
-            960,
-            613
-          ],
-          [
-            1440,
-            674
-          ],
-          [
-            1920,
-            753
-          ]
-        ],
-        "halfBandPx": 25,
-        "luminanceSign": 0
-      },
       "edgeRegionAssessment": "MANUAL_REVIEW_REQUIRED",
-      "compositionStatus": "MANUAL_REVIEW_REQUIRED"
+      "compositionStatus": "MANUAL_REVIEW_REQUIRED",
+      "directorReviewNote": "新城市全景，禁止复用 S33 水岸图片",
+      "historicalComparisonOnly": true,
+      "culturalAuthenticityStatus": "PENDING_VERIFICATION",
+      "inscriptionVisualStatus": "MANUAL_REVIEW_REQUIRED"
     }
   },
-  "cutVisualReviews": {
-    "S03>S04": {
-      "status": "PASS",
-      "note": "树冠换到河腰草岸，近景凸脊仍是主要锚点。"
-    },
-    "S08>S07": {
-      "status": "PASS",
-      "note": "瀑布岩面上缘与果园坡肩在同一视觉带，水流到林纹材质切换清楚。"
-    },
-    "S05>S09": {
-      "status": "PASS",
-      "note": "同尺度竹编容器由鲜果切干果，弧顶保持清楚，色温变化服务于工艺。"
-    },
-    "S29>S31": {
-      "status": "PASS",
-      "note": "金属穹顶到金色程序带的中心与尺度接近，视线落点连续。"
-    },
-    "S09>S11": {
-      "status": "FAIL",
-      "note": "宽篮沿切入边界不足的茶杯，两侧主轮廓消失。"
-    },
-    "S11>S15": {
-      "status": "FAIL",
-      "note": "杯口和多层环柜高度与尺度差异明显。"
-    },
-    "S13>S16": {
-      "status": "FAIL",
-      "note": "盘沿接木盘后被前景右手遮断，边界的辨识度直接降低。"
-    },
-    "S16>S21": {
-      "status": "FAIL",
-      "note": "手部断开的木盘不能接续完整竹簸箕上缘。"
-    },
-    "S19>S10": {
-      "status": "FAIL",
-      "note": "低弓高碗边切到尖向树林和塔尖，主体重心移位。"
-    },
-    "S10>S06": {
-      "status": "FAIL",
-      "note": "塔尖与堆叠林坡的主焦点切入单一蓝图弧线，环边未连续。"
-    },
-    "S12>S18": {
-      "status": "FAIL",
-      "note": "横贯栏柱及桥洞的复合结构切到水墨宽弧，主要边缘高度跳变。"
-    },
-    "S18>S14": {
-      "status": "FAIL",
-      "note": "水墨宽弧切到鼓楼的水平主檐和基座，缺少可感知的对应边。"
-    },
-    "S14>S17": {
-      "status": "FAIL",
-      "note": "水平城楼切入多层庙宇和偏低外护栏，轮廓落点改变。"
-    },
-    "S17>S30": {
-      "status": "FAIL",
-      "note": "偏低且近水平的石栏切到林坡塔体，主边缘明显下移或中断。"
-    },
-    "S30>S34": {
-      "status": "FAIL",
-      "note": "日景山脊塔切入低位斜栏和江边夜景，塔体相近但可见载体错位。"
-    },
-    "S34>S20": {
-      "status": "FAIL",
-      "note": "夜景近栏位置过低，切到居中的砖拱外轮廓。"
-    },
-    "S28>S23": {
-      "status": "FAIL",
-      "note": "程序宽弧接戏服尖角和窄饰边，两侧轮廓消失。"
-    },
-    "S25>S22": {
-      "status": "FAIL",
-      "note": "鼓边切到被人群及立柱打断的看台栏，圆弧显著性下降。"
-    },
-    "S22>S26": {
-      "status": "FAIL",
-      "note": "人群遮挡的看台护栏无法接到视觉显著的灯阵线。"
-    },
-    "S27>S24": {
-      "status": "FAIL",
-      "note": "宽弧轮沿切到桥拱独立小轮廓，两侧落点消失。"
-    },
-    "S24>S33": {
-      "status": "FAIL",
-      "note": "桥拱和夜色近栏高度及范围不一致。"
-    },
-    "S33>S35": {
-      "status": "FAIL",
-      "note": "下沉近栏换为中部林脊，视觉重心跳跃。"
-    },
-    "S35>S36": {
-      "status": "FAIL",
-      "note": "晨晖宽林脊切到片尾较低的两江近栏，主要边缘未接。"
-    }
-  }
+  "cutVisualReviews": {}
 }
